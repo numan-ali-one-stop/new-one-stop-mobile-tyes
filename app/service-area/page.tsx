@@ -235,6 +235,14 @@ const merseysideAreas = [
     postcodes: 'L32 – L36',
     desc: 'Covering Huyton, Kirkby, Prescot and Whiston, near the M57 and M62, dispatched the same day.',
   },
+  {
+    name: 'St Helens',
+    boroughKey: 'St Helens',
+    href: '/mobile-tyre-fitting-st-helens',
+    icon: 'location_city',
+    postcodes: 'WA9 – WA11',
+    desc: 'Covering St Helens, Newton-le-Willows, Rainhill and Haydock, near the M6 and M62, dispatched the same day.',
+  },
 ]
 
 // ── Motorway / road cards ─────────────────────────────────────────────────────

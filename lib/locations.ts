@@ -488,6 +488,16 @@ export const BOROUGHS: Borough[] = [
       { name: 'Whiston', slug: 'whiston' },
     ],
   },
+  {
+    name: 'St Helens',
+    slug: 'st-helens',
+    region: 'Merseyside',
+    towns: [
+      { name: 'Newton-le-Willows', slug: 'newton-le-willows' },
+      { name: 'Rainhill', slug: 'rainhill' },
+      { name: 'Haydock', slug: 'haydock' },
+    ],
+  },
 ]
 
 export interface Region {

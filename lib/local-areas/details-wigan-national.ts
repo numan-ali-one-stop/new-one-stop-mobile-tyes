@@ -508,6 +508,22 @@ export const DETAILS_WIGAN_NATIONAL: Record<string, LocalDetail> = {
     scenarios: "In Whiston we can help drivers in the village centre and surrounding areas, and near M62 Junction 7 and the A57.",
     parking: "We use car parks and quieter residential streets rather than the main road through the village.",
   },
+  'st-helens': {
+    scenarios: "In St Helens we can help drivers across the town and surrounding areas, and near the M62 and A580.",
+    parking: "We use car parks and quieter residential streets rather than the main roads through town.",
+  },
+  'newton-le-willows': {
+    scenarios: "In Newton-le-Willows we can help drivers in the town centre and surrounding areas, and near M6 Junction 23 and the A49.",
+    parking: "We use car parks and quieter residential streets rather than the main roads through town.",
+  },
+  rainhill: {
+    scenarios: "In Rainhill we can help drivers in the village centre and surrounding areas, and near M62 Junction 7 and the A57.",
+    parking: "We use car parks and quieter residential streets rather than the main road through the village.",
+  },
+  haydock: {
+    scenarios: "In Haydock we can help drivers in the town centre and surrounding areas, and near M6 Junction 23 and the A580.",
+    parking: "We use car parks and quieter residential streets rather than the main roads through town.",
+  },
   leicester: {
     scenarios: "In Leicester we can help drivers across the city, on the outer ring road and near M1 Junction 21.",
     parking: "Retail and residential car parks give us safe space to work.",

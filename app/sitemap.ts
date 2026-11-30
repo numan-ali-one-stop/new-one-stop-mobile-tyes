@@ -101,6 +101,7 @@ const MERSEYSIDE_PAGES = [
   'wirral', 'birkenhead', 'wallasey', 'bebington', 'hoylake', 'west-kirby',
   'sefton', 'southport', 'bootle', 'crosby', 'formby', 'maghull',
   'knowsley', 'huyton', 'kirkby', 'prescot', 'whiston',
+  'st-helens', 'newton-le-willows', 'rainhill', 'haydock',
 ]
 
 // National coverage — outside Greater Manchester, served on a same-day dispatch basis.
