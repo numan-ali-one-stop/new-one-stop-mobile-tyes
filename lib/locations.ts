@@ -52,6 +52,7 @@ export const BOROUGHS: Borough[] = [
       { name: 'Kearsley', slug: 'kearsley' },
       { name: 'Little Lever', slug: 'little-lever' },
       { name: 'South Turton', slug: 'south-turton' },
+      { name: 'Turton', slug: 'turton' },
       { name: 'Westhoughton', slug: 'westhoughton' },
       { name: 'Astley Bridge', slug: 'astley-bridge' },
       { name: 'Breightmet', slug: 'breightmet' },

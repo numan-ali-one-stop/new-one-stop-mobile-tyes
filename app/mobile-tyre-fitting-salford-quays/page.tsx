@@ -27,7 +27,7 @@ const _serviceSchema = serviceSchema({
 export const metadata = buildMetadata({
   title: 'Mobile Tyre Fitting Salford Quays | 24/7 Emergency & Puncture Repair',
   description:
-    'Professional mobile tyre fitting in Salford Quays — emergency replacement, dependable service.',
+    'Flat tyre or puncture in Salford Quays? 24/7 mobile tyre fitting & repair at home, work or roadside — usually with you in 20–30 mins. Call 07759 708 646.',
   path: '/mobile-tyre-fitting-salford-quays',
 })
 

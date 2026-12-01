@@ -13,6 +13,7 @@ import HeroTrustBadges from '@/components/HeroTrustBadges'
 import HeroQuoteSection from '@/components/HeroQuoteSection'
 import HeroPostcodes from '@/components/HeroPostcodes'
 import HeroBadge from '@/components/HeroBadge'
+import { buildMetadata } from '@/lib/seo'
 
 const _serviceSchema = serviceSchema({
   slug: 'mobile-tyre-fitting-glossop',
@@ -21,12 +22,12 @@ const _serviceSchema = serviceSchema({
   areaServed: { '@type': 'City', name: 'Glossop' },
 })
 
-export const metadata = {
+export const metadata = buildMetadata({
   title: 'Mobile Tyre Fitting Glossop | 24/7 Emergency & Puncture Repair',
   description:
-    'Fast mobile tyre fitting in Glossop — transparent, upfront pricing at your location, 24/7.',
-  alternates: { canonical: 'https://onestoptyres247.co.uk/mobile-tyre-fitting-glossop' },
-}
+    'Flat tyre or puncture in Glossop? 24/7 mobile tyre fitting & puncture repair at your home, work or roadside. Call 07759 708 646 for a fast quote.',
+  path: '/mobile-tyre-fitting-glossop',
+})
 
 function FeatureItem({ icon, title, desc }: { icon: string; title: string; desc: string }) {
   return (

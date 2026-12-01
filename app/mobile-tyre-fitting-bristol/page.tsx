@@ -25,7 +25,7 @@ const _serviceSchema = serviceSchema({
 export const metadata = buildMetadata({
   title: 'Mobile Tyre Fitting Bristol | 24/7 Emergency & Puncture Repair',
   description:
-    'Same-day mobile tyre fitting in Bristol — fast replacement & puncture repair, BS1–BS16.',
+    'Same-day mobile tyre fitting in Bristol — fast replacement & puncture repair, BS1–BS16. At home, work or roadside — call 07759 708 646.',
   path: '/mobile-tyre-fitting-bristol',
 })
 

@@ -15,6 +15,7 @@ import HeroTrustBadges from '@/components/HeroTrustBadges'
 import HeroQuoteSection from '@/components/HeroQuoteSection'
 import HeroPostcodes from '@/components/HeroPostcodes'
 import HeroBadge from '@/components/HeroBadge'
+import { buildMetadata } from '@/lib/seo'
 
 const _serviceSchema = serviceSchema({
   slug: 'mobile-tyre-fitting-stretford',
@@ -23,12 +24,12 @@ const _serviceSchema = serviceSchema({
   areaServed: { '@type': 'City', name: 'Stretford' },
 })
 
-export const metadata = {
+export const metadata = buildMetadata({
   title: 'Mobile Tyre Fitting Stretford | 24/7 Emergency & Puncture Repair',
   description:
-    'Need mobile tyre fitting in Stretford? Fast replacement and reliable roadside assistance.',
-  alternates: { canonical: 'https://onestoptyres247.co.uk/mobile-tyre-fitting-stretford' },
-}
+    'Flat tyre or puncture in Stretford? 24/7 mobile tyre fitting & repair at home, work or roadside — usually with you in 20–30 mins. Call 07759 708 646.',
+  path: '/mobile-tyre-fitting-stretford',
+})
 
 function FeatureItem({ icon, title, desc }: { icon: string; title: string; desc: string }) {
   return (

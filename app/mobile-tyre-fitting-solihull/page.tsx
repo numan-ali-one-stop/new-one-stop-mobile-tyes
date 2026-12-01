@@ -25,7 +25,7 @@ const _serviceSchema = serviceSchema({
 export const metadata = buildMetadata({
   title: 'Mobile Tyre Fitting Solihull | 24/7 Emergency & Puncture Repair',
   description:
-    'Same-day mobile tyre fitting in Solihull — fast replacement & puncture repair, B90–B94.',
+    'Same-day mobile tyre fitting in Solihull — fast replacement & puncture repair, B90–B94. At home, work or roadside — call 07759 708 646.',
   path: '/mobile-tyre-fitting-solihull',
 })
 

@@ -21,6 +21,8 @@ const inter = Inter({
 })
 
 export const metadata: Metadata = {
+  // Resolves relative OG/Twitter image paths to absolute URLs on pages that don't use buildMetadata.
+  metadataBase: new URL('https://onestoptyres247.co.uk'),
   title: 'One Stop Mobile Tyres 24/7 | Emergency Mobile Tyre Fitting Manchester',
   description:
     'Stranded with a puncture? Our professional technicians reach you fast at home, work, or roadside across Greater Manchester. 24/7 emergency mobile tyre fitting available now.',

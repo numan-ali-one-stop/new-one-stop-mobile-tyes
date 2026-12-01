@@ -1,4 +1,5 @@
 import { buildMetadata } from '@/lib/seo'
+import { localBusinessSchema } from '@/lib/schema'
 
 export const metadata = buildMetadata({
   title: '24/7 Emergency Mobile Tyre Repair Service Greater Manchester',
@@ -243,14 +244,7 @@ const websiteSchema = {
   url: 'https://onestoptyres247.co.uk',
   name: 'One Stop Mobile Tyres 24/7',
   description: '24/7 emergency mobile tyre fitting across Greater Manchester',
-  potentialAction: {
-    '@type': 'SearchAction',
-    target: {
-      '@type': 'EntryPoint',
-      urlTemplate: 'https://onestoptyres247.co.uk/?q={search_term_string}',
-    },
-    'query-input': 'required name=search_term_string',
-  },
+  publisher: { '@id': 'https://onestoptyres247.co.uk/#organization' },
 }
 
 const servicesBreadcrumbSchema = {
@@ -295,6 +289,8 @@ export default function Home() {
   return (
     <div className="text-[#1c1b1b]" style={{ fontFamily: 'var(--font-inter)' }}>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationSchema) }} />
+      {/* The full LocalBusiness entity — every page's schema points at its @id (#business). */}
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(localBusinessSchema()) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(websiteSchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(servicesBreadcrumbSchema) }} />

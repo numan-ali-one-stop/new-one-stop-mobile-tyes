@@ -17,6 +17,17 @@ export interface GuideSummary {
 
 const GUIDES: GuideSummary[] = [
   {
+    title: 'Tyre Repair or Replacement? How to Decide',
+    desc: 'Which punctures can be repaired under BS AU 159, the damage that means a new tyre, temporary fixes and a simple checklist to help you decide.',
+    href: '/guides/how-to-decide-tyre-repair-or-replacement',
+    image: '/images/tyre-repair-or-replacement.webp',
+    imageAlt: 'Car on a driveway with a wheel removed and a jack in place during a tyre inspection',
+    readTime: '9 min read',
+    date: '2026-12-01',
+    published: '1 December 2026',
+    category: 'Safety Guide',
+  },
+  {
     title: 'Home Tyre Fitting in the UK: Preparation and What to Expect',
     desc: 'How to prepare your driveway or parking space, what to have ready and what to expect when a mobile tyre fitter comes to your home.',
     href: '/guides/how-does-home-tyre-fitting-work',

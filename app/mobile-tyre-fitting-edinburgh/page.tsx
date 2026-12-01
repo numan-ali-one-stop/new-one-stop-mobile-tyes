@@ -25,7 +25,7 @@ const _serviceSchema = serviceSchema({
 export const metadata = buildMetadata({
   title: 'Mobile Tyre Fitting Edinburgh | 24/7 Emergency & Puncture Repair',
   description:
-    'Same-day mobile tyre fitting in Edinburgh — fast replacement & puncture repair, EH1–EH17.',
+    'Same-day mobile tyre fitting in Edinburgh — fast replacement & puncture repair, EH1–EH17. At home, work or roadside — call 07759 708 646.',
   path: '/mobile-tyre-fitting-edinburgh',
 })
 

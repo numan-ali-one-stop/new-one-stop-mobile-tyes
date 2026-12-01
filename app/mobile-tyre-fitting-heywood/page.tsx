@@ -15,6 +15,7 @@ import HeroTrustBadges from '@/components/HeroTrustBadges'
 import HeroQuoteSection from '@/components/HeroQuoteSection'
 import HeroPostcodes from '@/components/HeroPostcodes'
 import HeroBadge from '@/components/HeroBadge'
+import { buildMetadata } from '@/lib/seo'
 
 const _serviceSchema = serviceSchema({
   slug: 'mobile-tyre-fitting-heywood',
@@ -23,12 +24,12 @@ const _serviceSchema = serviceSchema({
   areaServed: { '@type': 'City', name: 'Heywood' },
 })
 
-export const metadata = {
+export const metadata = buildMetadata({
   title: 'Mobile Tyre Fitting Heywood | 24/7 Emergency & Puncture Repair',
   description:
     'Professional mobile tyre fitting across Heywood, with same day fitting and 24/7 emergency tyre support delivered directly to your location.',
-  alternates: { canonical: 'https://onestoptyres247.co.uk/mobile-tyre-fitting-heywood' },
-}
+  path: '/mobile-tyre-fitting-heywood',
+})
 
 function FeatureItem({ icon, title, desc }: { icon: string; title: string; desc: string }) {
   return (

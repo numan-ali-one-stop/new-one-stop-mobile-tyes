@@ -6,7 +6,7 @@ import { getGuides } from '@/lib/guides'
 // Rebuild hourly so scheduled guides are listed on their day.
 export const revalidate = 3600
 
-const LAST_MODIFIED = '2026-08-05'
+const LAST_MODIFIED = '2026-12-01'
 
 const SERVICE_PAGES = [
   '/mobile-tyre-fitting',
@@ -62,7 +62,7 @@ const TOWN_PAGES = [
   'billinge', 'hindley-green', 'lowton', 'pemberton', 'bickershaw', 'haigh', 'newtown',
   'platt-bridge', 'scholes', 'spring-view', 'worthington',
   'astley-bridge', 'breightmet', 'bromley-cross', 'deane', 'eagley', 'great-lever',
-  'hall-i-th-wood', 'harwood', 'lostock', 'smithills', 'tonge-moor',
+  'hall-i-th-wood', 'harwood', 'lostock', 'smithills', 'tonge-moor', 'turton',
   'affetside', 'ainsworth', 'birtle', 'edenfield', 'fishpool', 'greenmount',
   'heap-bridge', 'holcombe', 'simister', 'summerseat', 'unsworth',
   'ancoats', 'ardwick', 'burnage', 'clayton', 'collyhurst', 'firswood', 'gorton',

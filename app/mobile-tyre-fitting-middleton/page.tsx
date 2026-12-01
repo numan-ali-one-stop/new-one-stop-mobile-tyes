@@ -15,6 +15,7 @@ import HeroTrustBadges from '@/components/HeroTrustBadges'
 import HeroQuoteSection from '@/components/HeroQuoteSection'
 import HeroPostcodes from '@/components/HeroPostcodes'
 import HeroBadge from '@/components/HeroBadge'
+import { buildMetadata } from '@/lib/seo'
 
 const _serviceSchema = serviceSchema({
   slug: 'mobile-tyre-fitting-middleton',
@@ -23,12 +24,12 @@ const _serviceSchema = serviceSchema({
   areaServed: { '@type': 'City', name: 'Middleton' },
 })
 
-export const metadata = {
+export const metadata = buildMetadata({
   title: 'Mobile Tyre Fitting Middleton | 24/7 Emergency & Puncture Repair',
   description:
     'Professional mobile tyre fitting across Middleton, with same day fitting and 24/7 emergency tyre support delivered directly to your location.',
-  alternates: { canonical: 'https://onestoptyres247.co.uk/mobile-tyre-fitting-middleton' },
-}
+  path: '/mobile-tyre-fitting-middleton',
+})
 
 function FeatureItem({ icon, title, desc }: { icon: string; title: string; desc: string }) {
   return (

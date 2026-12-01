@@ -25,7 +25,7 @@ const _serviceSchema = serviceSchema({
 export const metadata = buildMetadata({
   title: 'Mobile Tyre Fitting Coventry | 24/7 Emergency & Puncture Repair',
   description:
-    'Same-day mobile tyre fitting in Coventry — fast replacement & puncture repair, CV1–CV6.',
+    'Same-day mobile tyre fitting in Coventry — fast replacement & puncture repair, CV1–CV6. At home, work or roadside — call 07759 708 646.',
   path: '/mobile-tyre-fitting-coventry',
 })
 

@@ -35,7 +35,7 @@ const _automotiveBusinessSchema = automotiveBusinessSchema({
 export const metadata = buildMetadata({
   title: 'Mobile Tyre Fitting Leeds | 24/7 Emergency & Puncture Repair',
   description:
-    'Same-day mobile tyre fitting in Leeds — fast replacement & puncture repair across LS1–LS29.',
+    'Same-day mobile tyre fitting in Leeds — fast replacement & puncture repair across LS1–LS29. At home, work or roadside — call 07759 708 646.',
   path: '/mobile-tyre-fitting-leeds',
 })
 

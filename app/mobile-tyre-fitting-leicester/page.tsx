@@ -25,7 +25,7 @@ const _serviceSchema = serviceSchema({
 export const metadata = buildMetadata({
   title: 'Mobile Tyre Fitting Leicester | 24/7 Emergency & Puncture Repair',
   description:
-    'Same-day mobile tyre fitting in Leicester — fast replacement & puncture repair, LE1–LE19.',
+    'Same-day mobile tyre fitting in Leicester — fast replacement & puncture repair, LE1–LE19. At home, work or roadside — call 07759 708 646.',
   path: '/mobile-tyre-fitting-leicester',
 })
 

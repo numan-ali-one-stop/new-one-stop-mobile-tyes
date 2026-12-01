@@ -154,6 +154,19 @@ export const AREA_SERVED = [
   { '@type': 'City', name: 'Tameside' },
   { '@type': 'City', name: 'Trafford' },
   { '@type': 'City', name: 'Wigan' },
+  { '@type': 'City', name: 'Salford' },
+  { '@type': 'AdministrativeArea', name: 'Greater Manchester' },
+  { '@type': 'AdministrativeArea', name: 'Merseyside' },
+  { '@type': 'AdministrativeArea', name: 'West Yorkshire' },
+  { '@type': 'AdministrativeArea', name: 'South Yorkshire' },
+] as const
+
+/** Official profiles for the business — the same list as the homepage Organization's sameAs. */
+export const SAME_AS = [
+  'https://maps.app.goo.gl/tqGMogzsNNn8EXjH8',
+  'https://www.facebook.com/onestoptyres247',
+  'https://www.instagram.com/onestoptyres247/',
+  'https://www.tiktok.com/@onestoptyres247',
 ] as const
 
 /** Full LocalBusiness entity (a service-area business based in Oldham) — injected once, site-wide, via the root layout. */
@@ -164,6 +177,8 @@ export function localBusinessSchema() {
     '@id': BUSINESS_ID,
     name: BUSINESS_NAME,
     url: SITE_URL,
+    parentOrganization: { '@id': `${SITE_URL}/#organization` },
+    sameAs: SAME_AS,
     telephone: BUSINESS_PHONE,
     email: 'info@onestoptyres247.co.uk',
     image: `${SITE_URL}/og-image.webp`,
@@ -190,33 +205,36 @@ export interface ItemListEntry {
 const BUSINESS_LOGO_URL =
   'https://hebbkx1anhila5yf.public.blob.vercel-storage.com/One-Stop%20Loog-airanko-Qpv1QvladNLpRhg8X3Hs6SzyydzFMq.webp'
 
-/** Organization entity for a specific landing page (Google Ads / rich-results requirement). */
-export function pageOrganizationSchema(slug: string) {
+/**
+ * Organization entity repeated on landing pages. It is the same single business everywhere, so it
+ * carries the homepage Organization's @id and root URL; a per-page URL would tell Google each
+ * landing page is a separate organisation.
+ */
+// eslint-disable-next-line @typescript-eslint/no-unused-vars
+export function pageOrganizationSchema(_slug: string) {
   return {
     '@context': 'https://schema.org',
     '@type': 'Organization',
+    '@id': `${SITE_URL}/#organization`,
     name: BUSINESS_NAME,
-    url: `${SITE_URL}/${slug}`,
+    url: SITE_URL,
     logo: BUSINESS_LOGO_URL,
+    sameAs: SAME_AS,
   }
 }
 
-/** WebSite entity for a specific landing page, with a schema-valid SearchAction target. */
-export function pageWebsiteSchema(slug: string) {
-  const url = `${SITE_URL}/${slug}`
+/**
+ * WebSite entity repeated on landing pages — always the one site, at its root URL. No SearchAction:
+ * the site has no search page, and Google retired the sitelinks search box in 2024.
+ */
+// eslint-disable-next-line @typescript-eslint/no-unused-vars
+export function pageWebsiteSchema(_slug: string) {
   return {
     '@context': 'https://schema.org',
     '@type': 'WebSite',
+    '@id': `${SITE_URL}/#website`,
     name: BUSINESS_NAME,
-    url,
-    potentialAction: {
-      '@type': 'SearchAction',
-      target: {
-        '@type': 'EntryPoint',
-        urlTemplate: `${SITE_URL}/?q={search_term_string}`,
-      },
-      'query-input': 'required name=search_term_string',
-    },
+    url: SITE_URL,
   }
 }
 
@@ -227,21 +245,25 @@ export interface AutomotiveBusinessSchemaOptions {
   addressLocality: string
 }
 
-/** AutomotiveBusiness entity for a specific city/service landing page. */
+/**
+ * The business as seen from a city/service landing page. It shares the homepage LocalBusiness @id and
+ * keeps the one real address (Oldham), so Google sees a single business serving `addressLocality`,
+ * not a separate business "located" in every town — mismatched addresses weaken the Google Business
+ * Profile match that local rankings depend on.
+ */
 export function automotiveBusinessSchema({ slug, image, addressLocality }: AutomotiveBusinessSchemaOptions) {
-  const url = `${SITE_URL}/${slug}`
   return {
     '@context': 'https://schema.org',
-    '@type': 'AutomotiveBusiness',
+    '@type': ['AutomotiveBusiness', 'AutoRepair'],
+    '@id': BUSINESS_ID,
     name: BUSINESS_NAME,
     image: image ?? BUSINESS_LOGO_URL,
-    url,
+    url: SITE_URL,
+    mainEntityOfPage: `${SITE_URL}/${slug}`,
     telephone: BUSINESS_PHONE,
-    address: {
-      '@type': 'PostalAddress',
-      addressLocality,
-      addressCountry: 'GB',
-    },
+    address: BUSINESS_PROVIDER.address,
+    areaServed: { '@type': 'Place', name: addressLocality },
+    openingHoursSpecification: OPENING_HOURS_SPEC,
   }
 }
 

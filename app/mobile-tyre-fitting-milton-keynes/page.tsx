@@ -25,7 +25,7 @@ const _serviceSchema = serviceSchema({
 export const metadata = buildMetadata({
   title: 'Mobile Tyre Fitting Milton Keynes | 24/7 Emergency & Puncture Repair',
   description:
-    'Same-day mobile tyre fitting in Milton Keynes — fast replacement & puncture repair, MK1–MK19.',
+    'Same-day mobile tyre fitting in Milton Keynes — fast replacement & puncture repair, MK1–MK19. At home, work or roadside — call 07759 708 646.',
   path: '/mobile-tyre-fitting-milton-keynes',
 })
 

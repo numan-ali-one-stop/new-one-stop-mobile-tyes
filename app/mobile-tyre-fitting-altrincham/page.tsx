@@ -15,6 +15,7 @@ import HeroTrustBadges from '@/components/HeroTrustBadges'
 import HeroQuoteSection from '@/components/HeroQuoteSection'
 import HeroPostcodes from '@/components/HeroPostcodes'
 import HeroBadge from '@/components/HeroBadge'
+import { buildMetadata } from '@/lib/seo'
 
 const _serviceSchema = serviceSchema({
   slug: 'mobile-tyre-fitting-altrincham',
@@ -23,12 +24,12 @@ const _serviceSchema = serviceSchema({
   areaServed: { '@type': 'City', name: 'Altrincham' },
 })
 
-export const metadata = {
+export const metadata = buildMetadata({
   title: 'Mobile Tyre Fitting Altrincham | 24/7 Emergency & Puncture Repair',
   description:
-    'Professional mobile tyre fitting in Altrincham — emergency replacement, trusted fitters.',
-  alternates: { canonical: 'https://onestoptyres247.co.uk/mobile-tyre-fitting-altrincham' },
-}
+    'Flat tyre or puncture in Altrincham? 24/7 mobile tyre fitting & repair at home, work or roadside — usually with you in 20–30 mins. Call 07759 708 646.',
+  path: '/mobile-tyre-fitting-altrincham',
+})
 
 function FeatureItem({ icon, title, desc }: { icon: string; title: string; desc: string }) {
   return (
