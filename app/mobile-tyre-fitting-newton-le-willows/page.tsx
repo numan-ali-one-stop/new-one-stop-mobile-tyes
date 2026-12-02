@@ -21,7 +21,7 @@ const _serviceSchema = pageServiceSchema({
   alternateName: '24/7 Mobile Tyre Fitting Newton-le-Willows',
   areaServed: 'Newton-le-Willows, Merseyside',
   description:
-    'Need mobile tyre fitting in Newton-le-Willows? Get 24/7 tyre fitting, emergency tyre replacement and puncture repair at home, work or roadside, dispatched the same day.',
+    'Need mobile tyre fitting in Newton-le-Willows? Get 24/7 emergency tyre replacement and puncture repair at home, work or roadside, dispatched the same day.',
 })
 
 const _organizationSchema = pageOrganizationSchema('mobile-tyre-fitting-newton-le-willows')
@@ -35,7 +35,7 @@ const _automotiveBusinessSchema = automotiveBusinessSchema({
 export const metadata = buildMetadata({
   title: 'Mobile Tyre Fitting Newton-le-Willows | 24/7 Tyre Replacement',
   description:
-    'Need mobile tyre fitting in Newton-le-Willows? Get 24/7 tyre fitting, emergency tyre replacement and puncture repair at home, work or roadside, dispatched the same day.',
+    'Need mobile tyre fitting in Newton-le-Willows? Get 24/7 emergency tyre replacement and puncture repair at home, work or roadside, dispatched the same day.',
   path: '/mobile-tyre-fitting-newton-le-willows',
 })
 

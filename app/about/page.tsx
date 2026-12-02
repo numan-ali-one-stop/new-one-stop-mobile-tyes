@@ -12,7 +12,7 @@ import HeroQuoteSection from '@/components/HeroQuoteSection'
 export const metadata = buildMetadata({
   title: 'About One Stop Mobile Tyres 24/7 | Mobile Tyre Fitters Manchester',
   description:
-    'Meet One Stop Mobile Tyres 24/7 — insured, experienced mobile tyre fitters across Manchester.',
+    'Meet One Stop Mobile Tyres 24/7: insured, experienced mobile tyre fitters based in Oldham, covering Greater Manchester day and night at home, work or roadside.',
   path: '/about',
 })
 

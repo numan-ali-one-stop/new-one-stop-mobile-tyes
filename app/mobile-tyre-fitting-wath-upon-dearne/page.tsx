@@ -21,7 +21,7 @@ const _serviceSchema = pageServiceSchema({
   alternateName: '24/7 Mobile Tyre Fitting Wath-upon-Dearne',
   areaServed: 'Wath-upon-Dearne, South Yorkshire',
   description:
-    'Need mobile tyre fitting in Wath-upon-Dearne? Get 24/7 tyre fitting, emergency tyre replacement and puncture repair at home, work or roadside, dispatched the same day.',
+    'Need mobile tyre fitting in Wath-upon-Dearne? Get 24/7 emergency tyre replacement and puncture repair at home, work or roadside, dispatched the same day.',
 })
 
 const _organizationSchema = pageOrganizationSchema('mobile-tyre-fitting-wath-upon-dearne')
@@ -35,7 +35,7 @@ const _automotiveBusinessSchema = automotiveBusinessSchema({
 export const metadata = buildMetadata({
   title: 'Mobile Tyre Fitting Wath-upon-Dearne | 24/7 Tyre Replacement',
   description:
-    'Need mobile tyre fitting in Wath-upon-Dearne? Get 24/7 tyre fitting, emergency tyre replacement and puncture repair at home, work or roadside, dispatched the same day.',
+    'Need mobile tyre fitting in Wath-upon-Dearne? Get 24/7 emergency tyre replacement and puncture repair at home, work or roadside, dispatched the same day.',
   path: '/mobile-tyre-fitting-wath-upon-dearne',
 })
 

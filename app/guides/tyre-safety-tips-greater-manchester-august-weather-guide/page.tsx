@@ -5,7 +5,7 @@ import { buildMetadata } from '@/lib/seo'
 export const metadata = buildMetadata({
   title: 'Tyre Safety Tips for Greater Manchester Drivers',
   description:
-    "How Greater Manchester drivers can check their tyres before travelling this August safely.",
+    "Simple tyre safety checks for Greater Manchester drivers before a journey: tread depth, pressure, sidewall damage and when to call a mobile tyre fitter.",
   path: '/guides/tyre-safety-tips-greater-manchester-august-weather-guide',
 })
 

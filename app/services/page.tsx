@@ -10,7 +10,7 @@ import HeroBadge from '@/components/HeroBadge'
 import HeroQuoteSection from '@/components/HeroQuoteSection'
 
 export const metadata = buildMetadata({
-  title: 'Emergency Tyre, Puncture & Roadside Services | One Stop Tyres 24/7',
+  title: 'Emergency Tyre, Puncture & Roadside Services | 24/7 Call-Out',
   description:
     '24/7 mobile tyre fitting, puncture repair, emergency tyre replacement, jump starts & TPMS reset at your home, work or roadside. Call 07759 708 646.',
   path: '/services',

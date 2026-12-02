@@ -34,6 +34,9 @@ const _schema = {
   "@graph": [
     {
       "@type": "BlogPosting",
+      "datePublished": "2026-10-23",
+      "dateModified": "2026-10-23",
+      "image": "https://onestoptyres247.co.uk/images/pothole-tyre-damage-claim.webp",
       "@id": "https://onestoptyres247.co.uk/guides/pothole-tyre-damage-claim#article",
       "mainEntityOfPage": {
         "@type": "WebPage",
@@ -55,12 +58,12 @@ const _schema = {
       ],
       "author": {
         "@type": "Organization",
-        "name": "One Stop Tyres 247",
+        "name": "One Stop Mobile Tyres 24/7",
         "url": "https://onestoptyres247.co.uk/"
       },
       "publisher": {
         "@type": "Organization",
-        "name": "One Stop Tyres 247",
+        "name": "One Stop Mobile Tyres 24/7",
         "url": "https://onestoptyres247.co.uk/"
       },
       "about": [

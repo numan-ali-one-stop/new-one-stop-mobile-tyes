@@ -48,12 +48,15 @@ const _schema = {
       "@type": "WebSite",
       "@id": "https://onestoptyres247.co.uk/#website",
       "url": "https://onestoptyres247.co.uk/",
-      "name": "One Stop Tyres 247",
+      "name": "One Stop Mobile Tyres 24/7",
       "publisher": { "@id": "https://onestoptyres247.co.uk/#business" },
       "inLanguage": "en-GB"
     },
     {
       "@type": "BlogPosting",
+      "datePublished": "2026-11-26",
+      "dateModified": "2026-11-26",
+      "image": "https://onestoptyres247.co.uk/images/home-tyre-fitting.webp",
       "@id": "https://onestoptyres247.co.uk/guides/how-does-mobile-tyre-replacement-work#article",
       "mainEntityOfPage": { "@id": "https://onestoptyres247.co.uk/guides/how-does-mobile-tyre-replacement-work#webpage" },
       "headline": "How Does Mobile Tyre Replacement Work? A Step-by-Step Guide",
@@ -101,10 +104,11 @@ const _schema = {
     {
       "@type": "AutomotiveBusiness",
       "@id": "https://onestoptyres247.co.uk/#business",
+      "image": "https://onestoptyres247.co.uk/og-image.webp",
       "name": "One Stop Mobile Tyres 24/7",
       "alternateName": "One Stop Tyres 247",
       "url": "https://onestoptyres247.co.uk/",
-      "telephone": "+441613995851",
+      "telephone": "+447759708646",
       "address": {
         "@type": "PostalAddress",
         "streetAddress": "Alliance Mill, Willow St",
@@ -129,7 +133,7 @@ const _schema = {
       "description": "One Stop Mobile Tyres 24/7 provides mobile tyre fitting, tyre replacement, emergency puncture repair and roadside tyre assistance across Greater Manchester. Mobile tyre services are available at suitable home, workplace and safe roadside locations.",
       "contactPoint": {
         "@type": "ContactPoint",
-        "telephone": "+441613995851",
+        "telephone": "+447759708646",
         "contactType": "customer service",
         "areaServed": "GB",
         "availableLanguage": "English"
@@ -167,7 +171,7 @@ const _schema = {
         "serviceUrl": "https://onestoptyres247.co.uk/mobile-tyre-fitting",
         "servicePhone": {
           "@type": "ContactPoint",
-          "telephone": "+441613995851",
+          "telephone": "+447759708646",
           "contactType": "booking"
         },
         "serviceLocation": {

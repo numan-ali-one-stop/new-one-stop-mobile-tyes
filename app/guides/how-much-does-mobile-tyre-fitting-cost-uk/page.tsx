@@ -36,7 +36,7 @@ const _schema = {
       "@type": "WebSite",
       "@id": "https://onestoptyres247.co.uk/#website",
       "url": "https://onestoptyres247.co.uk/",
-      "name": "One Stop Tyres 247",
+      "name": "One Stop Mobile Tyres 24/7",
       "inLanguage": "en-GB",
       "publisher": {
         "@id": "https://onestoptyres247.co.uk/#business"
@@ -61,6 +61,9 @@ const _schema = {
     },
     {
       "@type": "BlogPosting",
+      "datePublished": "2026-11-24",
+      "dateModified": "2026-11-24",
+      "image": "https://onestoptyres247.co.uk/images/professional-mobile-tyre-fitting.webp",
       "@id": "https://onestoptyres247.co.uk/guides/how-much-does-mobile-tyre-fitting-cost-uk#article",
       "mainEntityOfPage": {
         "@id": "https://onestoptyres247.co.uk/guides/how-much-does-mobile-tyre-fitting-cost-uk#webpage"
@@ -100,10 +103,11 @@ const _schema = {
     {
       "@type": "AutomotiveBusiness",
       "@id": "https://onestoptyres247.co.uk/#business",
+      "image": "https://onestoptyres247.co.uk/og-image.webp",
       "name": "One Stop Mobile Tyres 24/7",
       "alternateName": "One Stop Tyres 247",
       "url": "https://onestoptyres247.co.uk/",
-      "telephone": "+441613995851",
+      "telephone": "+447759708646",
       "address": {
         "@type": "PostalAddress",
         "streetAddress": "Alliance Mill, Willow Street",

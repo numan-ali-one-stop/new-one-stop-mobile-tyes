@@ -13,7 +13,7 @@ import ServiceAreaRegions, { type ServiceAreaRegion } from '@/components/Service
 export const metadata = buildMetadata({
   title: 'Service Area | Mobile Tyre Fitting Coverage',
   description:
-    'Full coverage map: all 10 Greater Manchester boroughs plus 11 motorways and major roads, with same-day dispatch across West Yorkshire, South Yorkshire and Merseyside too.',
+    'Full coverage map: all 10 Greater Manchester boroughs and 11 motorways and major roads, plus same-day dispatch in West Yorkshire, South Yorkshire and Merseyside too.',
   path: '/service-area',
 })
 
@@ -315,6 +315,26 @@ const motorwayAreas = [
   },
 ]
 
+// ── National city cards (same-day dispatch outside the four regions) ─────────────
+// These pages had no internal links at all; this is where Google and visitors find them.
+const nationalCityAreas = [
+  ['Leicester', 'leicester', 'LE1 – LE19'],
+  ['Bristol', 'bristol', 'BS1 – BS16'],
+  ['Coventry', 'coventry', 'CV1 – CV6'],
+  ['Solihull', 'solihull', 'B90 – B94'],
+  ['Milton Keynes', 'milton-keynes', 'MK1 – MK19'],
+  ['Basingstoke', 'basingstoke', 'RG21 – RG24'],
+  ['Cardiff', 'cardiff', 'CF10 – CF24'],
+  ['Edinburgh', 'edinburgh', 'EH1 – EH17'],
+].map(([name, slug, postcodes]) => ({
+  name,
+  boroughKey: name,
+  href: `/mobile-tyre-fitting-${slug}`,
+  icon: 'location_city',
+  postcodes,
+  desc: `Same-day mobile tyre fitting and puncture repair across ${name}, at home, work or the roadside.`,
+}))
+
 // ── Region groupings for the collapsible accordion ──────────────────────────────
 const regions: ServiceAreaRegion[] = [
   {
@@ -346,6 +366,12 @@ const regions: ServiceAreaRegion[] = [
     label: 'Merseyside',
     heading: 'Areas We Cover',
     areas: merseysideAreas,
+  },
+  {
+    name: 'Other UK Cities',
+    label: 'Other UK Cities',
+    heading: 'Same-Day Coverage',
+    areas: nationalCityAreas,
   },
 ]
 

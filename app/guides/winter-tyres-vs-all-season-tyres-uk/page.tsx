@@ -26,6 +26,9 @@ const _schema = {
   '@graph': [
     {
       '@type': 'BlogPosting',
+      datePublished: '2026-10-22',
+      dateModified: '2026-10-22',
+      image: 'https://onestoptyres247.co.uk/images/winter-tyres-vs-all-season-tyres-uk.webp',
       '@id': 'https://onestoptyres247.co.uk/guides/winter-tyres-vs-all-season-tyres-uk#article',
       mainEntityOfPage: {
         '@type': 'WebPage',
@@ -44,15 +47,15 @@ const _schema = {
         'winter tyre fitting',
         'mobile tyre fitting Greater Manchester',
       ],
-      author: { '@type': 'Organization', name: 'One Stop Tyres 247', url: 'https://onestoptyres247.co.uk/' },
-      publisher: { '@type': 'Organization', name: 'One Stop Tyres 247', url: 'https://onestoptyres247.co.uk/' },
+      author: { '@type': 'Organization', name: 'One Stop Mobile Tyres 24/7', url: 'https://onestoptyres247.co.uk/' },
+      publisher: { '@type': 'Organization', name: 'One Stop Mobile Tyres 24/7', url: 'https://onestoptyres247.co.uk/' },
       about: [
         { '@type': 'Thing', name: 'Winter tyres' },
         { '@type': 'Thing', name: 'All-season tyres' },
         { '@type': 'Thing', name: 'Tyre safety' },
         { '@type': 'Thing', name: 'Mobile tyre fitting' },
       ],
-      mentions: { '@type': 'Organization', name: 'One Stop Tyres 247', url: 'https://onestoptyres247.co.uk/' },
+      mentions: { '@type': 'Organization', name: 'One Stop Mobile Tyres 24/7', url: 'https://onestoptyres247.co.uk/' },
     },
     {
       '@type': 'BreadcrumbList',

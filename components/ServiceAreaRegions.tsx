@@ -165,8 +165,10 @@ export default function ServiceAreaRegions({ regions }: { regions: ServiceAreaRe
               </span>
             </button>
 
-            {isOpen && (
-              <div className="px-5 sm:px-8 pb-6 sm:pb-8 border-t border-slate-100 pt-6 sm:pt-8">
+            {/* Always rendered (just hidden while collapsed) so every area link is in the HTML Google
+                crawls — this page is the only place many town pages are linked from. */}
+            {(
+              <div hidden={!isOpen} className="px-5 sm:px-8 pb-6 sm:pb-8 border-t border-slate-100 pt-6 sm:pt-8">
                 <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5 sm:gap-6">
                   {region.areas.map((area) => (
                     <AreaCard key={area.name} area={area} />

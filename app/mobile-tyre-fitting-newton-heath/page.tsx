@@ -33,7 +33,7 @@ const _automotiveBusinessSchema = automotiveBusinessSchema({
 })
 
 export const metadata = buildMetadata({
-  title: 'Mobile Tyre Fitting Newton Heath | 24/7 Emergency & Puncture Repair',
+  title: 'Mobile Tyre Fitting Newton Heath | 24/7 Puncture Repair',
   description:
     'Flat tyre or puncture in Newton Heath (M40)? 24/7 mobile tyre fitting and puncture repair on Oldham Road and near the Metrolink stop. Call 07759 708 646.',
   path: '/mobile-tyre-fitting-newton-heath',

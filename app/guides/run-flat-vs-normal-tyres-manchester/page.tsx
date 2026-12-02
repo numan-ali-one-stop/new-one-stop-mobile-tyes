@@ -1,12 +1,13 @@
+import { buildMetadata } from '@/lib/seo'
 import JsonLd from '@/components/JsonLd'
 import { breadcrumbSchema, faqSchema, articleSchema, SITE_URL } from '@/lib/schema'
 
-export const metadata = {
+export const metadata = buildMetadata({
   title: 'Run-Flat vs Normal Tyres: What Drivers Should Know',
   description:
-    'The real difference between run-flat and normal tyres, and what it costs to switch, explained.',
-  alternates: { canonical: 'https://onestoptyres247.co.uk/guides/run-flat-vs-normal-tyres-manchester' },
-}
+    'Run-flat vs normal tyres: how they differ in ride, cost and puncture safety, whether you can switch, and what to do when a run-flat warning light comes on.',
+  path: '/guides/run-flat-vs-normal-tyres-manchester',
+})
 
 const SLUG = 'guides/run-flat-vs-normal-tyres-manchester'
 

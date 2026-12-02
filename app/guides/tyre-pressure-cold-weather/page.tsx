@@ -26,6 +26,9 @@ const _schema = {
   '@graph': [
     {
       '@type': 'BlogPosting',
+      datePublished: '2026-10-22',
+      dateModified: '2026-10-22',
+      image: 'https://onestoptyres247.co.uk/images/tyre-pressure-cold-weather.webp',
       '@id': 'https://onestoptyres247.co.uk/guides/tyre-pressure-cold-weather#article',
       mainEntityOfPage: {
         '@type': 'WebPage',
@@ -45,8 +48,8 @@ const _schema = {
         'TPMS reset service',
         'mobile tyre fitting Greater Manchester',
       ],
-      author: { '@type': 'Organization', name: 'One Stop Tyres 247', url: 'https://onestoptyres247.co.uk/' },
-      publisher: { '@type': 'Organization', name: 'One Stop Tyres 247', url: 'https://onestoptyres247.co.uk/' },
+      author: { '@type': 'Organization', name: 'One Stop Mobile Tyres 24/7', url: 'https://onestoptyres247.co.uk/' },
+      publisher: { '@type': 'Organization', name: 'One Stop Mobile Tyres 24/7', url: 'https://onestoptyres247.co.uk/' },
       about: [
         { '@type': 'Thing', name: 'Tyre pressure' },
         { '@type': 'Thing', name: 'Tyre pressure monitoring systems' },
@@ -54,7 +57,7 @@ const _schema = {
         { '@type': 'Thing', name: 'Tyre safety' },
       ],
       mentions: [
-        { '@type': 'Organization', name: 'One Stop Tyres 247', url: 'https://onestoptyres247.co.uk/' },
+        { '@type': 'Organization', name: 'One Stop Mobile Tyres 24/7', url: 'https://onestoptyres247.co.uk/' },
       ],
     },
     {

@@ -25,7 +25,7 @@ const _serviceSchema = serviceSchema({
 })
 
 export const metadata = buildMetadata({
-  title: 'Mobile Tyre Fitting Westhoughton | 24/7 Emergency & Puncture Repair',
+  title: 'Mobile Tyre Fitting Westhoughton | 24/7 Puncture Repair',
   description:
     'Professional mobile tyre fitting across Westhoughton, with same day fitting and 24/7 emergency tyre support delivered directly to your location.',
   path: '/mobile-tyre-fitting-westhoughton',

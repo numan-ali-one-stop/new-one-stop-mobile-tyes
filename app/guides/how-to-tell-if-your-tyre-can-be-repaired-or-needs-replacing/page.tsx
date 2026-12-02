@@ -1,12 +1,13 @@
+import { buildMetadata } from '@/lib/seo'
 import JsonLd from '@/components/JsonLd'
 import { breadcrumbSchema, faqSchema, articleSchema, SITE_URL } from '@/lib/schema'
 
-export const metadata = {
+export const metadata = buildMetadata({
   title: 'Tyre Repair or Replace? How to Tell the Difference',
   description:
-    'Not sure if your tyre needs repair or replacing? Our quick safety guide explains how to tell.',
-  alternates: { canonical: 'https://onestoptyres247.co.uk/guides/how-to-tell-if-your-tyre-can-be-repaired-or-needs-replacing' },
-}
+    'Not sure if your tyre can be repaired or needs replacing? Learn the repairable zone, damage that rules out a repair and when to call a mobile fitter.',
+  path: '/guides/how-to-tell-if-your-tyre-can-be-repaired-or-needs-replacing',
+})
 
 const SLUG = 'guides/how-to-tell-if-your-tyre-can-be-repaired-or-needs-replacing'
 

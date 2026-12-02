@@ -6,7 +6,7 @@ import { buildMetadata } from '@/lib/seo'
 export const metadata = buildMetadata({
   title: 'Contact Us | One Stop Mobile Tyres 24/7',
   description:
-    'Contact One Stop Mobile Tyres 24/7 — call or WhatsApp for emergencies, or request a quote online.',
+    'Contact One Stop Mobile Tyres 24/7: call 07759 708 646 or WhatsApp for a flat tyre or puncture, any time, day or night, or request a free quote online.',
   path: '/contact',
 })
 

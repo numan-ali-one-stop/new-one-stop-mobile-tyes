@@ -21,7 +21,7 @@ const _serviceSchema = pageServiceSchema({
   alternateName: '24/7 Mobile Tyre Fitting Fallowfield',
   areaServed: 'Fallowfield',
   description:
-    'Flat tyre or puncture in Fallowfield (M14)? 24/7 mobile tyre fitting and puncture repair on Wilmslow Road, by Platt Fields and on student streets. Call 07759 708 646.',
+    'Flat tyre in Fallowfield (M14)? 24/7 mobile tyre fitting and puncture repair on Wilmslow Road, by Platt Fields and on student streets. Call 07759 708 646.',
 })
 
 const _organizationSchema = pageOrganizationSchema('mobile-tyre-fitting-fallowfield')
@@ -33,9 +33,9 @@ const _automotiveBusinessSchema = automotiveBusinessSchema({
 })
 
 export const metadata = buildMetadata({
-  title: 'Mobile Tyre Fitting Fallowfield | 24/7 Emergency & Puncture Repair',
+  title: 'Mobile Tyre Fitting Fallowfield | 24/7 Puncture Repair',
   description:
-    'Flat tyre or puncture in Fallowfield (M14)? 24/7 mobile tyre fitting and puncture repair on Wilmslow Road, by Platt Fields and on student streets. Call 07759 708 646.',
+    'Flat tyre in Fallowfield (M14)? 24/7 mobile tyre fitting and puncture repair on Wilmslow Road, by Platt Fields and on student streets. Call 07759 708 646.',
   path: '/mobile-tyre-fitting-fallowfield',
 })
 

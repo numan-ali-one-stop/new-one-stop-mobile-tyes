@@ -1,13 +1,14 @@
+import { buildMetadata } from '@/lib/seo'
 import JsonLd from '@/components/JsonLd'
 import { breadcrumbSchema, SITE_URL } from '@/lib/schema'
 import { getGuides } from '@/lib/guides'
 
-export const metadata = {
+export const metadata = buildMetadata({
   title: 'Tyre Guides & Advice | One Stop Mobile Tyres 24/7',
   description:
-    'Practical tyre advice from One Stop Mobile Tyres 24/7 — safety tips explained in plain English.',
-  alternates: { canonical: 'https://onestoptyres247.co.uk/guides' },
-}
+    'Free tyre advice from Greater Manchester mobile fitters: puncture repair or replace, tread depth, tyre pressure, winter tyres and what to do after a flat.',
+  path: '/guides',
+})
 
 const _breadcrumbSchema = breadcrumbSchema([
   { name: 'Home', item: SITE_URL },

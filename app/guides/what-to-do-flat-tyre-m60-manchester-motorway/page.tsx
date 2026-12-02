@@ -1,12 +1,13 @@
+import { buildMetadata } from '@/lib/seo'
 import JsonLd from '@/components/JsonLd'
 import { breadcrumbSchema, faqSchema, articleSchema, SITE_URL } from '@/lib/schema'
 
-export const metadata = {
+export const metadata = buildMetadata({
   title: 'Flat Tyre on the M60? What to Do Step by Step',
   description:
-    'Flat tyre on the M60? A step-by-step safety guide for Greater Manchester motorway drivers.',
-  alternates: { canonical: 'https://onestoptyres247.co.uk/guides/what-to-do-flat-tyre-m60-manchester-motorway' },
-}
+    'Flat tyre on the M60? A step-by-step safety guide for Greater Manchester motorway drivers: where to stop, who to call and how to get back on the road.',
+  path: '/guides/what-to-do-flat-tyre-m60-manchester-motorway',
+})
 
 const SLUG = 'guides/what-to-do-flat-tyre-m60-manchester-motorway'
 

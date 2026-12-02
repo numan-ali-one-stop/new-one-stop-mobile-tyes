@@ -17,6 +17,17 @@ export interface GuideSummary {
 
 const GUIDES: GuideSummary[] = [
   {
+    title: 'How to Check Your Tyre Tread Depth: UK Legal Limit and the 20p Test',
+    desc: 'The 1.6mm legal limit, how to do the 20p test, the penalties for bald tyres and when to replace your tyres before winter.',
+    href: '/guides/tyre-tread-depth-legal-limit-20p-test',
+    image: '/images/tyre-tread-depth-check.webp',
+    imageAlt: 'Mobile tyre fitter replacing a worn tyre on a wet day',
+    readTime: '7 min read',
+    date: '2026-12-02',
+    published: '2 December 2026',
+    category: 'Tyre Safety',
+  },
+  {
     title: 'Tyre Repair or Replacement? How to Decide',
     desc: 'Which punctures can be repaired under BS AU 159, the damage that means a new tyre, temporary fixes and a simple checklist to help you decide.',
     href: '/guides/how-to-decide-tyre-repair-or-replacement',

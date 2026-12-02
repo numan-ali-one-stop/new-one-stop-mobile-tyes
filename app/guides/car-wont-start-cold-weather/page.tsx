@@ -34,6 +34,9 @@ const _schema = {
   "@graph": [
     {
       "@type": "BlogPosting",
+      "datePublished": "2026-10-23",
+      "dateModified": "2026-10-23",
+      "image": "https://onestoptyres247.co.uk/images/car-wont-start-cold-weather.webp",
       "@id": "https://onestoptyres247.co.uk/guides/car-wont-start-cold-weather#article",
       "mainEntityOfPage": {
         "@type": "WebPage",
@@ -54,12 +57,12 @@ const _schema = {
       ],
       "author": {
         "@type": "Organization",
-        "name": "One Stop Tyres 247",
+        "name": "One Stop Mobile Tyres 24/7",
         "url": "https://onestoptyres247.co.uk/"
       },
       "publisher": {
         "@type": "Organization",
-        "name": "One Stop Tyres 247",
+        "name": "One Stop Mobile Tyres 24/7",
         "url": "https://onestoptyres247.co.uk/"
       },
       "about": [
@@ -70,7 +73,7 @@ const _schema = {
       ],
       "mentions": {
         "@type": "Organization",
-        "name": "One Stop Tyres 247",
+        "name": "One Stop Mobile Tyres 24/7",
         "url": "https://onestoptyres247.co.uk/"
       }
     },
