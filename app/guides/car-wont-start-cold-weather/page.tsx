@@ -102,7 +102,7 @@ const _schema = {
           "name": "Why does cold weather kill car batteries?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Cold weather slows the chemical reactions inside a car battery, reducing the power it can deliver while the engine needs more power to start. One Stop Tyres 247 offers mobile jump-start assistance across Greater Manchester."
+            "text": "Cold weather slows the chemical reactions inside a car battery, reducing the power it can deliver while the engine needs more power to start. One Stop Mobile Tyres 24/7 offers mobile jump-start assistance across Greater Manchester."
           }
         },
         {
@@ -134,7 +134,7 @@ const _schema = {
           "name": "What should I do if my car won't start in cold weather?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Switch off unnecessary electrical equipment, check the battery terminals if it is safe to do so, and try starting the car in short attempts. Avoid prolonged cranking. If the car still will not start, contact a mobile jump-start service or breakdown professional. One Stop Tyres 247 provides mobile jump-start assistance across Greater Manchester."
+            "text": "Switch off unnecessary electrical equipment, check the battery terminals if it is safe to do so, and try starting the car in short attempts. Avoid prolonged cranking. If the car still will not start, contact a mobile jump-start service or breakdown professional. One Stop Mobile Tyres 24/7 provides mobile jump-start assistance across Greater Manchester."
           }
         }
       ]

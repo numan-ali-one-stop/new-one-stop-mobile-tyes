@@ -297,7 +297,7 @@ export default function DerkerPage() {
                 A flat or damaged tyre can disrupt your journey, particularly if your vehicle is parked away from home or stranded on the roadside. Our mobile tyre fitting service brings professional equipment and suitable replacement tyres directly to your location, where there is safe access to carry out the work.
               </p>
               <p className="text-slate-600 mb-4 sm:mb-6 leading-relaxed text-base sm:text-lg">
-                One Stop Tyres 247 helps drivers in Derker with mobile tyre fitting, emergency replacement and puncture assessments. Whether you need assistance near Derker Metrolink, along Rochdale Road or at a suitable location elsewhere in the area, contact our team to check availability.
+                One Stop Mobile Tyres 24/7 helps drivers in Derker with mobile tyre fitting, emergency replacement and puncture assessments. Whether you need assistance near Derker Metrolink, along Rochdale Road or at a suitable location elsewhere in the area, contact our team to check availability.
               </p>
               <p className="text-slate-600 leading-relaxed text-base sm:text-lg">
                 Our aim is to make tyre assistance convenient, with clear pricing and an estimated arrival time before the work begins.
@@ -521,7 +521,7 @@ export default function DerkerPage() {
         <section className="py-12 sm:py-16 lg:py-20 px-4 sm:px-6 bg-[#f0edec] relative">
           <div className="max-w-3xl mx-auto text-center">
             <h2 className="font-h2 text-xl sm:text-2xl lg:text-h2 mb-4 sm:mb-5 leading-tight">Need Mobile Tyre Fitting in Derker?</h2>
-            <p className="font-body-lg text-base lg:text-lg text-[#5c403c] leading-relaxed mb-6 sm:mb-8">If you have a flat, punctured or damaged tyre, contact our team to discuss mobile tyre fitting in Derker. We can check the available repair or replacement options and arrange a visit where service is available. One Stop Tyres 247 provides mobile tyre fitting, emergency tyre replacement and puncture assessment across Derker and surrounding Oldham areas, subject to availability and safe access. Call 07759 708 646 to request a quote and estimated arrival time.</p>
+            <p className="font-body-lg text-base lg:text-lg text-[#5c403c] leading-relaxed mb-6 sm:mb-8">If you have a flat, punctured or damaged tyre, contact our team to discuss mobile tyre fitting in Derker. We can check the available repair or replacement options and arrange a visit where service is available. One Stop Mobile Tyres 24/7 provides mobile tyre fitting, emergency tyre replacement and puncture assessment across Derker and surrounding Oldham areas, subject to availability and safe access. Call 07759 708 646 to request a quote and estimated arrival time.</p>
             <div className="flex flex-col sm:flex-row flex-wrap gap-3 sm:gap-4 justify-center mt-4 sm:mt-6">
               <a
                 className="cta-btn cta-call flex items-center justify-center gap-2 sm:gap-3 bg-[#dc2626] hover:bg-[#b70011] text-white px-6 sm:px-10 py-4 sm:py-5 rounded-lg font-call-to-action text-base transition-all shadow-xl"

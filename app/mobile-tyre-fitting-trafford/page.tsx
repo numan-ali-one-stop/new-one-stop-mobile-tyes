@@ -316,7 +316,7 @@ export default function TraffordPage() {
                 A flat or damaged tyre can disrupt your journey and make driving unsafe. Our mobile tyre fitting service brings tyre assistance directly to your location, helping you avoid an unnecessary trip to a garage when your vehicle cannot be driven safely.
               </p>
               <p className="text-slate-600 mb-6 sm:mb-8 leading-relaxed text-base sm:text-lg">
-                One Stop Tyres 247 provides mobile tyre fitting, emergency tyre replacement and puncture repair across Trafford. Whether you are at home in Sale, at work in Altrincham or dealing with a tyre problem near the Trafford Centre, our team can discuss your requirements and confirm service availability. We can supply and fit suitable replacement tyres, inspect punctures and provide roadside assistance where safe access is available. Our team will explain the available options and pricing before you confirm the service.
+                One Stop Mobile Tyres 24/7 provides mobile tyre fitting, emergency tyre replacement and puncture repair across Trafford. Whether you are at home in Sale, at work in Altrincham or dealing with a tyre problem near the Trafford Centre, our team can discuss your requirements and confirm service availability. We can supply and fit suitable replacement tyres, inspect punctures and provide roadside assistance where safe access is available. Our team will explain the available options and pricing before you confirm the service.
               </p>
               <ul className="space-y-4 sm:space-y-5 text-left">
                 <FeatureItem
@@ -529,7 +529,7 @@ export default function TraffordPage() {
         <section className="py-12 sm:py-16 lg:py-20 px-4 sm:px-6 bg-[#f0edec] relative">
           <div className="max-w-3xl mx-auto text-center">
             <h2 className="font-h2 text-xl sm:text-2xl lg:text-h2 mb-4 sm:mb-5 leading-tight">Need Mobile Tyre Fitting in Trafford?</h2>
-            <p className="font-body-lg text-base lg:text-lg text-[#5c403c] leading-relaxed mb-6 sm:mb-8">If you have a flat tyre, a puncture or a damaged tyre, contact One Stop Tyres 247 to discuss mobile tyre fitting, emergency tyre replacement and puncture repair across Trafford. Our team can help you check availability, understand your options and arrange a visit to a suitable location. 24/7 mobile tyre assistance across Trafford and surrounding areas, subject to availability and safe access.</p>
+            <p className="font-body-lg text-base lg:text-lg text-[#5c403c] leading-relaxed mb-6 sm:mb-8">If you have a flat tyre, a puncture or a damaged tyre, contact One Stop Mobile Tyres 24/7 to discuss mobile tyre fitting, emergency tyre replacement and puncture repair across Trafford. Our team can help you check availability, understand your options and arrange a visit to a suitable location. 24/7 mobile tyre assistance across Trafford and surrounding areas, subject to availability and safe access.</p>
             <div className="flex flex-col sm:flex-row flex-wrap gap-3 sm:gap-4 justify-center mt-4 sm:mt-6">
               <a
                 className="cta-btn cta-call flex items-center justify-center gap-2 sm:gap-3 bg-[#dc2626] hover:bg-[#b70011] text-white px-6 sm:px-10 py-4 sm:py-5 rounded-lg font-call-to-action text-base transition-all shadow-xl"

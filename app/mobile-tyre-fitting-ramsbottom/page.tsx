@@ -291,7 +291,7 @@ export default function RamsbottomPage() {
                 Professional Mobile Tyre Fitting in Ramsbottom
               </h2>
               <p className="text-slate-600 mb-4 sm:mb-6 leading-relaxed text-base sm:text-lg">
-                When a flat, damaged or worn tyre interrupts your journey, you need a convenient solution. One Stop Tyres 247 provides mobile tyre fitting in Ramsbottom, bringing professional tyre services directly to your location where access and conditions are safe.
+                When a flat, damaged or worn tyre interrupts your journey, you need a convenient solution. One Stop Mobile Tyres 24/7 provides mobile tyre fitting in Ramsbottom, bringing professional tyre services directly to your location where access and conditions are safe.
               </p>
               <p className="text-slate-600 mb-4 sm:mb-6 leading-relaxed text-base sm:text-lg">
                 Whether your car is parked at home, outside your workplace or stranded in a suitable roadside location, our technicians can assess the tyre and advise whether a repair or replacement is appropriate.
@@ -478,7 +478,7 @@ export default function RamsbottomPage() {
         <section className="py-12 sm:py-16 lg:py-20 px-4 sm:px-6 bg-[#f0edec] relative">
           <div className="max-w-3xl mx-auto text-center">
             <h2 className="font-h2 text-xl sm:text-2xl lg:text-h2 mb-4 sm:mb-5 leading-tight">Need Mobile Tyre Fitting in Ramsbottom?</h2>
-            <p className="font-body-lg text-base lg:text-lg text-[#5c403c] leading-relaxed mb-6 sm:mb-8">Whether you need an urgent tyre replacement, a suitable puncture repair or a tyre fitted at home, One Stop Tyres 247 is available to discuss your requirements. Call 07759 708 646 for an upfront quote and an estimated arrival time. Our team will confirm coverage, tyre availability and the next steps for your location.</p>
+            <p className="font-body-lg text-base lg:text-lg text-[#5c403c] leading-relaxed mb-6 sm:mb-8">Whether you need an urgent tyre replacement, a suitable puncture repair or a tyre fitted at home, One Stop Mobile Tyres 24/7 is available to discuss your requirements. Call 07759 708 646 for an upfront quote and an estimated arrival time. Our team will confirm coverage, tyre availability and the next steps for your location.</p>
             <div className="flex flex-col sm:flex-row flex-wrap gap-3 sm:gap-4 justify-center mt-4 sm:mt-6">
               <a
                 className="cta-btn cta-call flex items-center justify-center gap-2 sm:gap-3 bg-[#dc2626] hover:bg-[#b70011] text-white px-6 sm:px-10 py-4 sm:py-5 rounded-lg font-call-to-action text-base transition-all shadow-xl"

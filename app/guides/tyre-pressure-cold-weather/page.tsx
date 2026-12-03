@@ -85,7 +85,7 @@ const _schema = {
           name: 'Should I check pressure on cold or warm tyres?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'Check tyre pressure when the tyres are cold, ideally before driving or after the car has been parked for a few hours. Driving heats the tyres and increases the pressure reading. One Stop Tyres 247 can check your tyre pressures for you.',
+            text: 'Check tyre pressure when the tyres are cold, ideally before driving or after the car has been parked for a few hours. Driving heats the tyres and increases the pressure reading. One Stop Mobile Tyres 24/7 can check your tyre pressures for you.',
           },
         },
         {
@@ -109,7 +109,7 @@ const _schema = {
           name: 'How do I reset the tyre pressure light?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'The reset procedure depends on the vehicle. Some cars allow a reset through the dashboard menu or a dedicated button after the tyres are correctly inflated, while others may require diagnostic equipment. One Stop Tyres 247 offers a TPMS reset service across Greater Manchester.',
+            text: 'The reset procedure depends on the vehicle. Some cars allow a reset through the dashboard menu or a dedicated button after the tyres are correctly inflated, while others may require diagnostic equipment. One Stop Mobile Tyres 24/7 offers a TPMS reset service across Greater Manchester.',
           },
         },
         {
@@ -117,7 +117,7 @@ const _schema = {
           name: 'What is the correct tyre pressure for winter?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: "Use the tyre pressure recommended by your vehicle manufacturer, found in the owner's handbook, on the driver's door-frame sticker or sometimes on the fuel flap. There is no separate winter pressure unless the manufacturer specifies one. One Stop Tyres 247 can help check the correct pressure.",
+            text: "Use the tyre pressure recommended by your vehicle manufacturer, found in the owner's handbook, on the driver's door-frame sticker or sometimes on the fuel flap. There is no separate winter pressure unless the manufacturer specifies one. One Stop Mobile Tyres 24/7 can help check the correct pressure.",
           },
         },
       ],

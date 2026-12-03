@@ -13,7 +13,7 @@ import HeroBadge from '@/components/HeroBadge'
 export const metadata = buildMetadata({
   title: 'Mobile Tyre Fitting | 24/7 Mobile Tyre Fitters',
   description:
-    'Need mobile tyre fitting? One Stop Tyres 247 offers professional mobile tyre fitting with 24/7 availability across the UK.',
+    'Need mobile tyre fitting? One Stop Mobile Tyres 24/7 offers professional mobile tyre fitting with 24/7 availability across the UK.',
   path: '/mobile-tyre-fitting',
 })
 

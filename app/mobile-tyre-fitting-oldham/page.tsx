@@ -309,7 +309,7 @@ export default function OldhamPage() {
                 A damaged tyre can interrupt your day, whether you are commuting, travelling to work or parked outside your home. Our mobile tyre fitting service brings the necessary tyre assistance directly to your location.
               </p>
               <p className="text-slate-600 mb-6 sm:mb-8 leading-relaxed text-base sm:text-lg">
-                <Link href="/" className="text-[#b70011] font-semibold hover:underline">One Stop Tyres 247</Link> provides mobile tyre fitting across Oldham, including residential streets, workplaces, car parks and suitable roadside locations. Instead of arranging transport to a tyre centre, you can contact our team and discuss having the work carried out where your vehicle is parked.
+                <Link href="/" className="text-[#b70011] font-semibold hover:underline">One Stop Mobile Tyres 24/7</Link> provides mobile tyre fitting across Oldham, including residential streets, workplaces, car parks and suitable roadside locations. Instead of arranging transport to a tyre centre, you can contact our team and discuss having the work carried out where your vehicle is parked.
                 Our technicians can inspect your tyre, identify whether it is suitable for repair and arrange a replacement where necessary. We also help customers who need new tyres fitted as part of planned vehicle maintenance.
               </p>
               <span className="text-[#b70011] font-bold uppercase tracking-widest text-sm mb-4 block">
@@ -630,7 +630,7 @@ export default function OldhamPage() {
           <div className="max-w-3xl mx-auto text-center">
             <h2 className="font-h2 text-xl sm:text-2xl lg:text-h2 mb-4 sm:mb-5 leading-tight">Need a Mobile Tyre Fitter in Oldham?</h2>
             <p className="font-body-lg text-base lg:text-lg text-[#5c403c] leading-relaxed mb-3">Whether you need a new tyre at home, a puncture repaired at work or emergency tyre replacement while travelling, our mobile team can help you arrange suitable assistance.</p>
-            <p className="font-body-lg text-base lg:text-lg text-[#5c403c] leading-relaxed mb-3">Contact One Stop Tyres 247 for 24/7 mobile tyre fitting, puncture repair and emergency tyre replacement across Oldham and nearby areas.</p>
+            <p className="font-body-lg text-base lg:text-lg text-[#5c403c] leading-relaxed mb-3">Contact One Stop Mobile Tyres 24/7 for 24/7 mobile tyre fitting, puncture repair and emergency tyre replacement across Oldham and nearby areas.</p>
             <p className="font-body-lg text-base lg:text-lg text-[#5c403c] leading-relaxed mb-6 sm:mb-8">Share your postcode or location pin and vehicle details to receive a quote and check availability — mobile tyre fitting at home, work or a suitable roadside location across Oldham.</p>
             <div className="flex flex-col sm:flex-row flex-wrap gap-3 sm:gap-4 justify-center mt-4 sm:mt-6">
               <a

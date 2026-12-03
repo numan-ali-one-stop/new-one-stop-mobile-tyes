@@ -293,7 +293,7 @@ export default function UppermillPage() {
                 A damaged tyre can interrupt your plans, particularly if you&apos;re travelling through Uppermill or the surrounding Saddleworth villages. Our mobile tyre fitting service brings tyre replacement and suitable puncture repair directly to your location, helping you avoid the inconvenience of travelling to a garage on a damaged tyre.
               </p>
               <p className="text-slate-600 mb-4 sm:mb-6 leading-relaxed text-base sm:text-lg">
-                One Stop Tyres 247 provides mobile tyre fitting in Uppermill and nearby areas across the OL3 postcode district. Whether your vehicle is parked near the village centre, close to the Huddersfield Narrow Canal or at your workplace, we can check availability and arrange suitable assistance.
+                One Stop Mobile Tyres 24/7 provides mobile tyre fitting in Uppermill and nearby areas across the OL3 postcode district. Whether your vehicle is parked near the village centre, close to the Huddersfield Narrow Canal or at your workplace, we can check availability and arrange suitable assistance.
               </p>
               <p className="text-slate-600 leading-relaxed text-base sm:text-lg">
                 Our service covers tyre replacement, puncture assessment and emergency tyre assistance. Contact us with your vehicle details, tyre size and exact location so we can discuss your options and provide an estimated arrival time.
@@ -503,7 +503,7 @@ export default function UppermillPage() {
         <section className="py-12 sm:py-16 lg:py-20 px-4 sm:px-6 bg-[#f0edec] relative">
           <div className="max-w-3xl mx-auto text-center">
             <h2 className="font-h2 text-xl sm:text-2xl lg:text-h2 mb-4 sm:mb-5 leading-tight">Need Mobile Tyre Fitting in Uppermill?</h2>
-            <p className="font-body-lg text-base lg:text-lg text-[#5c403c] leading-relaxed mb-6 sm:mb-8">If you have a flat tyre at home, a puncture near the village centre or a damaged tyre while travelling around Saddleworth, contact our team to arrange suitable assistance. One Stop Tyres 247 provides mobile tyre fitting, emergency tyre replacement and puncture repair in Uppermill and nearby villages, subject to technician availability, tyre stock and safe access. Call 07759 708 646 to request a quote and confirm availability.</p>
+            <p className="font-body-lg text-base lg:text-lg text-[#5c403c] leading-relaxed mb-6 sm:mb-8">If you have a flat tyre at home, a puncture near the village centre or a damaged tyre while travelling around Saddleworth, contact our team to arrange suitable assistance. One Stop Mobile Tyres 24/7 provides mobile tyre fitting, emergency tyre replacement and puncture repair in Uppermill and nearby villages, subject to technician availability, tyre stock and safe access. Call 07759 708 646 to request a quote and confirm availability.</p>
             <div className="flex flex-col sm:flex-row flex-wrap gap-3 sm:gap-4 justify-center mt-4 sm:mt-6">
               <a
                 className="cta-btn cta-call flex items-center justify-center gap-2 sm:gap-3 bg-[#dc2626] hover:bg-[#b70011] text-white px-6 sm:px-10 py-4 sm:py-5 rounded-lg font-call-to-action text-base transition-all shadow-xl"

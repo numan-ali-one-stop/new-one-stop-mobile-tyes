@@ -23,8 +23,8 @@ const GUIDES: GuideSummary[] = [
     image: '/images/tyre-tread-depth-check.webp',
     imageAlt: 'Mobile tyre fitter replacing a worn tyre on a wet day',
     readTime: '7 min read',
-    date: '2026-12-02',
-    published: '2 December 2026',
+    date: '2026-12-03',
+    published: '3 December 2026',
     category: 'Tyre Safety',
   },
   {

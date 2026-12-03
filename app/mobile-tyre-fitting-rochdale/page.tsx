@@ -317,7 +317,7 @@ export default function RochdalePage() {
                 A flat tyre can disrupt your commute, work schedule or journey home. Our mobile tyre fitting service brings the necessary equipment and suitable replacement tyres to your vehicle, provided the location is safe and accessible.
               </p>
               <p className="text-slate-600 mb-6 sm:mb-8 leading-relaxed text-base sm:text-lg">
-                One Stop Tyres 247 helps drivers across Rochdale arrange mobile tyre fitting, emergency tyre replacement and puncture assessments. Whether your vehicle is parked at home, outside your workplace or at a suitable roadside location, contact our team to check the available options. We cover Rochdale town centre and surrounding areas, including Heywood, Littleborough, Milnrow, Middleton, Newhey, Wardle, Castleton, Whitworth and Norden. Coverage and arrival times depend on your exact location and technician availability.
+                One Stop Mobile Tyres 24/7 helps drivers across Rochdale arrange mobile tyre fitting, emergency tyre replacement and puncture assessments. Whether your vehicle is parked at home, outside your workplace or at a suitable roadside location, contact our team to check the available options. We cover Rochdale town centre and surrounding areas, including Heywood, Littleborough, Milnrow, Middleton, Newhey, Wardle, Castleton, Whitworth and Norden. Coverage and arrival times depend on your exact location and technician availability.
               </p>
               <ul className="space-y-4 sm:space-y-5 text-left">
                 <FeatureItem
@@ -497,7 +497,7 @@ export default function RochdalePage() {
         <section className="py-12 sm:py-16 lg:py-20 px-4 sm:px-6 bg-[#f0edec] relative">
           <div className="max-w-3xl mx-auto text-center">
             <h2 className="font-h2 text-xl sm:text-2xl lg:text-h2 mb-4 sm:mb-5 leading-tight">Need Mobile Tyre Fitting in Rochdale?</h2>
-            <p className="font-body-lg text-base lg:text-lg text-[#5c403c] leading-relaxed mb-6 sm:mb-8">Whether you have a flat tyre at home, a puncture at work or an unexpected tyre problem during a journey, our team can help you check the available options. One Stop Tyres 247 provides mobile tyre fitting, emergency tyre replacement and puncture assessment across Rochdale and surrounding areas, subject to availability and safe access. Mobile tyre assistance at home, work or a suitable location — 24 hours a day, 7 days a week.</p>
+            <p className="font-body-lg text-base lg:text-lg text-[#5c403c] leading-relaxed mb-6 sm:mb-8">Whether you have a flat tyre at home, a puncture at work or an unexpected tyre problem during a journey, our team can help you check the available options. One Stop Mobile Tyres 24/7 provides mobile tyre fitting, emergency tyre replacement and puncture assessment across Rochdale and surrounding areas, subject to availability and safe access. Mobile tyre assistance at home, work or a suitable location — 24 hours a day, 7 days a week.</p>
             <div className="flex flex-col sm:flex-row flex-wrap gap-3 sm:gap-4 justify-center mt-4 sm:mt-6">
               <a
                 className="cta-btn cta-call flex items-center justify-center gap-2 sm:gap-3 bg-[#dc2626] hover:bg-[#b70011] text-white px-6 sm:px-10 py-4 sm:py-5 rounded-lg font-call-to-action text-base transition-all shadow-xl"

@@ -293,7 +293,7 @@ export default function SaddleworthPage() {
                 Saddleworth includes villages, residential areas and rural routes where reaching a traditional tyre garage may be inconvenient, especially when a tyre is damaged. Our mobile tyre fitting service brings tyre replacement and suitable puncture repair directly to your location, subject to availability and safe access.
               </p>
               <p className="text-slate-600 mb-4 sm:mb-6 leading-relaxed text-base sm:text-lg">
-                One Stop Tyres 247 provides mobile tyre fitting across Saddleworth, including Uppermill, Greenfield, Delph, Dobcross and Diggle. We can help with punctures, damaged tyres and emergency replacements at home, work or a suitable roadside location.
+                One Stop Mobile Tyres 24/7 provides mobile tyre fitting across Saddleworth, including Uppermill, Greenfield, Delph, Dobcross and Diggle. We can help with punctures, damaged tyres and emergency replacements at home, work or a suitable roadside location.
               </p>
               <p className="text-slate-600 leading-relaxed text-base sm:text-lg">
                 Whether you&apos;re travelling around the villages or need assistance close to Standedge, share your exact location and vehicle details when booking. We can check service availability, discuss suitable tyre options and provide an estimated arrival time.
@@ -504,7 +504,7 @@ export default function SaddleworthPage() {
         <section className="py-12 sm:py-16 lg:py-20 px-4 sm:px-6 bg-[#f0edec] relative">
           <div className="max-w-3xl mx-auto text-center">
             <h2 className="font-h2 text-xl sm:text-2xl lg:text-h2 mb-4 sm:mb-5 leading-tight">Need Mobile Tyre Fitting in Saddleworth?</h2>
-            <p className="font-body-lg text-base lg:text-lg text-[#5c403c] leading-relaxed mb-6 sm:mb-8">If you have a flat tyre in Uppermill, a puncture in Greenfield or a damaged tyre on a rural road, contact our team to arrange suitable assistance. One Stop Tyres 247 provides mobile tyre fitting, emergency tyre replacement and puncture repair across Saddleworth and nearby villages, subject to technician availability, tyre stock and safe access. Call 07759 708 646 to request a quote and confirm availability.</p>
+            <p className="font-body-lg text-base lg:text-lg text-[#5c403c] leading-relaxed mb-6 sm:mb-8">If you have a flat tyre in Uppermill, a puncture in Greenfield or a damaged tyre on a rural road, contact our team to arrange suitable assistance. One Stop Mobile Tyres 24/7 provides mobile tyre fitting, emergency tyre replacement and puncture repair across Saddleworth and nearby villages, subject to technician availability, tyre stock and safe access. Call 07759 708 646 to request a quote and confirm availability.</p>
             <div className="flex flex-col sm:flex-row flex-wrap gap-3 sm:gap-4 justify-center mt-4 sm:mt-6">
               <a
                 className="cta-btn cta-call flex items-center justify-center gap-2 sm:gap-3 bg-[#dc2626] hover:bg-[#b70011] text-white px-6 sm:px-10 py-4 sm:py-5 rounded-lg font-call-to-action text-base transition-all shadow-xl"

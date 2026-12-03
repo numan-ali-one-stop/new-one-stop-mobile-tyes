@@ -294,7 +294,7 @@ export default function GreenmountPage() {
                 A damaged or flat tyre can interrupt your journey at any time. Our mobile tyre fitting service brings professional equipment and suitable replacement tyres directly to your location in Greenmount, helping you avoid an unnecessary trip to a tyre centre.
               </p>
               <p className="text-slate-600 mb-4 sm:mb-6 leading-relaxed text-base sm:text-lg">
-                One Stop Tyres 247 provides mobile tyre fitting for drivers who need assistance at home, at work or at a safe roadside location. Whether you have a puncture, a worn tyre or damage that makes your vehicle unsafe to drive, our team can help you find a suitable solution.
+                One Stop Mobile Tyres 24/7 provides mobile tyre fitting for drivers who need assistance at home, at work or at a safe roadside location. Whether you have a puncture, a worn tyre or damage that makes your vehicle unsafe to drive, our team can help you find a suitable solution.
               </p>
               <p className="text-slate-600 leading-relaxed text-base sm:text-lg">
                 Our technicians assess whether a tyre can be repaired safely or needs replacing. Available options depend on the damage, tyre size, vehicle requirements and current stock.
@@ -451,7 +451,7 @@ export default function GreenmountPage() {
         <section className="py-12 sm:py-16 lg:py-20 px-4 sm:px-6 bg-[#f0edec] relative">
           <div className="max-w-3xl mx-auto text-center">
             <h2 className="font-h2 text-xl sm:text-2xl lg:text-h2 mb-4 sm:mb-5 leading-tight">Need Mobile Tyre Fitting in Greenmount?</h2>
-            <p className="font-body-lg text-base lg:text-lg text-[#5c403c] leading-relaxed mb-6 sm:mb-8">If you have a flat tyre at home, a puncture before work or an unexpected tyre problem during a journey, contact One Stop Tyres 247 for mobile tyre assistance. Call 07759 708 646 with your location and vehicle details. Our team will check technician availability, discuss suitable tyre options and provide an estimated arrival time.</p>
+            <p className="font-body-lg text-base lg:text-lg text-[#5c403c] leading-relaxed mb-6 sm:mb-8">If you have a flat tyre at home, a puncture before work or an unexpected tyre problem during a journey, contact One Stop Mobile Tyres 24/7 for mobile tyre assistance. Call 07759 708 646 with your location and vehicle details. Our team will check technician availability, discuss suitable tyre options and provide an estimated arrival time.</p>
             <div className="flex flex-col sm:flex-row flex-wrap gap-3 sm:gap-4 justify-center mt-4 sm:mt-6">
               <a
                 className="cta-btn cta-call flex items-center justify-center gap-2 sm:gap-3 bg-[#dc2626] hover:bg-[#b70011] text-white px-6 sm:px-10 py-4 sm:py-5 rounded-lg font-call-to-action text-base transition-all shadow-xl"

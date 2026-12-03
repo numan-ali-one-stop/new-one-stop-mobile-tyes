@@ -176,6 +176,9 @@ export function localBusinessSchema() {
     '@type': ['LocalBusiness', 'AutoRepair'],
     '@id': BUSINESS_ID,
     name: BUSINESS_NAME,
+    // Official name matches the Google Business Profile; the alternate is the domain-style name people search.
+    alternateName: 'One Stop Tyres 247',
+    legalName: 'One Stop Mobile Tyres Ltd',
     url: SITE_URL,
     parentOrganization: { '@id': `${SITE_URL}/#organization` },
     sameAs: SAME_AS,

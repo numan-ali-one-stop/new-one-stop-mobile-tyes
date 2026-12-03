@@ -340,7 +340,7 @@ export default function BlackleyPage() {
                 A damaged, punctured or worn tyre can make it difficult or unsafe to drive to a garage. Our <strong>mobile tyre fitting in Blackley</strong> service allows you to have your tyres fitted or replaced at a convenient location.
               </p>
               <p className="text-slate-600 mb-6 sm:mb-8 leading-relaxed text-base sm:text-lg">
-                One Stop Tyres 247 provides mobile tyre fitting across Blackley, including home, workplace and suitable roadside locations. Whether you need one tyre replaced or several tyres fitted, your mobile tyre fitter in Blackley can assess your requirements and carry out the work where it is safe and suitable. We carry budget, mid-range and premium mobile tyres in Blackley and provide tyre fitting across the M9 postcode, from Higher Blackley to Charlestown.
+                One Stop Mobile Tyres 24/7 provides mobile tyre fitting across Blackley, including home, workplace and suitable roadside locations. Whether you need one tyre replaced or several tyres fitted, your mobile tyre fitter in Blackley can assess your requirements and carry out the work where it is safe and suitable. We carry budget, mid-range and premium mobile tyres in Blackley and provide tyre fitting across the M9 postcode, from Higher Blackley to Charlestown.
               </p>
               <p className="text-[#FF4444] text-xs font-bold uppercase tracking-widest mb-3">Key Benefits</p>
               <ul className="space-y-4 sm:space-y-5 text-left">

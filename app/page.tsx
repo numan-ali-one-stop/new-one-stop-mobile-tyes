@@ -187,18 +187,18 @@ const faqSchema = {
     },
     {
       '@type': 'Question',
-      name: 'What is One Stop Tyres 247?',
+      name: 'What is One Stop Mobile Tyres 24/7?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'One Stop Tyres 247 provides professional tyre services across Greater Manchester, helping drivers with tyre repair, tyre fitting, replacement and 24/7 emergency tyre assistance.',
+        text: 'One Stop Mobile Tyres 24/7 provides professional tyre services across Greater Manchester, helping drivers with tyre repair, tyre fitting, replacement and 24/7 emergency tyre assistance.',
       },
     },
     {
       '@type': 'Question',
-      name: 'Why choose One Stop Tyres 247?',
+      name: 'Why choose One Stop Mobile Tyres 24/7?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'One Stop Tyres 247 focuses on fast, reliable and professional tyre service. Our qualified technicians provide clear advice, transparent pricing and practical tyre solutions to help you get safely back on the road.',
+        text: 'One Stop Mobile Tyres 24/7 focuses on fast, reliable and professional tyre service. Our qualified technicians provide clear advice, transparent pricing and practical tyre solutions to help you get safely back on the road.',
       },
     },
   ],
@@ -535,12 +535,12 @@ export default function Home() {
               a="We provide 24/7 emergency tyre assistance and tyre fitting for tyre-related problems. If you require car recovery in addition to tyre assistance, contact us with your location and vehicle details so we can confirm what help is available."
             />
             <FaqItem
-              q="What is One Stop Tyres 247?"
-              a="One Stop Tyres 247 provides professional tyre services across our service areas, helping drivers with tyre repair, tyre fitting, replacement and 24/7 emergency tyre assistance."
+              q="What is One Stop Mobile Tyres 24/7?"
+              a="One Stop Mobile Tyres 24/7 provides professional tyre services across our service areas, helping drivers with tyre repair, tyre fitting, replacement and 24/7 emergency tyre assistance."
             />
             <FaqItem
-              q="Why choose One Stop Tyres 247?"
-              a="One Stop Tyres 247 focuses on fast, reliable and professional tyre service. Our qualified technicians provide clear advice, transparent pricing and practical tyre solutions to help you get safely back on the road."
+              q="Why choose One Stop Mobile Tyres 24/7?"
+              a="One Stop Mobile Tyres 24/7 focuses on fast, reliable and professional tyre service. Our qualified technicians provide clear advice, transparent pricing and practical tyre solutions to help you get safely back on the road."
             />
           </div>
         </div>

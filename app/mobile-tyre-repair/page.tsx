@@ -227,7 +227,7 @@ export default function MobileTyreRepairPage() {
               Our technician will inspect the tyre to identify the cause and location of the puncture and assess its overall condition. If the damage is suitable for repair, we&apos;ll carry out the required work and check the tyre before you continue your journey.
             </p>
             <p className="text-slate-600 text-base leading-relaxed mb-8">
-              One Stop Tyres 247 provides <strong>mobile tyre puncture repair</strong> across our service areas, helping drivers deal with punctures at home, work or a suitable roadside location.
+              One Stop Mobile Tyres 24/7 provides <strong>mobile tyre puncture repair</strong> across our service areas, helping drivers deal with punctures at home, work or a suitable roadside location.
             </p>
 
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">

@@ -45,7 +45,7 @@ const faqs = [
   { q: 'Do I need to provide my location when booking?', a: 'Yes. Your current location helps us determine where assistance is required and provide an appropriate response.' },
   { q: 'Can roadside assistance fix my vehicle at the roadside?', a: 'If the problem can be safely resolved at the roadside, our technician will provide suitable assistance. More serious problems may require further repair.' },
   { q: 'Is roadside assistance available for emergencies?', a: 'Yes. Emergency roadside support is available 24/7 for suitable situations.' },
-  { q: 'How do I book roadside assistance?', a: "Contact One Stop Tyres 247 with your location and details of the problem. We'll assess your situation and advise you on the next steps." },
+  { q: 'How do I book roadside assistance?', a: "Contact One Stop Mobile Tyres 24/7 with your location and details of the problem. We'll assess your situation and advise you on the next steps." },
 ]
 
 const _faqSchema = faqSchema(faqs)
@@ -231,7 +231,7 @@ export default function RoadsideAssistancePage() {
               A vehicle breakdown can happen at any time, whether you&apos;re travelling to work, heading home or driving on a major route. Our <strong>roadside assistance</strong> services are designed to provide practical help when you need it most.
             </p>
             <p className="text-slate-600 text-base leading-relaxed mb-8">
-              One Stop Tyres 247 provides <strong>roadside support</strong> across our service areas, helping drivers deal with common vehicle and tyre-related problems. Our technicians assess the situation and provide the most suitable assistance based on the condition of your vehicle.
+              One Stop Mobile Tyres 24/7 provides <strong>roadside support</strong> across our service areas, helping drivers deal with common vehicle and tyre-related problems. Our technicians assess the situation and provide the most suitable assistance based on the condition of your vehicle.
             </p>
 
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">

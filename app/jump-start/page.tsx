@@ -241,7 +241,7 @@ export default function JumpStartPage() {
               A flat or discharged car battery can leave you stranded at home, at work or on the roadside. Our car battery jump starter service provides practical assistance when your vehicle won&apos;t start because of a battery problem.
             </p>
             <p className="text-slate-600 text-base leading-relaxed mb-8">
-              One Stop Tyres 247 provides professional battery jump start assistance across our service areas. Our technician assesses the battery and vehicle before carrying out a suitable jump start.
+              One Stop Mobile Tyres 24/7 provides professional battery jump start assistance across our service areas. Our technician assesses the battery and vehicle before carrying out a suitable jump start.
             </p>
 
             <div className="flex flex-col sm:flex-row flex-wrap gap-3 sm:justify-center lg:justify-start">

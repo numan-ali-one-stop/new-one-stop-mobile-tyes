@@ -293,7 +293,7 @@ export default function FailsworthPage() {
                 A flat or damaged tyre can disrupt your journey, whether you&apos;re commuting along Oldham Road, travelling on Ashton Road West or parked at home in Failsworth. Our mobile tyre fitting service brings the equipment and replacement tyres to your location, subject to availability and safe access.
               </p>
               <p className="text-slate-600 mb-4 sm:mb-6 leading-relaxed text-base sm:text-lg">
-                One Stop Tyres 247 provides mobile tyre replacement, emergency tyre assistance and puncture repair across Failsworth and the surrounding M35 postcode area. We can attend homes, workplaces and suitable roadside locations, helping you avoid the inconvenience of arranging a trip to a traditional tyre garage.
+                One Stop Mobile Tyres 24/7 provides mobile tyre replacement, emergency tyre assistance and puncture repair across Failsworth and the surrounding M35 postcode area. We can attend homes, workplaces and suitable roadside locations, helping you avoid the inconvenience of arranging a trip to a traditional tyre garage.
               </p>
               <p className="text-slate-600 leading-relaxed text-base sm:text-lg">
                 Whether you need a replacement tyre urgently or want to arrange fitting at home, contact our team with your vehicle details, tyre size and location.
@@ -499,7 +499,7 @@ export default function FailsworthPage() {
         <section className="py-12 sm:py-16 lg:py-20 px-4 sm:px-6 bg-[#f0edec] relative">
           <div className="max-w-3xl mx-auto text-center">
             <h2 className="font-h2 text-xl sm:text-2xl lg:text-h2 mb-4 sm:mb-5 leading-tight">Need Mobile Tyre Fitting in Failsworth?</h2>
-            <p className="font-body-lg text-base lg:text-lg text-[#5c403c] leading-relaxed mb-6 sm:mb-8">Whether you have a puncture at home, a damaged tyre at work or an unexpected tyre problem while travelling, contact our team to arrange suitable assistance. One Stop Tyres 247 provides mobile tyre fitting, emergency tyre replacement and puncture repair across Failsworth and nearby areas, subject to service and tyre availability. Call 07759 708 646 to request a quote and confirm availability.</p>
+            <p className="font-body-lg text-base lg:text-lg text-[#5c403c] leading-relaxed mb-6 sm:mb-8">Whether you have a puncture at home, a damaged tyre at work or an unexpected tyre problem while travelling, contact our team to arrange suitable assistance. One Stop Mobile Tyres 24/7 provides mobile tyre fitting, emergency tyre replacement and puncture repair across Failsworth and nearby areas, subject to service and tyre availability. Call 07759 708 646 to request a quote and confirm availability.</p>
             <div className="flex flex-col sm:flex-row flex-wrap gap-3 sm:gap-4 justify-center mt-4 sm:mt-6">
               <a
                 className="cta-btn cta-call flex items-center justify-center gap-2 sm:gap-3 bg-[#dc2626] hover:bg-[#b70011] text-white px-6 sm:px-10 py-4 sm:py-5 rounded-lg font-call-to-action text-base transition-all shadow-xl"

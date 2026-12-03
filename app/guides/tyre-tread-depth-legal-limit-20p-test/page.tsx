@@ -12,7 +12,7 @@ const SLUG = 'guides/tyre-tread-depth-legal-limit-20p-test'
 const PAGE_URL = `${SITE_URL}/${SLUG}`
 const HEADLINE = 'How to Check Your Tyre Tread Depth: UK Legal Limit and the 20p Test'
 const IMAGE = '/images/tyre-tread-depth-check.webp'
-const PUBLISHED = '2026-12-02'
+const PUBLISHED = '2026-12-03'
 
 export const metadata = {
   title: TITLE,
@@ -217,7 +217,7 @@ export default function TyreTreadDepthGuide() {
         crumb="Tyre Tread Depth UK"
         badge="Tyre Safety"
         title={HEADLINE}
-        published="2 December 2026"
+        published="3 December 2026"
         readTime="7 min read"
       />
 

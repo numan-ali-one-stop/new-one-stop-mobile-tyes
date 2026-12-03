@@ -302,7 +302,7 @@ export default function StockportPage() {
                 A damaged or flat tyre can disrupt your journey and make driving unsafe. Our mobile tyre fitting service brings tyre assistance directly to you, helping you avoid the inconvenience of travelling to a garage when your vehicle cannot be driven safely.
               </p>
               <p className="text-slate-600 mb-6 sm:mb-8 leading-relaxed text-base sm:text-lg">
-                One Stop Tyres 247 provides mobile tyre fitting and emergency tyre replacement across Stockport, including residential streets, workplaces and accessible roadside locations. We assess the condition of your tyre before recommending the appropriate solution. Whether you need a replacement after a blowout or a puncture inspection, our team can explain the available options and arrange a visit based on your location, tyre requirements and service availability.
+                One Stop Mobile Tyres 24/7 provides mobile tyre fitting and emergency tyre replacement across Stockport, including residential streets, workplaces and accessible roadside locations. We assess the condition of your tyre before recommending the appropriate solution. Whether you need a replacement after a blowout or a puncture inspection, our team can explain the available options and arrange a visit based on your location, tyre requirements and service availability.
               </p>
               <ul className="space-y-4 sm:space-y-5 text-left">
                 <FeatureItem icon="bolt" title="24/7 Mobile Tyre Fitting" desc="Tyres fitted at your home, workplace or roadside location." />
@@ -492,7 +492,7 @@ export default function StockportPage() {
         <section className="py-12 sm:py-16 lg:py-20 px-4 sm:px-6 bg-[#f0edec] relative">
           <div className="max-w-3xl mx-auto text-center">
             <h2 className="font-h2 text-xl sm:text-2xl lg:text-h2 mb-4 sm:mb-5 leading-tight">Need Mobile Tyre Fitting in Stockport?</h2>
-            <p className="font-body-lg text-base lg:text-lg text-[#5c403c] leading-relaxed mb-6 sm:mb-8">A puncture or damaged tyre does not have to mean an unnecessary trip to a garage. Contact One Stop Tyres 247 for mobile tyre fitting, emergency tyre replacement and puncture assessment across Stockport and nearby areas. Call us to explain your tyre problem, check availability and receive a quote before arranging your visit. Mobile tyre fitting at home, work or a suitable roadside location — available 24/7 in covered areas.</p>
+            <p className="font-body-lg text-base lg:text-lg text-[#5c403c] leading-relaxed mb-6 sm:mb-8">A puncture or damaged tyre does not have to mean an unnecessary trip to a garage. Contact One Stop Mobile Tyres 24/7 for mobile tyre fitting, emergency tyre replacement and puncture assessment across Stockport and nearby areas. Call us to explain your tyre problem, check availability and receive a quote before arranging your visit. Mobile tyre fitting at home, work or a suitable roadside location — available 24/7 in covered areas.</p>
             <div className="flex flex-col sm:flex-row flex-wrap gap-3 sm:gap-4 justify-center mt-4 sm:mt-6">
               <a className="cta-btn cta-call flex items-center justify-center gap-2 sm:gap-3 bg-[#dc2626] hover:bg-[#b70011] text-white px-6 sm:px-10 py-4 sm:py-5 rounded-lg font-call-to-action text-base transition-all shadow-xl" href="tel:+447759708646">
                 <span aria-hidden="true" data-nosnippet className="material-symbols-outlined text-xl sm:text-2xl">phone_in_talk</span>

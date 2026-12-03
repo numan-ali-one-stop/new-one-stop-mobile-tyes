@@ -311,7 +311,7 @@ export default function DelphPage() {
                 A damaged or flat tyre can disrupt your day, especially when you are away from home or travelling through the Saddleworth area. Our mobile tyre service brings professional fitting equipment and suitable replacement tyres directly to your location, wherever access and working conditions are safe.
               </p>
               <p className="text-slate-600 mb-4 sm:mb-6 leading-relaxed text-base sm:text-lg">
-                One Stop Tyres 247 provides mobile tyre fitting for drivers in Delph who need assistance with punctures, worn tyres or unexpected tyre damage. We can assess the condition of your tyre and advise whether a repair or replacement is the appropriate option.
+                One Stop Mobile Tyres 24/7 provides mobile tyre fitting for drivers in Delph who need assistance with punctures, worn tyres or unexpected tyre damage. We can assess the condition of your tyre and advise whether a repair or replacement is the appropriate option.
               </p>
               <p className="text-slate-600 leading-relaxed text-base sm:text-lg">
                 Our service is designed to make tyre maintenance and emergency assistance more convenient. Instead of arranging a trip to a garage, you can contact our team and check the available service for your vehicle and location.
@@ -535,7 +535,7 @@ export default function DelphPage() {
         <section className="py-12 sm:py-16 lg:py-20 px-4 sm:px-6 bg-[#f0edec] relative">
           <div className="max-w-3xl mx-auto text-center">
             <h2 className="font-h2 text-xl sm:text-2xl lg:text-h2 mb-4 sm:mb-5 leading-tight">Need Mobile Tyre Fitting in Delph?</h2>
-            <p className="font-body-lg text-base lg:text-lg text-[#5c403c] leading-relaxed mb-6 sm:mb-8">If you have a flat, punctured or damaged tyre, contact our team for convenient mobile tyre assistance in Delph. We can help you check the available repair or replacement options and arrange a suitable visit. One Stop Tyres 247 provides mobile tyre fitting, emergency tyre replacement and puncture assessment across Delph and surrounding Saddleworth areas, subject to availability and safe access. Call 07759 708 646 to request a quote and estimated arrival time.</p>
+            <p className="font-body-lg text-base lg:text-lg text-[#5c403c] leading-relaxed mb-6 sm:mb-8">If you have a flat, punctured or damaged tyre, contact our team for convenient mobile tyre assistance in Delph. We can help you check the available repair or replacement options and arrange a suitable visit. One Stop Mobile Tyres 24/7 provides mobile tyre fitting, emergency tyre replacement and puncture assessment across Delph and surrounding Saddleworth areas, subject to availability and safe access. Call 07759 708 646 to request a quote and estimated arrival time.</p>
             <div className="flex flex-col sm:flex-row flex-wrap gap-3 sm:gap-4 justify-center mt-4 sm:mt-6">
               <a
                 className="cta-btn cta-call flex items-center justify-center gap-2 sm:gap-3 bg-[#dc2626] hover:bg-[#b70011] text-white px-6 sm:px-10 py-4 sm:py-5 rounded-lg font-call-to-action text-base transition-all shadow-xl"

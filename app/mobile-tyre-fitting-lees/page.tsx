@@ -307,7 +307,7 @@ export default function LeesPage() {
                 A damaged tyre can interrupt your day, whether you&apos;re travelling along Lees Road, near High Street or heading towards Waterhead. Our mobile tyre fitting service brings tyre replacement and suitable repair services directly to your location, so you may not need to arrange a trip to a garage.
               </p>
               <p className="text-slate-600 mb-4 sm:mb-6 leading-relaxed text-base sm:text-lg">
-                One Stop Tyres 247 provides mobile tyre fitting across Lees and the surrounding OL4 postcode area. We can help with punctures, damaged tyres and replacement requirements at home, work or a safe roadside location, subject to access and availability.
+                One Stop Mobile Tyres 24/7 provides mobile tyre fitting across Lees and the surrounding OL4 postcode area. We can help with punctures, damaged tyres and replacement requirements at home, work or a safe roadside location, subject to access and availability.
               </p>
               <p className="text-slate-600 leading-relaxed text-base sm:text-lg">
                 If you&apos;re unsure whether your tyre can be repaired, contact us with your vehicle details and location. Our technician can assess the damage and advise whether a repair or replacement is appropriate.
@@ -514,7 +514,7 @@ export default function LeesPage() {
         <section className="py-12 sm:py-16 lg:py-20 px-4 sm:px-6 bg-[#f0edec] relative">
           <div className="max-w-3xl mx-auto text-center">
             <h2 className="font-h2 text-xl sm:text-2xl lg:text-h2 mb-4 sm:mb-5 leading-tight">Need Mobile Tyre Fitting in Lees?</h2>
-            <p className="font-body-lg text-base lg:text-lg text-[#5c403c] leading-relaxed mb-6 sm:mb-8">If you have a flat tyre at home, a puncture at work or a damaged tyre while travelling, contact our team to arrange suitable assistance. One Stop Tyres 247 provides mobile tyre fitting, emergency tyre replacement and puncture repair across Lees and nearby areas, subject to technician availability and the tyre required. Call 07759 708 646 to request a quote and check availability.</p>
+            <p className="font-body-lg text-base lg:text-lg text-[#5c403c] leading-relaxed mb-6 sm:mb-8">If you have a flat tyre at home, a puncture at work or a damaged tyre while travelling, contact our team to arrange suitable assistance. One Stop Mobile Tyres 24/7 provides mobile tyre fitting, emergency tyre replacement and puncture repair across Lees and nearby areas, subject to technician availability and the tyre required. Call 07759 708 646 to request a quote and check availability.</p>
             <div className="flex flex-col sm:flex-row flex-wrap gap-3 sm:gap-4 justify-center mt-4 sm:mt-6">
               <a
                 className="cta-btn cta-call flex items-center justify-center gap-2 sm:gap-3 bg-[#dc2626] hover:bg-[#b70011] text-white px-6 sm:px-10 py-4 sm:py-5 rounded-lg font-call-to-action text-base transition-all shadow-xl"

@@ -294,7 +294,7 @@ export default function AusterlandsPage() {
                 Professional Mobile Tyre Fitting in Austerlands
               </h2>
               <p className="text-slate-600 mb-4 sm:mb-6 leading-relaxed text-base sm:text-lg">
-                One Stop Tyres 247 provides mobile tyre fitting in Austerlands for drivers who need a convenient solution to tyre problems. Instead of travelling to a tyre centre, you can arrange for a technician to attend your location and assess the issue.
+                One Stop Mobile Tyres 24/7 provides mobile tyre fitting in Austerlands for drivers who need a convenient solution to tyre problems. Instead of travelling to a tyre centre, you can arrange for a technician to attend your location and assess the issue.
               </p>
               <p className="text-slate-600 mb-4 sm:mb-6 leading-relaxed text-base sm:text-lg">
                 We help drivers with punctures, worn tyres, damaged tyres and unexpected tyre failures. Depending on the condition of your tyre, we can carry out a suitable repair or recommend a replacement. We can also check available tyre options and confirm the price before work begins.
@@ -514,7 +514,7 @@ export default function AusterlandsPage() {
         <section className="py-12 sm:py-16 lg:py-20 px-4 sm:px-6 bg-[#f0edec] relative">
           <div className="max-w-3xl mx-auto text-center">
             <h2 className="font-h2 text-xl sm:text-2xl lg:text-h2 mb-4 sm:mb-5 leading-tight">Need Mobile Tyre Fitting in Austerlands?</h2>
-            <p className="font-body-lg text-base lg:text-lg text-[#5c403c] leading-relaxed mb-6 sm:mb-8">For a puncture, flat tyre or urgent replacement, contact One Stop Tyres 247 to arrange mobile tyre assistance in Austerlands. We can help you check suitable tyre options, confirm service availability and arrange fitting at your home, workplace or another safe and accessible location. Call 07759 708 646 to request a quote and estimated arrival time.</p>
+            <p className="font-body-lg text-base lg:text-lg text-[#5c403c] leading-relaxed mb-6 sm:mb-8">For a puncture, flat tyre or urgent replacement, contact One Stop Mobile Tyres 24/7 to arrange mobile tyre assistance in Austerlands. We can help you check suitable tyre options, confirm service availability and arrange fitting at your home, workplace or another safe and accessible location. Call 07759 708 646 to request a quote and estimated arrival time.</p>
             <div className="flex flex-col sm:flex-row flex-wrap gap-3 sm:gap-4 justify-center mt-4 sm:mt-6">
               <a
                 className="cta-btn cta-call flex items-center justify-center gap-2 sm:gap-3 bg-[#dc2626] hover:bg-[#b70011] text-white px-6 sm:px-10 py-4 sm:py-5 rounded-lg font-call-to-action text-base transition-all shadow-xl"

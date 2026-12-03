@@ -292,7 +292,7 @@ export default function BuryPage() {
                 Professional Mobile Tyre Fitting in Bury
               </h2>
               <p className="text-slate-600 mb-4 sm:mb-6 leading-relaxed text-base sm:text-lg">
-                A flat or damaged tyre can disrupt your plans and leave you unable to continue your journey safely. One Stop Tyres 247 provides mobile tyre fitting in Bury, bringing professional equipment and suitable replacement tyres directly to your vehicle.
+                A flat or damaged tyre can disrupt your plans and leave you unable to continue your journey safely. One Stop Mobile Tyres 24/7 provides mobile tyre fitting in Bury, bringing professional equipment and suitable replacement tyres directly to your vehicle.
               </p>
               <p className="text-slate-600 mb-4 sm:mb-6 leading-relaxed text-base sm:text-lg">
                 Our service covers Bury town centre and surrounding neighbourhoods, including Fairfield, Elton, Unsworth, Tottington, Radcliffe, Whitefield and Prestwich. We also assist drivers travelling along nearby routes such as the A56, A58 and M66.
@@ -470,7 +470,7 @@ export default function BuryPage() {
         <section className="py-12 sm:py-16 lg:py-20 px-4 sm:px-6 bg-[#f0edec] relative">
           <div className="max-w-3xl mx-auto text-center">
             <h2 className="font-h2 text-xl sm:text-2xl lg:text-h2 mb-4 sm:mb-5 leading-tight">Need Mobile Tyre Fitting in Bury?</h2>
-            <p className="font-body-lg text-base lg:text-lg text-[#5c403c] leading-relaxed mb-6 sm:mb-8">Whether you need a tyre fitted at home, a replacement at work or emergency assistance at the roadside, One Stop Tyres 247 can come to you. Contact us today for 24/7 mobile tyre fitting in Bury, tyre replacement and puncture repair. Call now for a quote and availability.</p>
+            <p className="font-body-lg text-base lg:text-lg text-[#5c403c] leading-relaxed mb-6 sm:mb-8">Whether you need a tyre fitted at home, a replacement at work or emergency assistance at the roadside, One Stop Mobile Tyres 24/7 can come to you. Contact us today for 24/7 mobile tyre fitting in Bury, tyre replacement and puncture repair. Call now for a quote and availability.</p>
             <div className="flex flex-col sm:flex-row flex-wrap gap-3 sm:gap-4 justify-center mt-4 sm:mt-6">
               <a
                 className="cta-btn cta-call flex items-center justify-center gap-2 sm:gap-3 bg-[#dc2626] hover:bg-[#b70011] text-white px-6 sm:px-10 py-4 sm:py-5 rounded-lg font-call-to-action text-base transition-all shadow-xl"
