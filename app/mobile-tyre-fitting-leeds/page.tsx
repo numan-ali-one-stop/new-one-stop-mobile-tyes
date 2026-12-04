@@ -7,6 +7,7 @@ import ReviewsCarousel from '@/components/ReviewsCarousel'
 import ReviewsCtas from '@/components/ReviewsCtas'
 import JsonLd from '@/components/JsonLd'
 import LocalAreaInfo from '@/components/LocalAreaInfo'
+import CityServiceGuide from '@/components/CityServiceGuide'
 import { pageServiceSchema, pageOrganizationSchema, pageWebsiteSchema, automotiveBusinessSchema } from '@/lib/schema'
 import { buildMetadata } from '@/lib/seo'
 import HeroMapBackground from '@/components/HeroMapBackground'
@@ -305,7 +306,7 @@ export default function LeedsPage() {
                 Expert Mobile Tyre Fitting Service Across Leeds
               </h2>
               <p className="text-slate-600 mb-6 sm:mb-8 leading-relaxed text-base sm:text-lg">
-                One Stop Tyres provides 24/7 mobile tyre fitting in Leeds, helping drivers get back on the road quickly when they experience a puncture, tyre blowout or damaged tyre.
+                One Stop Mobile Tyres 24/7 provides day-and-night mobile tyre fitting in Leeds, helping drivers get back on the road quickly when they experience a puncture, tyre blowout or damaged tyre.
                 Our mobile tyre experts come directly to your home, workplace or roadside location anywhere in Leeds and surrounding areas.
                 We supply and fit premium and budget tyres, carry out mobile puncture repairs where safe and suitable, and provide emergency tyre replacement services throughout Leeds.
                 If you&apos;re searching for mobile tyre fitting near me in Leeds, our same-day dispatch team is available day and night.
@@ -319,7 +320,7 @@ export default function LeedsPage() {
                 <FeatureItem
                   icon="engineering"
                   title="Emergency Tyre Replacement"
-                  desc="Fast replacement of damaged or unsafe tyres across Greater Manchester."
+                  desc="Fast replacement of damaged or unsafe tyres across Leeds."
                 />
                 <FeatureItem
                   icon="sell"
@@ -331,7 +332,45 @@ export default function LeedsPage() {
           </div>
         </section>
 
-        {/* ── 5. WHY BOLTON DRIVERS CHOOSE US ──────────────── */}
+        {/* ── 4b. LEEDS SERVICE GUIDE (unique local content) ─── */}
+        <CityServiceGuide
+          eyebrow="Leeds Mobile Tyre Services"
+          heading="Mobile Tyre Fitting, Repair and Replacement Across Leeds"
+          intro="Whether it is a slow puncture on your driveway in Roundhay or a blowout on the M621, our mobile tyre fitters bring the tyre, the tools and the balancing equipment to you. Here is how we handle the jobs we see most often across the LS postcodes."
+          sections={[
+            {
+              title: 'Emergency and mobile tyre replacement in Leeds',
+              body: 'Blowouts, sidewall cuts and tyres that have been driven on while flat cannot be repaired safely. We bring a new tyre in your size and fit and balance it where your car is, so you do not need to arrange recovery to a garage. Give us your registration or tyre size when you call and we will confirm what we can supply.',
+              link: { href: '/emergency-mobile-tyre-fitting', label: 'Emergency tyre fitting' },
+            },
+            {
+              title: 'Mobile puncture repair in Leeds',
+              body: 'A nail or screw in the central part of the tread can often be repaired to British Standard BS AU 159. Our fitter removes the tyre and checks the inside first. If the puncture is near the shoulder or sidewall, or the tyre has been run flat, we will explain why a replacement is the safe option before any work starts.',
+              link: { href: '/mobile-tyre-repair', label: 'Mobile tyre repair' },
+            },
+            {
+              title: 'At home or at work, anywhere in LS1 – LS29',
+              body: 'We fit tyres on driveways in Horsforth, Chapel Allerton and Roundhay, on terraced streets in Headingley and Hyde Park, and in workplace and retail car parks around the city centre and the White Rose area. All we need is a safe, reasonably level space next to the car, the locking wheel nut key if your car has one, and someone to meet the fitter.',
+              link: { href: '/home-tyre-fitting', label: 'Home tyre fitting' },
+            },
+            {
+              title: 'Flat tyre on the M621, M1 or M62?',
+              body: 'Parts of the M1 and M62 around Leeds are smart motorways without a permanent hard shoulder. If you get a flat, use an emergency area or leave at the next exit if it is safe, get out on the verge side and wait behind the barrier. Once you are somewhere safe, call us with your location and we will come to you.',
+              link: { href: '/motorway-tyre-replacement', label: 'Motorway tyre replacement' },
+            },
+            {
+              title: 'Nights, weekends and bank holidays',
+              body: 'Many tyre centres and mobile fleets in Leeds only book during weekday working hours. We take calls 24 hours a day, so a puncture after a late shift, a night out in the city centre or before an early flight from Leeds Bradford Airport does not have to wait until Monday.',
+            },
+            {
+              title: 'Locking wheel nuts, TPMS and run-flat tyres',
+              body: 'Lost the locking wheel nut key? We can remove locking nuts on the spot. We also fit run-flat tyres, van tyres and tyres for electric cars, and reset the tyre pressure monitoring system (TPMS) after fitting so the warning light goes off.',
+              link: { href: '/locking-nut-removal', label: 'Locking wheel nut removal' },
+            },
+          ]}
+        />
+
+        {/* ── 5. WHY LEEDS DRIVERS CHOOSE US ───────────────── */}
         <WhyChooseUs city="Leeds" image="/images/tyres-fitting-anywhere.webp" responseTitle="Same-Day Dispatch" responseDesc="Directly employed technicians dispatched the same day — at home, work, or roadside." />
 
         {/* ── 6. BRAND CAROUSEL ─────────────────────────────── */}
@@ -354,7 +393,31 @@ export default function LeedsPage() {
             },
             {
               q: 'What areas of Leeds do you cover?',
-              a: 'We cover Leeds city/town centre and the surrounding LS1 – LS29 postcode area, including the main commuter routes in and out of Leeds.',
+              a: 'We cover Leeds city centre and the LS1 – LS29 postcode area, including Headingley, Roundhay, Chapel Allerton, Horsforth, Kirkstall, Armley, Beeston, Seacroft, Morley and Pudsey, and the main routes such as the A6110 Outer Ring Road, the A64 and the M621.',
+            },
+            {
+              q: 'How much does mobile tyre fitting cost in Leeds?',
+              a: 'The price depends on your tyre size, the brand you choose (budget, mid-range or premium) and whether the tyre can be repaired or needs replacing. Send us your registration or tyre size and postcode and we will give you a price before anything is booked, so you know the cost upfront.',
+            },
+            {
+              q: 'How long does mobile tyre fitting take?',
+              a: 'Once our fitter arrives, replacing or repairing a single tyre usually takes well under an hour, including balancing. Jobs can take longer if a locking wheel nut key is missing or a wheel nut is seized.',
+            },
+            {
+              q: 'Is a mobile tyre fitter as good as going to a garage?',
+              a: 'For most cars, yes. Our vans carry the same tyre-changing and wheel-balancing equipment a tyre centre uses, so the tyre is fitted and balanced properly where your car is parked. Jobs that need the car lifted for wheel alignment still need a garage.',
+            },
+            {
+              q: 'Do you fit van tyres and run-flat tyres in Leeds?',
+              a: 'Yes. We fit van tyres, run-flat tyres and tyres for electric and hybrid cars. Let us know your tyre size when you call so we can bring the right tyre.',
+            },
+            {
+              q: 'I am driving on a space-saver spare. How far can I go?',
+              a: 'Most space-saver spares are limited to 50mph and are only meant to get you to a tyre fitter, not for everyday driving. Check the label on the wheel or your handbook, and call us so we can replace your damaged tyre where you are.',
+            },
+            {
+              q: 'Can you help if my locking wheel nut key is missing?',
+              a: 'Yes. We can remove locking wheel nuts without the key and fit standard nuts so you can carry on. Let us know when you call so we bring the right tools.',
             },
             {
               q: 'Can I get same-day tyre fitting booked in Leeds?',

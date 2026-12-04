@@ -34,7 +34,7 @@ const _automotiveBusinessSchema = automotiveBusinessSchema({
 })
 
 export const metadata = buildMetadata({
-  title: 'Mobile Tyre Fitting Bury | 24/7 Tyre Replacement',
+  title: 'Mobile Tyre Fitting Bury, Greater Manchester | 24/7 Service',
   description:
     'Need mobile tyre fitting in Bury? Get 24/7 tyre fitting, emergency tyre replacement and puncture repair at home, work or roadside.',
   path: '/mobile-tyre-fitting-bury',
@@ -448,6 +448,7 @@ export default function BuryPage() {
           canonical="https://onestoptyres247.co.uk/mobile-tyre-fitting-bury"
           city="Bury"
           faqs={[
+            { q: 'How long does mobile tyre fitting take in Bury?', a: 'Once our fitter arrives, repairing or replacing a single tyre usually takes well under an hour, including balancing. A missing locking wheel nut key or seized wheel nuts can add time.' },
             { q: 'Do you provide 24/7 mobile tyre fitting in Bury?', a: 'Yes. Our mobile tyre fitting service operates 24/7 across Bury, subject to technician and tyre availability.' },
             { q: 'Can I book same-day mobile tyre fitting in Bury?', a: 'Yes. Same-day appointments are available for many tyre sizes. Availability depends on your location, the tyre required and current callout demand.' },
             { q: 'How quickly can a technician reach me in Bury?', a: 'The advertised average response time is around 20–30 minutes. Actual arrival times vary according to traffic, location and technician availability.' },

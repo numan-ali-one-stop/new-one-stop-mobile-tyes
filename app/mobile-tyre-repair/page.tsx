@@ -9,6 +9,7 @@ import HeroQuoteSection from '@/components/HeroQuoteSection'
 import GoogleReviewsSection from '@/components/GoogleReviewsSection'
 import ServicesSection from '@/components/ServicesSection'
 import HeroBadge from '@/components/HeroBadge'
+import ServiceLocationLinks from '@/components/ServiceLocationLinks'
 
 export const metadata = buildMetadata({
   title: 'Mobile Tyre Repair Near You | 24/7 Puncture Repair',
@@ -37,6 +38,9 @@ const faqs = [
   { q: 'Do you provide mobile puncture repair?', a: 'Yes. Our mobile puncture repair service allows us to assess and repair suitable punctures at a convenient location.' },
   { q: 'Do you provide emergency puncture repair?', a: 'Yes. We provide emergency puncture repair for suitable situations, subject to your location and the condition of the tyre.' },
   { q: 'How do I know if my tyre can be repaired?', a: 'The tyre needs to be inspected first. The location and size of the damage, along with the overall condition of the tyre, help determine whether a safe repair is possible.' },
+  { q: 'What is BS AU 159 and why does it matter?', a: 'BS AU 159 is the British Standard for tyre repairs. For car tyres, it only allows a repair within the central three-quarters of the tread, where the damage is no more than 6mm across, and only after the tyre has been removed and checked inside. We follow it so a repaired tyre is safe to keep using.' },
+  { q: 'Can a puncture in the sidewall or shoulder of a tyre be repaired?', a: 'No. Damage in the sidewall or the shoulder, the curved edge between the tread and the sidewall, is outside the area that can be repaired safely, because that part of the tyre flexes constantly as you drive. A tyre with sidewall damage needs replacing, and we can fit a new one where you are.' },
+  { q: 'Can a tyre that has been driven on while flat be repaired?', a: 'Often not. Driving on a flat tyre can damage the inside of the tyre even when the outside looks fine. Our technician removes the tyre to check the inner lining, and if it is damaged the tyre must be replaced.' },
   { q: 'What causes a tyre puncture?', a: 'Punctures can be caused by nails, screws, glass, sharp road debris and other objects that penetrate the tyre.' },
   { q: 'Can you fix a puncture caused by a nail or screw?', a: 'A puncture caused by a nail or screw may be repairable, but the tyre must be inspected to confirm that the damage is suitable for a safe repair.' },
   { q: 'How long does tyre puncture repair take?', a: 'The time depends on the type and location of the damage and the condition of the tyre. Once inspected, the technician can give you a better indication of the time required.' },
@@ -408,6 +412,10 @@ export default function MobileTyreRepairPage() {
           </div>
         </div>
       </section>
+
+
+      <ServiceLocationLinks service="Puncture Repair" />
+
 
 
       {/* ── 7. FAQ ───────────────────────────────────────────────────── */}

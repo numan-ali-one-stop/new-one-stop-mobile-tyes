@@ -102,6 +102,26 @@ export const DETAILS_OLDHAM_ROCHDALE: Record<string, LocalDetail> = {
     scenarios: "Werneth call-outs include residents near Werneth Park and drivers on the A62 Manchester Road into Oldham.",
     parking: "Terraced streets mean kerbside work. We avoid working on Manchester Road itself.",
   },
+  greenfield: {
+    scenarios: "Greenfield call-outs include residents near the railway station and drivers on the A669 Chew Valley Road heading up towards Dovestone.",
+    parking: "We use the station car park or quieter lanes off Shaw Hall Bank Road rather than stopping on the A669.",
+  },
+  clarksfield: {
+    scenarios: "Clarksfield call-outs are mostly residents on the terraced streets off Ashton Road, plus drivers on that route into Oldham town centre.",
+    parking: "Kerbside work on the residential side streets, away from the Ashton Road traffic.",
+  },
+  coldhurst: {
+    scenarios: "Coldhurst call-outs include residents around Honeywell Lane and drivers on the A663 Rochdale Road just north of Oldham town centre.",
+    parking: "Kerbside work on the residential streets off Rochdale Road, away from the main carriageway.",
+  },
+  westwood: {
+    scenarios: "Westwood call-outs include residents near Westwood Park and drivers on Union Street West between Oldham and Chadderton.",
+    parking: "Side streets around the estate give us safe space to work.",
+  },
+  bardsley: {
+    scenarios: "Bardsley call-outs include residents around Bardsley Vale and drivers on the A627 Ashton Road towards Ashton-under-Lyne.",
+    parking: "We use the village side streets off Ashton Road rather than stopping on the main road.",
+  },
 
   // ── Rochdale ────────────────────────────────────────────────────────
   rochdale: {

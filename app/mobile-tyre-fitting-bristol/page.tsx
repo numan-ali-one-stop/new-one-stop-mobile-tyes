@@ -292,7 +292,7 @@ export default function BristolPage() {
                 Expert Mobile Tyre Fitting Service Across Bristol
               </h2>
               <p className="text-slate-600 mb-6 sm:mb-8 leading-relaxed text-base sm:text-lg">
-                One Stop Tyres provides 24/7 mobile tyre fitting in Bristol, helping drivers get back on the road quickly when they experience a puncture, tyre blowout or damaged tyre.
+                One Stop Mobile Tyres 24/7 provides day-and-night mobile tyre fitting in Bristol, helping drivers get back on the road quickly when they experience a puncture, tyre blowout or damaged tyre.
                 Our mobile tyre experts come directly to your home, workplace or roadside location anywhere in Bristol and surrounding areas.
                 We supply and fit premium and budget tyres, carry out mobile puncture repairs where safe and suitable, and provide emergency tyre replacement services throughout Bristol.
                 If you&apos;re searching for mobile tyre fitting near me in Bristol, our same-day dispatch team is available day and night.
@@ -306,7 +306,7 @@ export default function BristolPage() {
                 <FeatureItem
                   icon="engineering"
                   title="Emergency Tyre Replacement"
-                  desc="Fast replacement of damaged or unsafe tyres across Greater Manchester."
+                  desc="Fast replacement of damaged or unsafe tyres across Bristol."
                 />
                 <FeatureItem
                   icon="sell"

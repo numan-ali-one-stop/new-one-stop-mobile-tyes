@@ -26,6 +26,11 @@ export const EXTRA_2: Record<string, string> = {
   springhead: "Springhead is a short drive from our base, so we can usually reach you quickly. Tell us whether the car is on a drive or on the street, and whether it is on a slope. Your registration helps us bring the right tyre first time.",
   waterhead: "Avoid stopping where the A62 and A672 split, as traffic moves quickly there. Turn into a residential street or car park instead. If you are near Strinesdale reservoirs, tell us which car park you are in and send a map pin.",
   werneth: "If you are on Manchester Road, turn into a side street before calling. On the terraced streets near Werneth Park, tell us if there is space beside the car. Your registration helps us check the tyre size before we set off.",
+  greenfield: "If you are on the A669 Chew Valley Road, pull into the station car park or a side street before calling. Your registration helps us check the tyre size before we set off.",
+  clarksfield: "If you are on Ashton Road, turn into one of the side streets before calling. Your registration helps us check the tyre size before we set off.",
+  coldhurst: "If you are on Rochdale Road, turn into a side street off Honeywell Lane before calling. Your registration helps us check the tyre size before we set off.",
+  westwood: "If you are on Union Street West, pull into a side street near Westwood Park before calling. Your registration helps us check the tyre size before we set off.",
+  bardsley: "If you are on Ashton Road, turn into one of the village side streets before calling. Your registration helps us check the tyre size before we set off.",
 
   // ── Rochdale ────────────────────────────────────────────────────────
   rochdale: "Tell us whether you are in the town centre, at Rochdale Riverside, at Kingsway Business Park or at home. If you are on the M62 or A627(M), leave at the next junction and stop in a side street or car park. Your registration helps us bring the right tyre first time.",

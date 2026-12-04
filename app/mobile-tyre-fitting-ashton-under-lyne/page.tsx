@@ -8,6 +8,7 @@ import ReviewsCarousel from '@/components/ReviewsCarousel'
 import ReviewsCtas from '@/components/ReviewsCtas'
 import JsonLd from '@/components/JsonLd'
 import LocalAreaInfo from '@/components/LocalAreaInfo'
+import CityServiceGuide from '@/components/CityServiceGuide'
 import { serviceSchema } from '@/lib/schema'
 import HeroMapBackground from '@/components/HeroMapBackground'
 import HeroCtaButtons from '@/components/HeroCtaButtons'
@@ -194,7 +195,7 @@ export default function AshtonUnderLynePage() {
                 Expert Mobile Tyre Fitting Service Across Ashton-under-Lyne
               </h2>
               <p className="text-slate-600 mb-6 sm:mb-8 leading-relaxed text-base sm:text-lg">
-                One Stop Tyres provides 24/7 mobile tyre fitting in Ashton-under-Lyne, helping drivers get back on the road quickly when they experience a puncture, tyre blowout or damaged tyre.
+                One Stop Mobile Tyres 24/7 provides day-and-night mobile tyre fitting in Ashton-under-Lyne, helping drivers get back on the road quickly when they experience a puncture, tyre blowout or damaged tyre.
                 Our mobile tyre experts come directly to your home, workplace or roadside location anywhere in Ashton-under-Lyne and surrounding areas.
                 We supply and fit premium and budget tyres, carry out mobile puncture repairs where safe and suitable, and provide emergency tyre replacement services throughout Ashton-under-Lyne.
                 If you&apos;re searching for mobile tyre fitting near me in Ashton-under-Lyne, our fast response team is available day and night.
@@ -209,6 +210,43 @@ export default function AshtonUnderLynePage() {
         </section>
 
         {/* ── 5. WHY CHOOSE US */}
+        <CityServiceGuide
+          eyebrow="Ashton-under-Lyne Mobile Tyre Services"
+          heading="Mobile Tyre Fitting, Puncture Repair and Replacement in Ashton-under-Lyne"
+          intro="Our base at Alliance Mill in Oldham is only a few miles from Ashton, so Ashton-under-Lyne and the OL6 and OL7 postcodes are among the quickest areas for us to reach. Here is what we can do once our mobile tyre fitter is with you."
+          sections={[
+            {
+              title: 'Ashton Moss, Snipe and M60 Junction 23',
+              body: 'The retail parks at Ashton Moss and Snipe sit right next to M60 Junction 23, and their car parks are a safe place for us to change a tyre. If you pick up a puncture on the motorway, come off at Junction 23 if you can do so safely and park up there, and we will come to you.',
+              link: { href: '/motorway-tyre-replacement', label: 'Motorway tyre replacement' },
+            },
+            {
+              title: 'Town centre, market and hospital car parks',
+              body: 'We fit tyres around Ashton Market, near the Metrolink stop, off Stamford Street and in car parks around Tameside General Hospital, including for staff finishing a late or night shift. Tell us which car park and level you are on so the fitter can find you quickly.',
+            },
+            {
+              title: 'Emergency and mobile tyre replacement in Ashton',
+              body: 'A blowout or sidewall damage cannot be repaired. We bring a new tyre in your size, with budget, mid-range and premium options, and fit and balance it where your car is parked. Send your registration and we will confirm the tyre and price before we set off.',
+              link: { href: '/emergency-mobile-tyre-fitting', label: 'Emergency tyre fitting' },
+            },
+            {
+              title: 'Mobile puncture repair in Ashton',
+              body: 'A nail or screw in the central part of the tread can often be repaired to BS AU 159, which costs much less than a new tyre. We check the inside of the tyre first, and if a repair is not safe we explain why.',
+              link: { href: '/mobile-tyre-repair', label: 'Mobile tyre repair' },
+            },
+            {
+              title: 'Home fitting on Ashton estates and terraces',
+              body: 'From driveways towards Hurst and Hartshead to terraced streets close to the town centre, we fit tyres at home so you do not have to drive on a damaged tyre. Kerbside is fine as long as there is space to work safely beside the wheel.',
+              link: { href: '/home-tyre-fitting', label: 'Home tyre fitting' },
+            },
+            {
+              title: 'Locking nuts, TPMS and flat batteries',
+              body: 'We can remove locking wheel nuts without the key, reset TPMS warning lights after a tyre change and jump start a flat battery, 24 hours a day across Ashton and the rest of Tameside.',
+              link: { href: '/locking-nut-removal', label: 'Locking wheel nut removal' },
+            },
+          ]}
+        />
+
         <WhyChooseUs city="Ashton-under-Lyne" image="/images/tyre-fitting-in-emergency.webp" />
 
         {/* ── 6. BRAND CAROUSEL */}
@@ -229,6 +267,10 @@ export default function AshtonUnderLynePage() {
           { q: 'How fast can you reach Ashton-under-Lyne town centre?', a: 'Typically, our nearest technician can be with you in Ashton-under-Lyne town centre within 20-30 minutes, depending on traffic on the A635 and Manchester Road.' },
           { q: 'Do you cover the M60 near Ashton (Junctions 23-24)?', a: 'Yes. Our vehicles carry high-intensity safety lighting to carry out safe roadside tyre changes near the M60 Ashton junctions, including the Hooley Hill and Denton interchange.' },
           { q: 'Do you cover Stalybridge, Dukinfield and Audenshaw as well?', a: 'Yes, we cover the whole of Ashton-under-Lyne and the surrounding Tameside towns including Stalybridge, Dukinfield, Audenshaw and Mossley, with 24/7 availability.' },
+          { q: 'How much does mobile tyre fitting cost in Ashton-under-Lyne?', a: 'The price depends on your tyre size, the brand you choose and whether the tyre can be repaired. Send us your registration or tyre size and we will confirm the full price before we book the job.' },
+          { q: 'How long does mobile tyre fitting take?', a: 'Once the fitter arrives, a single tyre usually takes well under an hour to repair or replace, including balancing. A missing locking wheel nut key or seized nuts can add time.' },
+          { q: 'Can you replace my tyre in the Ashton Moss or Snipe retail park car park?', a: 'Yes. Retail park car parks are a safe place for us to work. Tell us which car park and roughly where you are parked, and our fitter will come to you.' },
+          { q: 'Do you fit van, run-flat and electric car tyres in Ashton?', a: 'Yes. Let us know the tyre size printed on the sidewall when you call so we can bring the right van, run-flat or EV tyre.' },
           { q: 'Can you fit tyres near Ashton Market or the town centre?', a: 'Absolutely. We regularly attend Ashton town centre, including car parks near the Metrolink terminus, Ashton Market and Cavendish Street, fitting tyres wherever it is safe to park.' },
         ]} />
 

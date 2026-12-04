@@ -465,6 +465,7 @@ export default function StockportPage() {
           canonical="https://onestoptyres247.co.uk/mobile-tyre-fitting-stockport"
           city="Stockport"
           faqs={[
+            { q: 'How long does mobile tyre fitting take in Stockport?', a: 'Once our fitter arrives, repairing or replacing a single tyre usually takes well under an hour, including balancing. A missing locking wheel nut key or seized wheel nuts can add time.' },
             { q: 'Do you provide mobile tyre fitting in Stockport 24/7?', a: 'Yes, our mobile tyre fitting service operates 24 hours a day in covered areas. Contact us to confirm technician availability and arrange assistance for your location.' },
             { q: 'How quickly can a mobile tyre fitter reach me in Stockport?', a: 'The current service page gives a typical response estimate of around 20–30 minutes. This is not guaranteed; actual arrival time depends on your postcode, traffic, weather, technician availability and the work required. Confirm the estimated arrival time when booking.' },
             { q: 'Can you fit a tyre at my home in Stockport?', a: 'Yes. We can arrange mobile tyre fitting at your home where there is sufficient space and safe access for the technician to work.' },

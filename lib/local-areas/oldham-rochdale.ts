@@ -152,6 +152,36 @@ export const OLDHAM_ROCHDALE: Record<string, LocalArea> = {
     near: ['Oldham', 'Chadderton', 'Hollinwood', 'Hathershaw'],
     note: "We cover Werneth and Coppice, around Werneth Park and the A62 Manchester Road, just minutes from Oldham town centre.",
   },
+  greenfield: {
+    pc: ['OL3'],
+    roads: ['Chew Valley Road (A669)', 'Shaw Hall Bank Road'],
+    near: ['Uppermill', 'Grasscroft', 'Dobcross', 'Saddleworth'],
+    note: "Greenfield sits in Saddleworth on the A669 Chew Valley Road, by Greenfield railway station and the route up to Dovestone Reservoir. We cover the village and the surrounding hillside lanes.",
+  },
+  clarksfield: {
+    pc: ['OL4'],
+    roads: ['Ashton Road (A627)', 'Waterloo Street'],
+    near: ['Oldham', 'Glodwick', 'Waterhead', 'Fitton Hill'],
+    note: "Clarksfield is the terraced-street area just east of Oldham town centre, off Ashton Road and Waterloo Street. We cover it along with neighbouring Glodwick and Waterhead.",
+  },
+  coldhurst: {
+    pc: ['OL1'],
+    roads: ['Rochdale Road (A663)', 'Honeywell Lane'],
+    near: ['Oldham', 'Westwood', 'Derker', 'Sholver'],
+    note: "Coldhurst is the inner Oldham district just north of the town centre, around Rochdale Road and Honeywell Lane. We cover it along with neighbouring Westwood and Derker.",
+  },
+  westwood: {
+    pc: ['OL1', 'OL9'],
+    roads: ['Union Street West', 'Westwood Park'],
+    near: ['Coldhurst', 'Chadderton', 'Oldham', 'Derker'],
+    note: "Westwood sits between Oldham town centre and Chadderton, around Westwood Park. We cover the estate and the surrounding streets.",
+  },
+  bardsley: {
+    pc: ['OL8'],
+    roads: ['Ashton Road (A627)', 'Bardsley Vale'],
+    near: ['Hathershaw', 'Werneth', 'Limeside', 'Oldham'],
+    note: "Bardsley is the village on the eastern edge of Oldham towards Ashton-under-Lyne, around Ashton Road and Bardsley Vale. We cover it along with neighbouring Hathershaw.",
+  },
 
   // ── Rochdale ────────────────────────────────────────────────────────
   rochdale: {

@@ -6,7 +6,7 @@ import HeroQuoteSection from '@/components/HeroQuoteSection'
 import HowItWorksSteps from '@/components/HowItWorksSteps'
 import ReviewsCtas from '@/components/ReviewsCtas'
 import HeroTrustBadges, { DEFAULT_TRUST_BADGES, type TrustBadge } from '@/components/HeroTrustBadges'
-import { GOOGLE_REVIEWS_URL, PHONE, PHONE_TEL } from '@/lib/constants'
+import { GOOGLE_REVIEWS_URL, PHONE, PHONE_TEL, RATING, REVIEW_COUNT } from '@/lib/constants'
 import { breadcrumbSchema, faqSchema, serviceSchema, SITE_URL } from '@/lib/schema'
 
 /**
@@ -253,7 +253,7 @@ export default function AdsLandingPage({
                 rel="noopener noreferrer"
                 className="text-[#b70011] font-bold underline hover:text-red-700 transition-colors"
               >
-                5.0 Stars Throughout Across 1,200+ Verified Driver Reviews
+                {RATING} Stars Throughout Across {REVIEW_COUNT} Verified Driver Reviews
               </a>
             </p>
           </div>

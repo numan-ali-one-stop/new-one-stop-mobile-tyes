@@ -9,6 +9,7 @@ import HeroQuoteSection from '@/components/HeroQuoteSection'
 import GoogleReviewsSection from '@/components/GoogleReviewsSection'
 import ServicesSection from '@/components/ServicesSection'
 import HeroBadge from '@/components/HeroBadge'
+import ServiceLocationLinks from '@/components/ServiceLocationLinks'
 
 export const metadata = buildMetadata({
   title: 'TPMS Reset Near You | Mobile Sensor Diagnostics 24/7',
@@ -323,6 +324,10 @@ export default function TpmsResetPage() {
           </div>
         </div>
       </section>
+
+
+      <ServiceLocationLinks service="TPMS Reset" />
+
 
 
       {/* ── 5. FAQ ───────────────────────────────────────────────────── */}

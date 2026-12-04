@@ -490,6 +490,7 @@ export default function TamesidePage() {
           canonical="https://onestoptyres247.co.uk/mobile-tyre-fitting-tameside"
           city="Tameside"
           faqs={[
+            { q: 'How long does mobile tyre fitting take in Tameside?', a: 'Once our fitter arrives, repairing or replacing a single tyre usually takes well under an hour, including balancing. A missing locking wheel nut key or seized wheel nuts can add time.' },
             { q: 'Do you provide mobile tyre fitting in Tameside 24/7?', a: 'Yes. Our mobile tyre fitting service operates 24 hours a day in covered areas. Contact us to confirm availability and arrange a visit.' },
             { q: 'How quickly can a mobile tyre fitter reach me in Tameside?', a: 'The website advertises a typical response estimate of around 20–30 minutes. This is not guaranteed; actual arrival time depends on your exact location, traffic, weather, technician availability and the work required. Confirm the estimate when booking.' },
             { q: 'Do you offer emergency tyre replacement in Tameside?', a: 'Yes. We offer emergency tyre replacement in covered areas, subject to the correct tyre being available and safe access to the vehicle.' },

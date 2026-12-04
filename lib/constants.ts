@@ -13,7 +13,7 @@ export const RESPONSE_TIME = '20–30 minutes'
 /** Google reviews page — every rating badge on the site links here. */
 export const GOOGLE_REVIEWS_URL = 'https://g.page/r/CXV5aVUj79tOEBM/review'
 export const RATING = '5.0'
-export const REVIEW_COUNT = '1,200+'
+export const REVIEW_COUNT = '1,300+'
 /** 24 Hour Emergency Tyres landing page (URL kept as-is because Google Ads already points at it). */
 export const ADS_LANDING_PATH = '/emergency-mobile-tyre-fitting'
 export const MOBILE_TYRE_REPLACEMENT_PATH = '/mobile-tyre-replacement'

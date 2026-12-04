@@ -9,6 +9,7 @@ import HeroQuoteSection from '@/components/HeroQuoteSection'
 import GoogleReviewsSection from '@/components/GoogleReviewsSection'
 import ServicesSection from '@/components/ServicesSection'
 import HeroBadge from '@/components/HeroBadge'
+import ServiceLocationLinks from '@/components/ServiceLocationLinks'
 
 export const metadata = buildMetadata({
   title: 'Locking Wheel Nut Removal Near You | 24/7 Mobile Service',
@@ -335,6 +336,10 @@ export default function LockingNutRemovalPage() {
           </div>
         </div>
       </section>
+
+
+      <ServiceLocationLinks service="Locking Wheel Nut Removal" />
+
 
 
       {/* ── 5. FAQ ───────────────────────────────────────────────────── */}

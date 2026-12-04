@@ -10,6 +10,7 @@ import HeroQuoteSection from '@/components/HeroQuoteSection'
 import GoogleReviewsSection from '@/components/GoogleReviewsSection'
 import ServicesSection from '@/components/ServicesSection'
 import HeroBadge from '@/components/HeroBadge'
+import ServiceLocationLinks from '@/components/ServiceLocationLinks'
 
 export const metadata = buildMetadata({
   title: 'Home Tyre Fitting Near You | 24/7 Tyre Replacement at Home',
@@ -477,6 +478,10 @@ export default function HomeTyreFittingPage() {
           </div>
         </div>
       </section>
+
+
+      <ServiceLocationLinks service="Home Tyre Fitting" />
+
 
 
       {/* ── 7. FAQ ───────────────────────────────────────────────────── */}

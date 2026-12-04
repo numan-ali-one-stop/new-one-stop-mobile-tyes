@@ -1,11 +1,11 @@
-import { GOOGLE_REVIEWS_URL, RATING } from '@/lib/constants'
+import { GOOGLE_REVIEWS_URL, RATING, REVIEW_COUNT } from '@/lib/constants'
 
 export type TrustBadge = { icon: string; iconClass: string; text: string; href?: string }
 
 /** Rating / arrival / coverage pills shown under the hero call buttons on every page.
  *  The rating pill always links to the Google reviews. */
 export const DEFAULT_TRUST_BADGES: TrustBadge[] = [
-  { icon: 'star', iconClass: 'text-yellow-400', text: `${RATING} Stars Throughout (1,200+ Driver Reviews)`, href: GOOGLE_REVIEWS_URL },
+  { icon: 'star', iconClass: 'text-yellow-400', text: `${RATING} Stars Throughout (${REVIEW_COUNT} Driver Reviews)`, href: GOOGLE_REVIEWS_URL },
   { icon: 'timer', iconClass: 'text-[#FF4444]', text: '20–30 Minute Rapid Arrival' },
   { icon: 'local_shipping', iconClass: 'text-[#FF4444]', text: '24/7 Mobile Tyre Fitters' },
 ]

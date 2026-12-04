@@ -9,6 +9,7 @@ import HeroQuoteSection from '@/components/HeroQuoteSection'
 import GoogleReviewsSection from '@/components/GoogleReviewsSection'
 import ServicesSection from '@/components/ServicesSection'
 import HeroBadge from '@/components/HeroBadge'
+import ServiceLocationLinks from '@/components/ServiceLocationLinks'
 
 export const metadata = buildMetadata({
   title: '24/7 Car Battery Jump Start Service Near You',
@@ -434,6 +435,10 @@ export default function JumpStartPage() {
           </div>
         </div>
       </section>
+
+
+      <ServiceLocationLinks service="Jump Start" />
+
 
 
       {/* ── 7. FAQ ───────────────────────────────────────────────────── */}

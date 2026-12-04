@@ -367,6 +367,7 @@ export default function WiganPage() {
         {/* ── 10. FAQ */}
         <CityFaq
           canonical="https://onestoptyres247.co.uk/mobile-tyre-fitting-wigan" city="Wigan" faqs={[
+          { q: 'How long does mobile tyre fitting take in Wigan?', a: 'Once our fitter arrives, repairing or replacing a single tyre usually takes well under an hour, including balancing. A missing locking wheel nut key or seized wheel nuts can add time.' },
           { q: 'Do you provide mobile tyre fitting in Wigan 24/7?', a: 'Yes. Our mobile tyre fitting service operates 24 hours a day in covered areas. Contact us to confirm technician availability and arrange assistance.' },
           { q: 'How quickly can a mobile tyre fitter reach Wigan town centre?', a: 'The website advertises a typical response estimate of around 20–30 minutes. This is not guaranteed; actual arrival time depends on your location, traffic, weather, technician availability and the work required. Confirm the estimate when booking.' },
           { q: 'Do you offer emergency tyre replacement in Wigan?', a: 'Yes. We offer emergency tyre replacement in covered areas, subject to the correct tyre being available and safe access to your vehicle.' },

@@ -7,6 +7,7 @@ import ReviewsCarousel from '@/components/ReviewsCarousel'
 import ReviewsCtas from '@/components/ReviewsCtas'
 import JsonLd from '@/components/JsonLd'
 import LocalAreaInfo from '@/components/LocalAreaInfo'
+import CityServiceGuide from '@/components/CityServiceGuide'
 import { pageServiceSchema, pageOrganizationSchema, pageWebsiteSchema, automotiveBusinessSchema } from '@/lib/schema'
 import { buildMetadata } from '@/lib/seo'
 import HeroMapBackground from '@/components/HeroMapBackground'
@@ -284,7 +285,7 @@ export default function LiverpoolPage() {
                 Expert Mobile Tyre Fitting Service Across Liverpool
               </h2>
               <p className="text-slate-600 mb-6 sm:mb-8 leading-relaxed text-base sm:text-lg">
-                One Stop Tyres provides 24/7 mobile tyre fitting in Liverpool, helping drivers get back on the road quickly when they experience a puncture, tyre blowout or damaged tyre.
+                One Stop Mobile Tyres 24/7 provides day-and-night mobile tyre fitting in Liverpool, helping drivers get back on the road quickly when they experience a puncture, tyre blowout or damaged tyre.
                 Our mobile tyre experts come directly to your home, workplace or roadside location anywhere in Liverpool and surrounding areas.
                 We supply and fit premium and budget tyres, carry out mobile puncture repairs where safe and suitable, and provide emergency tyre replacement services throughout Liverpool.
                 If you&apos;re searching for mobile tyre fitting near me in Liverpool, our same-day dispatch team is available day and night.
@@ -310,6 +311,44 @@ export default function LiverpoolPage() {
           </div>
         </section>
 
+        {/* ── 4b. LIVERPOOL SERVICE GUIDE (unique local content) ── */}
+        <CityServiceGuide
+          eyebrow="Liverpool Mobile Tyre Services"
+          heading="Mobile Tyre Fitting and Puncture Repair Across Liverpool"
+          intro="From the end of the M62 at Queens Drive to the Dock Road and the student streets off Smithdown Road, a flat tyre in Liverpool usually happens somewhere awkward. Our mobile tyre fitters come to you with the tyre and equipment, so you are not left arranging a tow."
+          sections={[
+            {
+              title: 'Emergency and mobile tyre replacement in Liverpool',
+              body: 'Potholes, kerb strikes and debris on the A5036 Dock Road can split a sidewall or crack a tyre beyond repair. We bring a replacement in your size and fit it where you have stopped, whether that is a side street off Queens Drive or a retail park car park. Send us your registration and we will confirm the tyre before we set off.',
+              link: { href: '/emergency-mobile-tyre-fitting', label: 'Emergency tyre fitting' },
+            },
+            {
+              title: 'Mobile puncture repair in Liverpool',
+              body: 'If a nail or screw has gone into the central part of the tread, the tyre can often be repaired to BS AU 159 for far less than a new tyre. Our fitter takes the tyre off the wheel and checks the inside before deciding. If it cannot be repaired safely, we tell you why and quote for a replacement.',
+              link: { href: '/mobile-tyre-repair', label: 'Mobile tyre repair' },
+            },
+            {
+              title: 'City centre, student areas and car parks',
+              body: 'We fit tyres in car parks around Liverpool ONE and the waterfront, on residential streets in Wavertree, Kensington and Aigburth, and outside student houses in L7 and L15. Busy roads are not safe to work on, so if you are on a main road we may ask you to move to a quieter side street or car park if the car can be driven slowly.',
+              link: { href: '/home-tyre-fitting', label: 'Home tyre fitting' },
+            },
+            {
+              title: 'Mersey tunnels, M62 and M57',
+              body: 'If you get a flat inside the Queensway or Kingsway tunnel, stop and follow the tunnel staff, who will help move your car out. On the M62, M57 or M58, leave at the next exit if you can do so safely, or stop on the hard shoulder and wait behind the barrier. Call us once you are clear and we will come to you.',
+              link: { href: '/motorway-tyre-replacement', label: 'Motorway tyre replacement' },
+            },
+            {
+              title: 'Late nights, match days and airport runs',
+              body: 'We take calls 24 hours a day, including weekends and bank holidays. That covers punctures after a late shift, on match days around Anfield, or before an early flight from Liverpool John Lennon Airport, when most tyre centres are closed.',
+            },
+            {
+              title: 'Locking wheel nuts and tyre pressure warnings',
+              body: 'No locking wheel nut key? We can remove locking nuts on site. After fitting, we reset the tyre pressure monitoring system (TPMS) if your car has one, and we can also jump start a flat battery if that is part of the problem.',
+              link: { href: '/locking-nut-removal', label: 'Locking wheel nut removal' },
+            },
+          ]}
+        />
+
         {/* ── 5. WHY LIVERPOOL DRIVERS CHOOSE US ────────────── */}
         <WhyChooseUs city="Liverpool" image="/images/tyres-fitting-anywhere.webp" responseTitle="Same-Day Dispatch" responseDesc="Directly employed technicians dispatched the same day — at home, work, or roadside." />
 
@@ -334,6 +373,30 @@ export default function LiverpoolPage() {
             {
               q: 'What areas of Liverpool do you cover?',
               a: 'We cover Liverpool city centre and the surrounding L1 – L19 postcode area, including Anfield, Everton, Toxteth, Wavertree and the routes near the M62, M57 and the Mersey tunnels.',
+            },
+            {
+              q: 'How much does mobile tyre fitting cost in Liverpool?',
+              a: 'It depends on your tyre size, the brand you choose and whether the tyre can be repaired or needs replacing. Send us your registration or tyre size and postcode and we will confirm the price before we book anything.',
+            },
+            {
+              q: 'How long does a mobile tyre change take?',
+              a: 'Once the fitter is with you, a single tyre repair or replacement usually takes well under an hour, including balancing. A missing locking wheel nut key or seized nuts can add time.',
+            },
+            {
+              q: 'What should I do if I get a flat in the Mersey tunnel?',
+              a: 'Put your hazard lights on, stop and stay with your vehicle as the tunnel staff direct you. They will help move your car out of the tunnel. Once you are somewhere safe, call us and we will come and replace or repair the tyre.',
+            },
+            {
+              q: 'Can you come to a student house or flat with no driveway?',
+              a: 'Yes. We regularly work kerbside on residential streets. We just need enough space to work safely beside the wheel, away from passing traffic.',
+            },
+            {
+              q: 'Do you fit van, run-flat and electric car tyres in Liverpool?',
+              a: 'Yes. Tell us the tyre size when you call, as it is printed on the tyre sidewall, and we will bring a suitable van, run-flat or EV tyre.',
+            },
+            {
+              q: 'Are you open on Sundays and bank holidays in Liverpool?',
+              a: 'Yes. We take calls 24 hours a day, every day of the year, and arrange a same-day visit wherever we can.',
             },
             {
               q: 'Can I get same-day tyre fitting booked in Liverpool?',

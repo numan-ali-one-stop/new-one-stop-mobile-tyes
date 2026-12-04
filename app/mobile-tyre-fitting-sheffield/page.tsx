@@ -7,6 +7,7 @@ import ReviewsCarousel from '@/components/ReviewsCarousel'
 import ReviewsCtas from '@/components/ReviewsCtas'
 import JsonLd from '@/components/JsonLd'
 import LocalAreaInfo from '@/components/LocalAreaInfo'
+import CityServiceGuide from '@/components/CityServiceGuide'
 import { pageServiceSchema, pageOrganizationSchema, pageWebsiteSchema, automotiveBusinessSchema } from '@/lib/schema'
 import { buildMetadata } from '@/lib/seo'
 import HeroMapBackground from '@/components/HeroMapBackground'
@@ -284,7 +285,7 @@ export default function SheffieldPage() {
                 Expert Mobile Tyre Fitting Service Across Sheffield
               </h2>
               <p className="text-slate-600 mb-6 sm:mb-8 leading-relaxed text-base sm:text-lg">
-                One Stop Tyres provides 24/7 mobile tyre fitting in Sheffield, helping drivers get back on the road quickly when they experience a puncture, tyre blowout or damaged tyre.
+                One Stop Mobile Tyres 24/7 provides day-and-night mobile tyre fitting in Sheffield, helping drivers get back on the road quickly when they experience a puncture, tyre blowout or damaged tyre.
                 Our mobile tyre experts come directly to your home, workplace or roadside location anywhere in Sheffield and surrounding areas.
                 We supply and fit premium and budget tyres, carry out mobile puncture repairs where safe and suitable, and provide emergency tyre replacement services throughout Sheffield.
                 If you&apos;re searching for mobile tyre fitting near me in Sheffield, our same-day dispatch team is available day and night.
@@ -310,6 +311,44 @@ export default function SheffieldPage() {
           </div>
         </section>
 
+        {/* ── 4b. SHEFFIELD SERVICE GUIDE (unique local content) ── */}
+        <CityServiceGuide
+          eyebrow="Sheffield Mobile Tyre Services"
+          heading="Mobile Tyre Fitting and Emergency Tyre Replacement in Sheffield"
+          intro="Sheffield's hills, potholed side streets and fast routes like the Parkway are hard on tyres. Our mobile tyre fitters come to your home, workplace or roadside location across the S postcodes with the tyre and equipment to fix it there."
+          sections={[
+            {
+              title: 'Fitting tyres safely on Sheffield hills',
+              body: 'A car cannot be jacked up safely on a steep slope. In areas like Crookes, Walkley and Gleadless, if your car is parked on a steep street we may ask to move it a short distance to flatter ground, or to a nearby car park, before we start. Tell us when you call and we will plan the safest spot with you.',
+            },
+            {
+              title: 'Emergency and mobile tyre replacement in Sheffield',
+              body: 'Sidewall damage from kerbs and potholes, a blowout on the Parkway or a tyre that has been driven flat all need a new tyre. We bring one in your size and fit and balance it where you are. Send your registration or tyre size and we will confirm availability before we set off.',
+              link: { href: '/emergency-mobile-tyre-fitting', label: 'Emergency tyre fitting' },
+            },
+            {
+              title: 'Mobile puncture repair in Sheffield',
+              body: 'A screw or nail in the central part of the tread can often be repaired to BS AU 159. We take the tyre off and check the inside first. If the damage is in the shoulder or sidewall, or the tyre has been run flat, it cannot be repaired safely and we will quote for a replacement instead.',
+              link: { href: '/mobile-tyre-repair', label: 'Mobile tyre repair' },
+            },
+            {
+              title: 'M1 junctions, the Parkway and Meadowhall',
+              body: 'For a flat on the M1 between Junctions 33 and 35, or on the A630 Parkway, leave at the next exit if you can do so safely, or stop in an emergency area or on the hard shoulder and wait behind the barrier. Once you are off the motorway, a nearby car park, such as those around Meadowhall, is usually a safer place for us to work than the roadside.',
+              link: { href: '/motorway-tyre-replacement', label: 'Motorway tyre replacement' },
+            },
+            {
+              title: 'Homes, students and the Peak District edge',
+              body: 'We fit tyres on driveways in Ecclesall, Dore and Fulwood, outside student houses in Broomhill and Crookes, and on the roads out towards the Peak District. On rural roads like the A57, pull into a lay-by or a safe gateway and share your location pin with us.',
+              link: { href: '/home-tyre-fitting', label: 'Home tyre fitting' },
+            },
+            {
+              title: 'Available day and night',
+              body: 'We take calls 24 hours a day, including weekends and bank holidays. We can also remove locking wheel nuts without the key, reset TPMS warning lights after fitting and jump start a flat battery.',
+              link: { href: '/locking-nut-removal', label: 'Locking wheel nut removal' },
+            },
+          ]}
+        />
+
         {/* ── 5. WHY SHEFFIELD DRIVERS CHOOSE US ────────────── */}
         <WhyChooseUs city="Sheffield" image="/images/tyres-fitting-anywhere.webp" responseTitle="Same-Day Dispatch" responseDesc="Directly employed technicians dispatched the same day — at home, work, or roadside." />
 
@@ -334,6 +373,26 @@ export default function SheffieldPage() {
             {
               q: 'What areas of Sheffield do you cover?',
               a: 'We cover Sheffield city centre and the surrounding S1 – S36, S18 postcode area, including Chapeltown, Hillsborough, Ecclesfield and Rotherham, near the M1 and A61.',
+            },
+            {
+              q: 'How much does mobile tyre fitting cost in Sheffield?',
+              a: 'The cost depends on your tyre size, the brand and whether a repair is possible. Send us your registration or tyre size and postcode and we will give you a price before you book.',
+            },
+            {
+              q: 'Can you fit a tyre if my car is parked on a steep hill?',
+              a: 'We cannot safely jack a car on a steep slope. If the car can be moved slowly a short distance, we will help you find flatter ground or a car park nearby. If it cannot be moved, tell us when you call and we will plan the safest approach.',
+            },
+            {
+              q: 'How long does mobile tyre fitting take?',
+              a: 'Once the fitter arrives, a single tyre usually takes well under an hour to repair or replace, including balancing. Seized wheel nuts or a missing locking nut key can add time.',
+            },
+            {
+              q: 'Do you fit run-flat, van and electric car tyres in Sheffield?',
+              a: 'Yes. Let us know your tyre size, which is printed on the tyre sidewall, so we can bring the right run-flat, van or EV tyre.',
+            },
+            {
+              q: 'How far can I drive on a space-saver spare?',
+              a: 'Most space-saver spares are limited to 50mph and are only meant for short distances. Check the label on the wheel or your handbook, and call us to replace the damaged tyre where you are.',
             },
             {
               q: 'Can I get same-day tyre fitting booked in Sheffield?',

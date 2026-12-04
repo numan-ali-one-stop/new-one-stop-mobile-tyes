@@ -132,6 +132,11 @@ export const BOROUGHS: Borough[] = [
       { name: 'Springhead', slug: 'springhead' },
       { name: 'Waterhead', slug: 'waterhead' },
       { name: 'Werneth', slug: 'werneth' },
+      { name: 'Greenfield', slug: 'greenfield' },
+      { name: 'Clarksfield', slug: 'clarksfield' },
+      { name: 'Coldhurst', slug: 'coldhurst' },
+      { name: 'Westwood', slug: 'westwood' },
+      { name: 'Bardsley', slug: 'bardsley' },
     ],
   },
   {

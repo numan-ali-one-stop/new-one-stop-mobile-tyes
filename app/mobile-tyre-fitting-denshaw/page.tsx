@@ -88,7 +88,7 @@ export default function DenshawPage() {
 
             <HeroPostcodes slug="denshaw" />
 
-            {/* Trust bullets */}
+            {/* Trust bullets — hidden for now
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-x-6 gap-y-2 mb-6">
               {[
                 '24/7 Mobile Tyre Fitting',
@@ -107,6 +107,7 @@ export default function DenshawPage() {
                 </div>
               ))}
             </div>
+            */}
 
             {/* CTAs */}
             <HeroCtaButtons />

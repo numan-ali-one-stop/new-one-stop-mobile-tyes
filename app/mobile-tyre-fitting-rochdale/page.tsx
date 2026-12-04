@@ -164,7 +164,7 @@ export default function RochdalePage() {
                 Our Mobile Tyre Services
               </h2>
               <p className="text-slate-600 max-w-2xl mx-auto text-base">
-                A flat tyre can disrupt your commute, work schedule or journey home. Our mobile tyre fitting service brings the necessary equipment and suitable replacement tyres to your vehicle, provided the location is safe and accessible.
+                Rochdale is only a few miles from our base in Oldham, so we can often reach the OL11, OL12 and OL16 postcodes quickly. Our fitters bring the tyre, the tools and the balancing equipment to your car, whether it is parked on a terraced street in Spotland or a driveway in Bamford.
               </p>
             </div>
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6">
@@ -314,7 +314,7 @@ export default function RochdalePage() {
                 Professional Mobile Tyre Fitting in Rochdale
               </h2>
               <p className="text-slate-600 mb-4 sm:mb-6 leading-relaxed text-base sm:text-lg">
-                A flat tyre can disrupt your commute, work schedule or journey home. Our mobile tyre fitting service brings the necessary equipment and suitable replacement tyres to your vehicle, provided the location is safe and accessible.
+                From Rochdale Riverside and the town centre to Kingsway Business Park and the estates around Castleton and Milnrow, we fit tyres wherever there is a safe, reasonably level space beside the car.
               </p>
               <p className="text-slate-600 mb-6 sm:mb-8 leading-relaxed text-base sm:text-lg">
                 One Stop Mobile Tyres 24/7 helps drivers across Rochdale arrange mobile tyre fitting, emergency tyre replacement and puncture assessments. Whether your vehicle is parked at home, outside your workplace or at a suitable roadside location, contact our team to check the available options. We cover Rochdale town centre and surrounding areas, including Heywood, Littleborough, Milnrow, Middleton, Newhey, Wardle, Castleton, Whitworth and Norden. Coverage and arrival times depend on your exact location and technician availability.
@@ -416,13 +416,13 @@ export default function RochdalePage() {
               Mobile Tyre Replacement Across Rochdale
             </h2>
             <p className="text-slate-600 mb-4 leading-relaxed text-base sm:text-lg">
-              A tyre with serious sidewall damage, a blowout or excessive wear may need replacing rather than repairing. Our mobile tyre replacement service helps drivers across Rochdale arrange a suitable replacement without driving to a garage on an unsafe tyre.
+              Potholes, kerbs and debris on roads like the A627(M), Edinburgh Way and the A58 can split a sidewall or cause a blowout, and that damage cannot be repaired. We bring a new tyre in your size and replace it where your car is, so you do not have to drive to a garage on an unsafe tyre.
             </p>
             <p className="text-slate-600 mb-4 leading-relaxed text-base sm:text-lg">
               We cover Rochdale town centre and nearby areas, including Heywood, Castleton, Norden, Milnrow, Newhey, Wardle, Littleborough and Whitworth.
             </p>
             <p className="text-slate-600 mb-4 leading-relaxed text-base sm:text-lg">
-              Before arranging a replacement, provide your vehicle registration or tyre size so we can check the correct specification. We can discuss suitable premium, mid-range and budget options, depending on your requirements and current stock.
+              Send us your registration or the size printed on the tyre sidewall and we will check the right tyre for your car. Budget, mid-range and premium tyres are available, and we will tell you the price before we set off.
             </p>
             <p className="text-slate-600 leading-relaxed text-base sm:text-lg">
               If your tyre has a puncture, our technician will assess whether it can be repaired safely. Repairs are only carried out when the tyre meets the applicable safety requirements.
@@ -443,7 +443,7 @@ export default function RochdalePage() {
               A puncture or blowout can leave you stranded at an inconvenient time. Our 24/7 emergency mobile tyre service helps drivers in Rochdale check the available options when a tyre problem needs urgent attention.
             </p>
             <p className="text-slate-600 mb-4 leading-relaxed text-base sm:text-lg">
-              We can attend suitable locations across Rochdale and nearby areas, subject to technician availability, traffic, tyre stock and safe access. When you call, provide your exact location so we can give you a realistic estimated arrival time.
+              We cover the whole of Rochdale, including Heywood, Milnrow, Littleborough, Castleton and Bamford, and the M62 between Junctions 19 and 21. Give us your exact location, or a map pin if you are on the moorland roads towards Littleborough, and we will give you a realistic arrival time.
             </p>
             <p className="text-slate-600 leading-relaxed text-base sm:text-lg">
               If your vehicle breaks down on a motorway or busy road, follow the relevant safety procedures. Do not attempt to change a tyre on a live carriageway or in an unsafe roadside position. Use the appropriate emergency or breakdown assistance service where necessary. Call 07759 708 646 to discuss your tyre problem and check availability.
@@ -470,11 +470,12 @@ export default function RochdalePage() {
           faqs={[
             { q: 'How much does mobile tyre fitting cost in Rochdale?', a: 'The price depends on your tyre size, tyre brand, the work required, your location and the time of the call-out. Contact us with your vehicle registration or tyre details for a quote. Confirm the total price before authorising the work.' },
             { q: 'How quickly can a mobile tyre fitter reach me in Rochdale?', a: 'The general response target across Greater Manchester is around 20–30 minutes, but this is an estimate, not a guarantee. Traffic, your exact location, tyre availability and the nearest available technician can affect arrival time. Contact us for an updated estimate before booking.' },
-            { q: 'Can you replace my tyre today?', a: 'Same-day tyre fitting may be available, depending on technician availability and whether a suitable tyre is in stock. Share your vehicle registration or tyre size so we can check the options.' },
-            { q: 'What should I do if I have a flat tyre and no spare?', a: 'Avoid driving on a flat or seriously damaged tyre, as this can damage the wheel and compromise safety. Contact us with your location and vehicle details. We can check whether mobile repair or replacement is available for your vehicle.' },
+            { q: 'Can I get a tyre replaced today in Rochdale?', a: 'Usually, yes. Rochdale is one of the closest boroughs to our Oldham base, so same-day replacement across OL11, OL12 and OL16 is often possible. Send your registration or tyre size so we can check the right tyre is available before we set off.' },
+            { q: 'How long does mobile tyre fitting take?', a: 'Once our fitter arrives, repairing or replacing a single tyre usually takes well under an hour, including balancing. A missing locking wheel nut key or seized nuts can add time.' },
+            { q: 'I have a flat on the M62 or A627(M) near Rochdale. What should I do?', a: 'Leave at the next junction if you can do so safely, or stop on the hard shoulder or in an emergency area and wait behind the barrier. Parts of the M62 near Rochdale are smart motorway, so if you stop in a live lane call 999. Once you are safe, call us with your location.' },
             { q: "Can you repair my puncture, or will I need a new tyre?", a: "That depends on the location and extent of the damage and the condition of the tyre. Some punctures can be repaired safely, while sidewall damage and other unsuitable damage may require replacement. Our technician will assess the tyre against the applicable safety requirements before recommending the appropriate option." },
-            { q: 'Do you provide mobile tyre fitting at home or work?', a: 'Yes. We can arrange fitting at your home or workplace where there is suitable access and enough safe working space. Provide the address and parking details when booking so we can confirm suitability.' },
-            { q: 'Are you available at night, on Sundays and on bank holidays?', a: 'Our service operates 24/7 for emergency tyre assistance. Actual attendance depends on technician availability, the tyre required and your location, so contact us to confirm before relying on a specific arrival time.' },
+            { q: 'Can you fit tyres at Kingsway Business Park or Rochdale Riverside?', a: 'Yes. Business park and retail car parks give us plenty of safe space to work. Tell us which car park and roughly where you are parked. For a workplace car park, please check that work on site is allowed.' },
+            { q: 'Do you come out at night and on Sundays in Rochdale?', a: 'Yes. We take calls 24 hours a day, seven days a week, including bank holidays, from Spotland and the town centre to Milnrow, Littleborough and Castleton.' },
             { q: 'Can you fit a tyre if I do not know its size?', a: 'You can start by providing your vehicle registration, make and model. If possible, send a clear photo of the tyre markings as well. We can use these details to check the correct specification before arranging the service.' },
             { q: 'Do I need to buy a tyre before booking your service?', a: 'Not necessarily. Contact us with your vehicle details and we can check whether a suitable replacement is available through our service. We can explain the tyre options and fitting cost before confirming the booking.' },
             { q: 'Do you offer premium and budget tyres in Rochdale?', a: "Premium, mid-range and budget options may be available, depending on your vehicle's requirements and current stock. We can explain the available suitable options so you can choose one that fits your needs and budget." },
@@ -497,7 +498,7 @@ export default function RochdalePage() {
         <section className="py-12 sm:py-16 lg:py-20 px-4 sm:px-6 bg-[#f0edec] relative">
           <div className="max-w-3xl mx-auto text-center">
             <h2 className="font-h2 text-xl sm:text-2xl lg:text-h2 mb-4 sm:mb-5 leading-tight">Need Mobile Tyre Fitting in Rochdale?</h2>
-            <p className="font-body-lg text-base lg:text-lg text-[#5c403c] leading-relaxed mb-6 sm:mb-8">Whether you have a flat tyre at home, a puncture at work or an unexpected tyre problem during a journey, our team can help you check the available options. One Stop Mobile Tyres 24/7 provides mobile tyre fitting, emergency tyre replacement and puncture assessment across Rochdale and surrounding areas, subject to availability and safe access. Mobile tyre assistance at home, work or a suitable location — 24 hours a day, 7 days a week.</p>
+            <p className="font-body-lg text-base lg:text-lg text-[#5c403c] leading-relaxed mb-6 sm:mb-8">Whether it is a nail in your tyre on the drive, a puncture in the Kingsway Business Park car park or a blowout near M62 Junction 20, our mobile tyre fitters can repair or replace it where you are. One Stop Mobile Tyres 24/7 covers Rochdale and the surrounding towns 24 hours a day, 7 days a week.</p>
             <div className="flex flex-col sm:flex-row flex-wrap gap-3 sm:gap-4 justify-center mt-4 sm:mt-6">
               <a
                 className="cta-btn cta-call flex items-center justify-center gap-2 sm:gap-3 bg-[#dc2626] hover:bg-[#b70011] text-white px-6 sm:px-10 py-4 sm:py-5 rounded-lg font-call-to-action text-base transition-all shadow-xl"

@@ -1,5 +1,5 @@
 import AdsLandingPage, { type LandingCard, type LandingFaq, type LandingFeature, type LandingReview } from '@/components/AdsLandingPage'
-import { GOOGLE_REVIEWS_URL, MOTORWAY_TYRE_REPLACEMENT_PATH } from '@/lib/constants'
+import { GOOGLE_REVIEWS_URL, MOTORWAY_TYRE_REPLACEMENT_PATH, RATING, REVIEW_COUNT } from '@/lib/constants'
 import { buildMetadata } from '@/lib/seo'
 
 /** Google Ads / SEO landing page for "motorway blowout / motorway tyre replacement".
@@ -14,7 +14,7 @@ export const metadata = buildMetadata({
 })
 
 const trustBadges = [
-  { icon: 'star', iconClass: 'text-yellow-400', text: '5.0 Stars Throughout (1,200+ Driver Reviews)', href: GOOGLE_REVIEWS_URL },
+  { icon: 'star', iconClass: 'text-yellow-400', text: `${RATING} Stars Throughout (${REVIEW_COUNT} Driver Reviews)`, href: GOOGLE_REVIEWS_URL },
   { icon: 'timer', iconClass: 'text-[#FF4444]', text: '20–30 Minute Rapid Arrival' },
   { icon: 'route', iconClass: 'text-[#FF4444]', text: 'M60 · M62 · M6 · M61 · M56 · M66 & More' },
 ]

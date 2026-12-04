@@ -500,6 +500,7 @@ export default function TraffordPage() {
           canonical="https://onestoptyres247.co.uk/mobile-tyre-fitting-trafford"
           city="Trafford"
           faqs={[
+            { q: 'How long does mobile tyre fitting take in Trafford?', a: 'Once our fitter arrives, repairing or replacing a single tyre usually takes well under an hour, including balancing. A missing locking wheel nut key or seized wheel nuts can add time.' },
             { q: 'Do you provide mobile tyre fitting in Trafford 24/7?', a: 'Yes. Our mobile tyre fitting service operates 24 hours a day in covered areas. Contact us to confirm technician availability and arrange a visit.' },
             { q: 'How quickly can a mobile tyre fitter reach me in Trafford?', a: 'The current page advertises a typical response estimate of around 20–30 minutes. This is not guaranteed; actual arrival time depends on your location, traffic, weather, technician availability and the work required. Confirm the estimate when booking.' },
             { q: 'Can you provide mobile tyre fitting near the Trafford Centre?', a: 'Yes. The Trafford Centre area is within our stated Trafford coverage. Contact us with your exact location to confirm availability and the estimated arrival time.' },

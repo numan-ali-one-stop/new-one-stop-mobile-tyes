@@ -288,7 +288,7 @@ export default function M602Page() {
                 Expert Mobile Tyre Fitting Service On the M602
               </h2>
               <p className="text-slate-600 mb-6 sm:mb-8 leading-relaxed text-base sm:text-lg">
-                One Stop Tyres provides 24/7 mobile tyre fitting on the M602, helping drivers get back on the road quickly when they experience a puncture, tyre blowout or damaged tyre. Our mobile tyre experts come directly to your location on the M602 and surrounding areas. We supply and fit premium and budget tyres, carry out mobile puncture repairs where safe and suitable, and provide emergency tyre replacement services throughout the M602. If you&apos;re searching for mobile tyre fitting near me on the M602, our fast response team is available day and night.
+                One Stop Mobile Tyres 24/7 provides day-and-night mobile tyre fitting on the M602, helping drivers get back on the road quickly when they experience a puncture, tyre blowout or damaged tyre. Our mobile tyre experts come directly to your location on the M602 and surrounding areas. We supply and fit premium and budget tyres, carry out mobile puncture repairs where safe and suitable, and provide emergency tyre replacement services throughout the M602. If you&apos;re searching for mobile tyre fitting near me on the M602, our fast response team is available day and night.
               </p>
               <ul className="space-y-4 sm:space-y-5 text-left">
                 <FeatureItem icon="bolt" title="24/7 Mobile Tyre Fitting" desc="Tyres fitted at your home, workplace or roadside location." />

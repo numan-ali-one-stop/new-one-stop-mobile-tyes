@@ -526,6 +526,7 @@ export default function OldhamPage() {
           canonical="https://onestoptyres247.co.uk/mobile-tyre-fitting-oldham"
           city="Oldham"
           faqs={[
+            { q: 'How long does mobile tyre fitting take in Oldham?', a: 'Once our fitter arrives, repairing or replacing a single tyre usually takes well under an hour, including balancing. A missing locking wheel nut key or seized wheel nuts can add time.' },
             {
               q: 'Do you provide mobile tyre fitting in Oldham 24/7?',
               a: 'Yes. Our mobile tyre fitting service operates 24 hours a day in covered areas, including nights, weekends and bank holidays. Contact us to confirm availability for your location.',

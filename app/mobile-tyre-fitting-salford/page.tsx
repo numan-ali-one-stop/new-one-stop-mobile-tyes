@@ -123,7 +123,7 @@ export default function SalfordPage() {
                 Our Mobile Tyre Services
               </h2>
               <p className="text-slate-600 max-w-2xl mx-auto text-base">
-                A flat tyre can disrupt your commute, work schedule or journey home. Our mobile tyre fitting service brings the necessary equipment and suitable replacement tyres to your vehicle, provided the location is safe and accessible.
+                From apartment car parks at Salford Quays to driveways in Worsley and Swinton, our fitters bring the tyre, tools and balancing equipment to your car across the M3, M5, M6, M7, M27, M28, M30, M44 and M50 postcodes.
               </p>
             </div>
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6">
@@ -203,7 +203,7 @@ export default function SalfordPage() {
                 Professional Mobile Tyre Fitting in Salford
               </h2>
               <p className="text-slate-600 mb-4 sm:mb-6 leading-relaxed text-base sm:text-lg">
-                A flat tyre can disrupt your commute, work schedule or journey home. Our mobile tyre fitting service brings the necessary equipment and suitable replacement tyres to your vehicle, provided the location is safe and accessible.
+                Busy routes like the A6 Crescent, the East Lancashire Road and the M602 are not safe places to change a tyre. If you can drive slowly to a nearby side street or car park, we will meet you there and get the job done safely.
               </p>
               <p className="text-slate-600 mb-6 sm:mb-8 leading-relaxed text-base sm:text-lg">
                 One Stop Mobile Tyres 24/7 helps drivers across Salford arrange mobile tyre fitting, emergency tyre replacement and puncture assessments. Whether your vehicle is parked at home, outside your workplace or at a suitable roadside location, contact our team to check the available options. We cover Salford city centre and surrounding areas, including Eccles, Swinton, Pendlebury, Worsley, Walkden, Irlam, Cadishead, Salford Quays and MediaCityUK. We also assist drivers near suitable locations along the M602 and nearby sections of the M60, subject to safe access and service availability.
@@ -293,13 +293,13 @@ export default function SalfordPage() {
               Mobile Tyre Replacement Across Salford
             </h2>
             <p className="text-slate-600 mb-4 leading-relaxed text-base sm:text-lg">
-              A tyre with serious sidewall damage, a blowout or excessive wear may need replacing rather than repairing. Our mobile tyre replacement service helps drivers across Salford arrange a suitable replacement without driving to a garage on an unsafe tyre.
+              Sidewall damage, a blowout on the M602 or western M60, or a tyre that has been driven flat cannot be repaired. We bring a new tyre in your size and fit it where you have stopped, so you do not have to drive across Salford to a garage on an unsafe tyre.
             </p>
             <p className="text-slate-600 mb-4 leading-relaxed text-base sm:text-lg">
               We cover Salford city centre, residential streets and nearby areas, including Eccles, Swinton, Pendlebury, Worsley, Walkden, Irlam, Cadishead, Salford Quays and MediaCityUK.
             </p>
             <p className="text-slate-600 mb-4 leading-relaxed text-base sm:text-lg">
-              Before arranging a replacement, provide your vehicle registration or tyre size so we can check the correct specification. We can discuss suitable premium, mid-range and budget options, depending on your requirements and current stock.
+              Send us your registration or the tyre size from the sidewall and we will confirm the right tyre. We supply budget, mid-range and premium tyres, and we will give you the price before we book the job.
             </p>
             <p className="text-slate-600 leading-relaxed text-base sm:text-lg">
               If your tyre has a puncture, our technician will assess whether it can be repaired safely. Repairs are only carried out when the tyre meets the applicable safety requirements.
@@ -320,7 +320,7 @@ export default function SalfordPage() {
               A puncture or blowout can leave you stranded at an inconvenient time. Our 24/7 emergency mobile tyre service helps drivers in Salford check the available options when a tyre problem needs urgent attention.
             </p>
             <p className="text-slate-600 mb-4 leading-relaxed text-base sm:text-lg">
-              We can attend suitable locations across Salford and nearby areas, subject to technician availability, traffic, tyre stock and safe access. When you call, provide your exact location so we can give you a realistic estimated arrival time.
+              We cover the whole city of Salford, from Pendleton, Broughton and the University of Salford area to Eccles, Walkden, Irlam and Cadishead. Tell us your exact location, including the car park and level if you are at MediaCityUK or Salford Royal, and we will give you a realistic arrival time.
             </p>
             <p className="text-slate-600 leading-relaxed text-base sm:text-lg">
               If your vehicle breaks down on the M602, M60 or another busy road, follow the relevant road and motorway safety procedures. Do not attempt to change a tyre on a live carriageway or in an unsafe roadside position. Use the appropriate emergency or breakdown assistance service where necessary. Call 07759 708 646 to discuss your tyre problem and check availability.
@@ -345,11 +345,12 @@ export default function SalfordPage() {
           canonical="https://onestoptyres247.co.uk/mobile-tyre-fitting-salford" city="Salford" faqs={[
           { q: 'How much does mobile tyre fitting cost in Salford?', a: 'The price depends on your tyre size, tyre brand, the work required, your location and the time of the call-out. Contact us with your vehicle registration or tyre details for a quote. Confirm the total price before authorising the work.' },
           { q: 'How quickly can a mobile tyre fitter reach me in Salford?', a: 'The current Salford page gives a typical response estimate of 20–30 minutes. This is not a guaranteed arrival time. Traffic, your exact location, technician availability and tyre stock can affect how quickly assistance arrives. Contact us for an updated estimate before booking.' },
-          { q: 'Can you replace my tyre today?', a: 'Same-day tyre fitting may be available, depending on technician availability and whether a suitable tyre is in stock. Share your vehicle registration or tyre size so we can check the options.' },
-          { q: 'What should I do if I have a flat tyre and no spare?', a: 'Avoid driving on a flat or seriously damaged tyre, as this can damage the wheel and compromise safety. Contact us with your location and vehicle details. We can check whether mobile repair or replacement is available for your vehicle.' },
+          { q: 'Can I get a tyre replaced today in Salford?', a: 'Usually, yes. Send your registration or tyre size and postcode, from the M3 and M5 postcodes near the city centre out to Swinton, Worsley and Irlam, and we will confirm the tyre and an arrival time before we book.' },
+          { q: 'How long does mobile tyre fitting take?', a: 'Once our fitter arrives, repairing or replacing a single tyre usually takes well under an hour, including balancing. A missing locking wheel nut key or seized nuts can add time.' },
+          { q: 'I have a flat on the M602 or the M60 near Salford. What should I do?', a: 'Leave at the next junction if you can do so safely, or stop on the hard shoulder and wait behind the barrier. The M602 is short, so the exit at Eccles or the Regent Road end is usually close. Once you are somewhere safe, call us with your location.' },
           { q: "Can you repair my puncture, or will I need a new tyre?", a: "That depends on the location and extent of the damage and the condition of the tyre. Some punctures can be repaired safely, while sidewall damage and other unsuitable damage may require replacement. Our technician will assess the tyre against the applicable safety requirements before recommending the appropriate option." },
-          { q: 'Do you provide mobile tyre fitting at home or work?', a: 'Yes. We can arrange fitting at your home or workplace where there is suitable access and enough safe working space. Provide the address and parking details when booking so we can confirm suitability.' },
-          { q: 'Are you available at night, on Sundays and on bank holidays?', a: 'Our service operates 24/7 for emergency tyre assistance. Actual attendance depends on technician availability, the tyre required and your location, so contact us to confirm before relying on a specific arrival time.' },
+          { q: 'Can you fit tyres in an apartment or office car park at Salford Quays?', a: 'Yes, as long as there is room to work beside the wheel and the height barrier lets our van in. If your car is in an underground car park with a low barrier, let us know when you call so we can plan how to reach it.' },
+          { q: 'Do you come out at night and on Sundays in Salford?', a: 'Yes. We take calls 24 hours a day, every day, including bank holidays, across the whole city of Salford, from Pendleton and Broughton to Walkden and Cadishead.' },
           { q: 'Can you fit a tyre if I do not know its size?', a: 'You can start by providing your vehicle registration, make and model. If possible, send a clear photo of the tyre markings as well. We can use these details to check the correct specification before arranging the service.' },
           { q: 'Do I need to buy a tyre before booking your service?', a: 'Not necessarily. Contact us with your vehicle details and we can check whether a suitable replacement is available through our service. We can explain the tyre options and fitting cost before confirming the booking.' },
           { q: 'Do you offer premium and budget tyres in Salford?', a: "Premium, mid-range and budget options may be available, depending on your vehicle's requirements and current stock. We can explain the available suitable options so you can choose one that fits your needs and budget." },
@@ -371,7 +372,7 @@ export default function SalfordPage() {
         <section className="py-12 sm:py-16 lg:py-20 px-4 sm:px-6 bg-[#f0edec] relative">
           <div className="max-w-3xl mx-auto text-center">
             <h2 className="font-h2 text-xl sm:text-2xl lg:text-h2 mb-4 sm:mb-5 leading-tight">Need Mobile Tyre Fitting in Salford?</h2>
-            <p className="font-body-lg text-base lg:text-lg text-[#5c403c] leading-relaxed mb-6 sm:mb-8">Whether you have a flat tyre at home, a puncture at work or an unexpected tyre problem during a journey, our team can help you check the available options. One Stop Mobile Tyres 24/7 provides mobile tyre fitting, emergency tyre replacement and puncture assessment across Salford and surrounding areas, subject to availability and safe access. Mobile tyre assistance at home, work or a suitable location — 24 hours a day, 7 days a week.</p>
+            <p className="font-body-lg text-base lg:text-lg text-[#5c403c] leading-relaxed mb-6 sm:mb-8">Whether it is a slow puncture in a MediaCityUK car park, a flat on a terraced street in Ordsall or a blowout on the M602, our mobile tyre fitters can repair or replace your tyre where you are. One Stop Mobile Tyres 24/7 covers Salford 24 hours a day, 7 days a week.</p>
             <div className="flex flex-col sm:flex-row flex-wrap gap-3 sm:gap-4 justify-center mt-4 sm:mt-6">
               <a className="cta-btn cta-call flex items-center justify-center gap-2 sm:gap-3 bg-[#dc2626] hover:bg-[#b70011] text-white px-6 sm:px-10 py-4 sm:py-5 rounded-lg font-call-to-action text-base transition-all shadow-xl" href="tel:+447759708646">
                 <span aria-hidden="true" data-nosnippet className="material-symbols-outlined text-xl sm:text-2xl">phone_in_talk</span>

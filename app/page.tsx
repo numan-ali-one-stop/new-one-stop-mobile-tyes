@@ -11,6 +11,7 @@ export const metadata = buildMetadata({
 import Link from 'next/link'
 import BrandCarousel from '@/components/BrandCarousel'
 import GoogleReviewsSection from '@/components/GoogleReviewsSection'
+import RealJobsGallery from '@/components/RealJobsGallery'
 import HeroSlider from '@/components/HeroSlider'
 import HeroQuoteSection from '@/components/HeroQuoteSection'
 import HowItWorksSteps from '@/components/HowItWorksSteps'
@@ -303,6 +304,9 @@ export default function Home() {
 
       {/* ── 2. REVIEWS ────────────────────────────────────── */}
       <GoogleReviewsSection />
+
+      {/* ── 2b. REAL JOBS GALLERY ──────────────────────────── */}
+      <RealJobsGallery />
 
       {/* ── 3. WHAT WE DO (EEAT intro) ────────────────────── */}
       <section className="py-16 sm:py-24 px-4 sm:px-6 bg-white">

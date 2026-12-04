@@ -547,6 +547,7 @@ export default function ManchesterPage() {
           canonical="https://onestoptyres247.co.uk/mobile-tyre-fitting-manchester"
           city="Manchester"
           faqs={[
+            { q: 'How long does mobile tyre fitting take in Manchester?', a: 'Once our fitter arrives, repairing or replacing a single tyre usually takes well under an hour, including balancing. A missing locking wheel nut key or seized wheel nuts can add time.' },
             {
               q: 'Can you fit a tyre in a city-centre multi-storey car park?',
               a: 'Yes. We regularly work in multi-storeys around Piccadilly, the Arndale and Deansgate. Tell us the car park name, level and bay, and check the height limit so we can plan access.',
