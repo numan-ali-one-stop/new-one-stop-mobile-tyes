@@ -2,6 +2,7 @@ import Image from 'next/image'
 import BrandCarousel from '@/components/BrandCarousel'
 import WhyChooseUs from '@/components/WhyChooseUs'
 import CityFaq from '@/components/CityFaq'
+import CityServiceGuide from '@/components/CityServiceGuide'
 import NearbyAreas from '@/components/NearbyAreas'
 import ReviewsCarousel from '@/components/ReviewsCarousel'
 import ReviewsCtas from '@/components/ReviewsCtas'
@@ -310,6 +311,35 @@ export default function HalifaxPage() {
           </div>
         </section>
 
+        {/* ── 4b. HALIFAX SERVICE GUIDE (unique local content) ─── */}
+        <CityServiceGuide
+          eyebrow="Halifax Mobile Tyre Services"
+          heading="Mobile Tyre Fitting Across Halifax and Calderdale"
+          intro="Calderdale has steep streets, narrow valley roads and plenty of homes with no off-road parking. These are the situations we deal with most often across the HX postcodes."
+          sections={[
+            {
+              title: "Steep hills and narrow streets",
+              body: "Many roads around King Cross, Southowram, Ovenden and Sowerby Bridge are steep or narrow. We check the slope before lifting the car and chock the wheels. If it is not safe to work where the car is, we will ask you to move it to a flatter spot nearby, if the tyre allows.",
+              link: { href: "/home-tyre-fitting", label: "Home tyre fitting" },
+            },
+            {
+              title: "Upper Calder Valley",
+              body: "We also cover Hebden Bridge, Mytholmroyd and the villages along the A646, where getting to a tyre centre can mean a long drive on a damaged tyre. We bring the replacement tyre with us and fit and balance it on the spot.",
+              link: { href: "/emergency-mobile-tyre-fitting", label: "Emergency tyre fitting" },
+            },
+            {
+              title: "M62 Junction 24 and the A629",
+              body: "Elland, Brighouse and the routes off M62 Junction 24 are some of the busiest roads in Calderdale. If you get a flat on the motorway, move to an emergency area or leave at the next junction if it is safe, wait behind the barrier, then call us.",
+              link: { href: "/motorway-tyre-replacement", label: "Motorway tyre replacement" },
+            },
+            {
+              title: "Lost locking wheel nut key?",
+              body: "A missing locking wheel nut key is one of the most common reasons a simple tyre change turns into a problem. We can remove locking nuts without the key and fit standard nuts, so the tyre can be changed in the same visit.",
+              link: { href: "/locking-nut-removal", label: "Locking wheel nut removal" },
+            },
+          ]}
+        />
+
         {/* ── 5. WHY HALIFAX DRIVERS CHOOSE US ──────────────── */}
         <WhyChooseUs city="Halifax" image="/images/tyres-fitting-anywhere.webp" responseTitle="Same-Day Dispatch" responseDesc="Directly employed technicians dispatched the same day — at home, work, or roadside." />
 
@@ -342,6 +372,18 @@ export default function HalifaxPage() {
             {
               q: 'Can you repair a puncture in Halifax instead of replacing the tyre?',
               a: "Often, yes. Our technician inspects the tyre first, and if it can be safely repaired to British Standard BS AU 159 we'll do that instead of selling you a full replacement.",
+            },
+            {
+              q: "Do you cover Hebden Bridge, Elland and Brighouse?",
+              a: "Yes. Alongside Halifax we cover Sowerby Bridge, Elland, Brighouse, Hebden Bridge, Mytholmroyd and Northowram. Send us your postcode and we will confirm when we can be with you.",
+            },
+            {
+              q: "Can you work on my car if I have no driveway?",
+              a: "Usually, yes. We can fit tyres at the kerbside as long as there is safe room beside the wheel and the road is not too steep. If it is not safe, we will ask you to move the car a short way first.",
+            },
+            {
+              q: "How long does mobile tyre fitting take in Halifax?",
+              a: "Changing or repairing one tyre usually takes well under an hour from when the fitter arrives, including balancing. Jobs with seized or locking wheel nuts can take longer.",
             },
           ]}
         />

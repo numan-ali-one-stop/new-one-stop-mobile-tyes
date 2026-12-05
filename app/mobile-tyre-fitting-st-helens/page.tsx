@@ -2,6 +2,7 @@ import Image from 'next/image'
 import BrandCarousel from '@/components/BrandCarousel'
 import WhyChooseUs from '@/components/WhyChooseUs'
 import CityFaq from '@/components/CityFaq'
+import CityServiceGuide from '@/components/CityServiceGuide'
 import NearbyAreas from '@/components/NearbyAreas'
 import ReviewsCarousel from '@/components/ReviewsCarousel'
 import ReviewsCtas from '@/components/ReviewsCtas'
@@ -310,6 +311,35 @@ export default function StHelensPage() {
           </div>
         </section>
 
+        {/* ── 4b. ST HELENS SERVICE GUIDE (unique local content) ─── */}
+        <CityServiceGuide
+          eyebrow="St Helens Mobile Tyre Services"
+          heading="Mobile Tyre Services Across St Helens"
+          intro="St Helens lies between the M62, the M6 and the East Lancs Road, with Haydock, Newton-le-Willows and Rainhill around it. Here is how we look after drivers across the WA9 – WA11 postcodes."
+          sections={[
+            {
+              title: "Haydock and M6 Junction 23",
+              body: "Around Haydock there are lots of warehouses and distribution sites close to M6 Junction 23 and the A580. We fit car and van tyres in work car parks there, so the vehicle can get back on the road without a trip to a tyre centre.",
+              link: { href: "/emergency-mobile-tyre-fitting", label: "Emergency tyre fitting" },
+            },
+            {
+              title: "The Linkway and the M62",
+              body: "The A570 Linkway connects St Helens town centre to the M62 at Rainhill Stoops. If a tyre fails on the motorway, move to a hard shoulder, emergency area or the next exit if it is safe, wait behind the barrier, then call us.",
+              link: { href: "/motorway-tyre-replacement", label: "Motorway tyre replacement" },
+            },
+            {
+              title: "Eccleston, Rainford and Billinge",
+              body: "We also fit tyres on driveways in the outlying villages, including Eccleston, Rainford, Billinge, Rainhill and Newton-le-Willows. We bring the tyre and the balancing equipment with us, so the job is done where the car is parked.",
+              link: { href: "/home-tyre-fitting", label: "Home tyre fitting" },
+            },
+            {
+              title: "TPMS warning after a new tyre?",
+              body: "Many modern cars show a tyre pressure warning after a tyre change until the system is reset. We can reset the tyre pressure monitoring system after fitting, so you leave with the warning light off.",
+              link: { href: "/tpms-reset", label: "TPMS reset" },
+            },
+          ]}
+        />
+
         {/* ── 5. WHY ST HELENS DRIVERS CHOOSE US ───────────────── */}
         <WhyChooseUs city="St Helens" image="/images/tyres-fitting-anywhere.webp" responseTitle="Same-Day Dispatch" responseDesc="Directly employed technicians dispatched the same day — at home, work, or roadside." />
 
@@ -342,6 +372,18 @@ export default function StHelensPage() {
             {
               q: 'Can you repair a puncture in St Helens instead of replacing the tyre?',
               a: "Often, yes. Our technician inspects the tyre first, and if it can be safely repaired to British Standard BS AU 159 we'll do that instead of selling you a full replacement.",
+            },
+            {
+              q: "Do you cover Haydock, Newton-le-Willows and Rainhill?",
+              a: "Yes. Alongside St Helens town centre we cover Haydock, Newton-le-Willows, Rainhill, Eccleston, Rainford, Billinge and Sutton. Send us your postcode and we will confirm when we can be with you.",
+            },
+            {
+              q: "Do you fit van tyres around Haydock?",
+              a: "Yes. We fit van tyres as well as car, run-flat and electric car tyres. Give us your tyre size, which is printed on the tyre sidewall, so we can bring the right one.",
+            },
+            {
+              q: "How long does mobile tyre fitting take in St Helens?",
+              a: "Once the fitter is with you, replacing or repairing one tyre normally takes well under an hour, including balancing. Seized wheel nuts can add time.",
             },
           ]}
         />

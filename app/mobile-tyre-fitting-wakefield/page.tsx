@@ -2,6 +2,7 @@ import Image from 'next/image'
 import BrandCarousel from '@/components/BrandCarousel'
 import WhyChooseUs from '@/components/WhyChooseUs'
 import CityFaq from '@/components/CityFaq'
+import CityServiceGuide from '@/components/CityServiceGuide'
 import NearbyAreas from '@/components/NearbyAreas'
 import ReviewsCarousel from '@/components/ReviewsCarousel'
 import ReviewsCtas from '@/components/ReviewsCtas'
@@ -310,6 +311,35 @@ export default function WakefieldPage() {
           </div>
         </section>
 
+        {/* ── 4b. WAKEFIELD SERVICE GUIDE (unique local content) ─── */}
+        <CityServiceGuide
+          eyebrow="Wakefield Mobile Tyre Services"
+          heading="Mobile Tyre Fitting Across Wakefield and the Five Towns"
+          intro="Wakefield sits where the M1 meets the M62, with business parks, warehouses and commuter towns all around it. Here is how we look after drivers across the WF postcodes."
+          sections={[
+            {
+              title: "Business parks off M1 Junctions 39 to 41",
+              body: "Many of our Wakefield callouts are to cars and vans parked at work: the distribution sites and offices near Junctions 39, 40 and 41. We fit the tyre in the car park while you work, so you are not losing half a day at a tyre centre.",
+              link: { href: "/emergency-mobile-tyre-fitting", label: "Emergency tyre fitting" },
+            },
+            {
+              title: "Lofthouse Interchange and the M62",
+              body: "The Lofthouse Interchange, where the M1 and M62 meet, is one of the busiest junctions in Yorkshire. If a tyre fails nearby, get to a hard shoulder, emergency area or the next exit if it is safe, wait behind the barrier, then call us with your location.",
+              link: { href: "/motorway-tyre-replacement", label: "Motorway tyre replacement" },
+            },
+            {
+              title: "Castleford, Pontefract and Normanton",
+              body: "We cover the Five Towns as well as Wakefield itself: Castleford, Pontefract, Normanton, Featherstone and Knottingley, plus Ossett and Horbury to the west. Most callouts are to driveways and residential streets, and we fit and balance on the spot.",
+              link: { href: "/home-tyre-fitting", label: "Home tyre fitting" },
+            },
+            {
+              title: "Vans and run-flat tyres",
+              body: "We fit van tyres for trades and delivery drivers, run-flat tyres for cars that come without a spare, and tyres for electric cars. After fitting we can reset the tyre pressure monitoring system so the dashboard warning light clears.",
+              link: { href: "/tpms-reset", label: "TPMS reset" },
+            },
+          ]}
+        />
+
         {/* ── 5. WHY WAKEFIELD DRIVERS CHOOSE US ────────────── */}
         <WhyChooseUs city="Wakefield" image="/images/tyres-fitting-anywhere.webp" responseTitle="Same-Day Dispatch" responseDesc="Directly employed technicians dispatched the same day — at home, work, or roadside." />
 
@@ -342,6 +372,18 @@ export default function WakefieldPage() {
             {
               q: 'Can you repair a puncture in Wakefield instead of replacing the tyre?',
               a: "Often, yes. Our technician inspects the tyre first, and if it can be safely repaired to British Standard BS AU 159 we'll do that instead of selling you a full replacement.",
+            },
+            {
+              q: "Can you fit tyres at my workplace in Wakefield?",
+              a: "Yes. We regularly fit tyres in workplace and business-park car parks around Wakefield. Check with site security if you need to, tell us where the car is parked and have the locking wheel nut key ready.",
+            },
+            {
+              q: "Do you cover Castleford and Pontefract?",
+              a: "Yes. Alongside Wakefield we cover Castleford, Pontefract, Normanton, Featherstone, Knottingley, Ossett and Horbury. Send us your postcode and we will confirm when we can be with you.",
+            },
+            {
+              q: "How long does it take to fit a tyre in Wakefield?",
+              a: "Once the fitter is with you, one tyre usually takes well under an hour, balancing included. Missing locking nut keys or seized wheel nuts can add time.",
             },
           ]}
         />

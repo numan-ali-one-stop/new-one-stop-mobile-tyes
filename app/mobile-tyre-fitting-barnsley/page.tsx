@@ -2,6 +2,7 @@ import Image from 'next/image'
 import BrandCarousel from '@/components/BrandCarousel'
 import WhyChooseUs from '@/components/WhyChooseUs'
 import CityFaq from '@/components/CityFaq'
+import CityServiceGuide from '@/components/CityServiceGuide'
 import NearbyAreas from '@/components/NearbyAreas'
 import ReviewsCarousel from '@/components/ReviewsCarousel'
 import ReviewsCtas from '@/components/ReviewsCtas'
@@ -310,6 +311,35 @@ export default function BarnsleyPage() {
           </div>
         </section>
 
+        {/* ── 4b. BARNSLEY SERVICE GUIDE (unique local content) ─── */}
+        <CityServiceGuide
+          eyebrow="Barnsley Mobile Tyre Services"
+          heading="Mobile Tyre Services Across Barnsley and the Dearne Valley"
+          intro="From the town centre out to Penistone and the Dearne Valley, Barnsley covers a wide area with long rural roads in between. Here is how we help drivers across the S70 – S75 postcodes."
+          sections={[
+            {
+              title: "Penistone and the Pennine villages",
+              body: "Drivers in Penistone, Silkstone, Dodworth and the villages along the A628 and A635 can have a long trip to the nearest tyre centre. We bring the tyre to you and fit and balance it on your driveway, so you do not have to drive on a space-saver or a damaged tyre.",
+              link: { href: "/home-tyre-fitting", label: "Home tyre fitting" },
+            },
+            {
+              title: "M1 Junctions 36 and 37",
+              body: "If you get a puncture on the M1 near Barnsley, move to the hard shoulder, an emergency area or the next exit if it is safe, leave the car on the verge side and wait behind the barrier. Once you are safe, call us with the junction or marker post number.",
+              link: { href: "/motorway-tyre-replacement", label: "Motorway tyre replacement" },
+            },
+            {
+              title: "Wombwell, Hoyland and the Dearne",
+              body: "We cover the Dearne Valley towns too: Wombwell, Hoyland, Darfield, Goldthorpe and Cudworth, as well as Royston and Mapplewell to the north. Many of these jobs are at the kerbside on residential streets, and that is fine as long as there is safe room beside the wheel.",
+              link: { href: "/emergency-mobile-tyre-fitting", label: "Emergency tyre fitting" },
+            },
+            {
+              title: "Repair first where it is safe",
+              body: "If the damage is a nail or screw in the central part of the tread and the tyre has not been run flat, we will usually repair it to BS AU 159 rather than sell you a new tyre. Our fitter checks the inside of the tyre before advising you.",
+              link: { href: "/mobile-tyre-repair", label: "Mobile tyre repair" },
+            },
+          ]}
+        />
+
         {/* ── 5. WHY BARNSLEY DRIVERS CHOOSE US ─────────────── */}
         <WhyChooseUs city="Barnsley" image="/images/tyres-fitting-anywhere.webp" responseTitle="Same-Day Dispatch" responseDesc="Directly employed technicians dispatched the same day — at home, work, or roadside." />
 
@@ -342,6 +372,18 @@ export default function BarnsleyPage() {
             {
               q: 'Can you repair a puncture in Barnsley instead of replacing the tyre?',
               a: "Often, yes. Our technician inspects the tyre first, and if it can be safely repaired to British Standard BS AU 159 we'll do that instead of selling you a full replacement.",
+            },
+            {
+              q: "Do you cover Penistone and Wombwell?",
+              a: "Yes. Alongside Barnsley town centre we cover Penistone, Dodworth, Wombwell, Hoyland, Darfield, Cudworth, Royston and Mapplewell. Send us your postcode and we will confirm when we can be with you.",
+            },
+            {
+              q: "My car is at Barnsley Hospital. Can you come there?",
+              a: "Yes, we can work in hospital and supermarket car parks as long as there is safe room beside the car. Tell us which car park you are in and roughly where the car is parked.",
+            },
+            {
+              q: "How long does mobile tyre fitting take in Barnsley?",
+              a: "Once the fitter arrives, replacing or repairing one tyre normally takes well under an hour, including balancing. It can take longer if the locking wheel nut key is missing.",
             },
           ]}
         />

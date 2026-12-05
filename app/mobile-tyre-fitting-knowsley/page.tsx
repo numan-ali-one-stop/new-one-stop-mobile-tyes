@@ -2,6 +2,7 @@ import Image from 'next/image'
 import BrandCarousel from '@/components/BrandCarousel'
 import WhyChooseUs from '@/components/WhyChooseUs'
 import CityFaq from '@/components/CityFaq'
+import CityServiceGuide from '@/components/CityServiceGuide'
 import NearbyAreas from '@/components/NearbyAreas'
 import ReviewsCarousel from '@/components/ReviewsCarousel'
 import ReviewsCtas from '@/components/ReviewsCtas'
@@ -310,6 +311,35 @@ export default function KnowsleyPage() {
           </div>
         </section>
 
+        {/* ── 4b. KNOWSLEY SERVICE GUIDE (unique local content) ─── */}
+        <CityServiceGuide
+          eyebrow="Knowsley Mobile Tyre Services"
+          heading="Mobile Tyre Fitting Across Knowsley"
+          intro="Knowsley sits between Liverpool and St Helens, criss-crossed by the M57, M62 and the East Lancs Road. Here is how we help drivers in Huyton, Kirkby, Prescot and Halewood."
+          sections={[
+            {
+              title: "Knowsley Business Park and Kirkby",
+              body: "Many of our Knowsley callouts are to work car parks around Knowsley Business Park and Kirkby. We can fit the tyre while the car is parked at work, so you do not have to lose time going to a tyre centre.",
+              link: { href: "/emergency-mobile-tyre-fitting", label: "Emergency tyre fitting" },
+            },
+            {
+              title: "M57 and M62 junctions",
+              body: "The M57 runs through the middle of the borough and meets the M62 at Tarbock. If a tyre fails on either motorway, move to the hard shoulder or the next exit if it is safe, wait behind the barrier, then call us with your location.",
+              link: { href: "/motorway-tyre-replacement", label: "Motorway tyre replacement" },
+            },
+            {
+              title: "Huyton, Prescot and Whiston",
+              body: "We fit tyres on driveways and residential streets across Huyton, Prescot, Whiston and Halewood, and in the car parks at Whiston Hospital. As long as there is safe room beside the wheel, we can usually work where the car is.",
+              link: { href: "/home-tyre-fitting", label: "Home tyre fitting" },
+            },
+            {
+              title: "Puncture repair first",
+              body: "If the damage is in the central part of the tread and the tyre has not been driven flat, we can usually repair it to BS AU 159, which is cheaper than a new tyre. Our fitter inspects the inside of the tyre and explains the options.",
+              link: { href: "/mobile-tyre-repair", label: "Mobile tyre repair" },
+            },
+          ]}
+        />
+
         {/* ── 5. WHY KNOWSLEY DRIVERS CHOOSE US ───────────────── */}
         <WhyChooseUs city="Knowsley" image="/images/tyres-fitting-anywhere.webp" responseTitle="Same-Day Dispatch" responseDesc="Directly employed technicians dispatched the same day — at home, work, or roadside." />
 
@@ -342,6 +372,18 @@ export default function KnowsleyPage() {
             {
               q: 'Can you repair a puncture in Knowsley instead of replacing the tyre?',
               a: "Often, yes. Our technician inspects the tyre first, and if it can be safely repaired to British Standard BS AU 159 we'll do that instead of selling you a full replacement.",
+            },
+            {
+              q: "Do you cover Halewood and Kirkby?",
+              a: "Yes. We cover the whole Knowsley borough, including Huyton, Kirkby, Prescot, Whiston, Halewood, Stockbridge Village and Knowsley Village. Send us your postcode and we will confirm when we can be with you.",
+            },
+            {
+              q: "Can you fit a tyre at my workplace in Knowsley?",
+              a: "Yes. We regularly work in business-park car parks. Check with site security if you need to, tell us where the car is parked and have the locking wheel nut key ready.",
+            },
+            {
+              q: "How long does it take to fit a tyre in Knowsley?",
+              a: "Once the fitter arrives, one tyre usually takes well under an hour, balancing included. Missing locking wheel nut keys can add time.",
             },
           ]}
         />

@@ -2,6 +2,7 @@ import Image from 'next/image'
 import BrandCarousel from '@/components/BrandCarousel'
 import WhyChooseUs from '@/components/WhyChooseUs'
 import CityFaq from '@/components/CityFaq'
+import CityServiceGuide from '@/components/CityServiceGuide'
 import NearbyAreas from '@/components/NearbyAreas'
 import ReviewsCarousel from '@/components/ReviewsCarousel'
 import ReviewsCtas from '@/components/ReviewsCtas'
@@ -310,6 +311,35 @@ export default function SeftonPage() {
           </div>
         </section>
 
+        {/* ── 4b. SEFTON SERVICE GUIDE (unique local content) ─── */}
+        <CityServiceGuide
+          eyebrow="Sefton Mobile Tyre Services"
+          heading="Mobile Tyre Services Across Sefton, from Bootle to Southport"
+          intro="Sefton stretches along the coast from Bootle and Crosby up to Formby and Southport. Here is how we help drivers across the borough’s L and PR postcodes."
+          sections={[
+            {
+              title: "Southport, Ainsdale and Birkdale",
+              body: "At the northern end of the borough we fit tyres on driveways and residential streets in Southport, Birkdale and Ainsdale. If your car is in a coastal car park, tell us when you call, because we need firm ground to jack the car safely.",
+              link: { href: "/home-tyre-fitting", label: "Home tyre fitting" },
+            },
+            {
+              title: "Bootle, Litherland and the port roads",
+              body: "Further south, Dunnings Bridge Road and the routes to the Seaforth docks carry a lot of heavy traffic. Debris on these roads can cause punctures. We can come to your home, workplace or a safe spot nearby to repair or replace the tyre.",
+              link: { href: "/mobile-tyre-repair", label: "Mobile tyre repair" },
+            },
+            {
+              title: "The A565 and the M58",
+              body: "The A565 coast road links Crosby, Formby and Southport, and the M58 starts at Maghull. If you get a flat on a fast road, pull off where it is safe, get out away from the traffic, then call us with your location.",
+              link: { href: "/emergency-mobile-tyre-fitting", label: "Emergency tyre fitting" },
+            },
+            {
+              title: "Locking nuts and TPMS",
+              body: "If your locking wheel nut key is missing, we can remove the locking nuts and fit standard ones. After fitting a new tyre we can also reset the tyre pressure monitoring system so the dashboard warning goes off.",
+              link: { href: "/locking-nut-removal", label: "Locking wheel nut removal" },
+            },
+          ]}
+        />
+
         {/* ── 5. WHY SEFTON DRIVERS CHOOSE US ───────────────── */}
         <WhyChooseUs city="Sefton" image="/images/tyres-fitting-anywhere.webp" responseTitle="Same-Day Dispatch" responseDesc="Directly employed technicians dispatched the same day — at home, work, or roadside." />
 
@@ -342,6 +372,18 @@ export default function SeftonPage() {
             {
               q: 'Can you repair a puncture in Sefton instead of replacing the tyre?',
               a: "Often, yes. Our technician inspects the tyre first, and if it can be safely repaired to British Standard BS AU 159 we'll do that instead of selling you a full replacement.",
+            },
+            {
+              q: "Do you cover Southport, Formby and Crosby?",
+              a: "Yes. We cover the whole Sefton borough, including Southport, Birkdale, Ainsdale, Formby, Crosby, Maghull, Litherland and Bootle. Send us your postcode and we will confirm when we can be with you.",
+            },
+            {
+              q: "Can you fit a tyre in a beach car park?",
+              a: "Sometimes. We need firm, level ground to jack the car safely, so soft sand is not suitable. If that is where you are, we may ask you to move to a firmer surface nearby, if the tyre allows.",
+            },
+            {
+              q: "How long does mobile tyre fitting take in Sefton?",
+              a: "One tyre usually takes well under an hour from when the fitter arrives, including balancing. Seized or locking wheel nuts can make it take longer.",
             },
           ]}
         />

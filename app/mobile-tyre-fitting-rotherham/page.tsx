@@ -2,6 +2,7 @@ import Image from 'next/image'
 import BrandCarousel from '@/components/BrandCarousel'
 import WhyChooseUs from '@/components/WhyChooseUs'
 import CityFaq from '@/components/CityFaq'
+import CityServiceGuide from '@/components/CityServiceGuide'
 import NearbyAreas from '@/components/NearbyAreas'
 import ReviewsCarousel from '@/components/ReviewsCarousel'
 import ReviewsCtas from '@/components/ReviewsCtas'
@@ -310,6 +311,35 @@ export default function RotherhamPage() {
           </div>
         </section>
 
+        {/* ── 4b. ROTHERHAM SERVICE GUIDE (unique local content) ─── */}
+        <CityServiceGuide
+          eyebrow="Rotherham Mobile Tyre Services"
+          heading="Mobile Tyre Fitting Across Rotherham"
+          intro="Rotherham sits between the M1 and M18 with busy commuter routes into Sheffield. Here is how we handle the tyre problems we see most often across the S60 – S66 postcodes."
+          sections={[
+            {
+              title: "M1 Junctions 33 and 34 and the M18",
+              body: "The Tinsley Viaduct section of the M1 and the M18 junction at Bramley carry heavy traffic. If a tyre fails, get to the hard shoulder, an emergency area or the next exit if it is safe, wait behind the barrier, then call us with your location.",
+              link: { href: "/motorway-tyre-replacement", label: "Motorway tyre replacement" },
+            },
+            {
+              title: "The Parkway and commuter routes",
+              body: "Many Rotherham drivers commute into Sheffield on the A630 Parkway or the A631. If a slow puncture shows up on your way home, we can come to your driveway that evening, or to your workplace car park the next morning, and fit the tyre there.",
+              link: { href: "/home-tyre-fitting", label: "Home tyre fitting" },
+            },
+            {
+              title: "Maltby, Dinnington and Wath",
+              body: "We cover the outlying towns too: Maltby, Dinnington, Thurcroft, Wickersley, Wath-upon-Dearne, Swinton and Rawmarsh. Wherever the car is parked, we bring the tyre and the equipment to fit and balance it there.",
+              link: { href: "/emergency-mobile-tyre-fitting", label: "Emergency tyre fitting" },
+            },
+            {
+              title: "Flat battery as well?",
+              body: "If your car has been sitting on a flat tyre for a while, the battery may have gone flat too. Let us know when you call, because we also offer a mobile jump start service so you can get going once the tyre is sorted.",
+              link: { href: "/jump-start", label: "Jump start service" },
+            },
+          ]}
+        />
+
         {/* ── 5. WHY ROTHERHAM DRIVERS CHOOSE US ────────────── */}
         <WhyChooseUs city="Rotherham" image="/images/tyres-fitting-anywhere.webp" responseTitle="Same-Day Dispatch" responseDesc="Directly employed technicians dispatched the same day — at home, work, or roadside." />
 
@@ -342,6 +372,18 @@ export default function RotherhamPage() {
             {
               q: 'Can you repair a puncture in Rotherham instead of replacing the tyre?',
               a: "Often, yes. Our technician inspects the tyre first, and if it can be safely repaired to British Standard BS AU 159 we'll do that instead of selling you a full replacement.",
+            },
+            {
+              q: "Do you cover Maltby, Wath and Wickersley?",
+              a: "Yes. Alongside Rotherham town centre we cover Maltby, Dinnington, Thurcroft, Wickersley, Bramley, Wath-upon-Dearne, Swinton and Rawmarsh. Send us your postcode and we will confirm when we can be with you.",
+            },
+            {
+              q: "Can you come to Rotherham General Hospital or Parkgate?",
+              a: "Yes. We can work in hospital, retail park and supermarket car parks as long as there is safe room beside the car. Tell us which car park you are in when you call.",
+            },
+            {
+              q: "How long does a mobile tyre change take in Rotherham?",
+              a: "One tyre usually takes well under an hour once the fitter arrives, including balancing. Allow more time if the locking wheel nut key is missing.",
             },
           ]}
         />

@@ -2,6 +2,7 @@ import Image from 'next/image'
 import BrandCarousel from '@/components/BrandCarousel'
 import WhyChooseUs from '@/components/WhyChooseUs'
 import CityFaq from '@/components/CityFaq'
+import CityServiceGuide from '@/components/CityServiceGuide'
 import NearbyAreas from '@/components/NearbyAreas'
 import ReviewsCarousel from '@/components/ReviewsCarousel'
 import ReviewsCtas from '@/components/ReviewsCtas'
@@ -310,6 +311,34 @@ export default function BradfordPage() {
           </div>
         </section>
 
+        {/* ── 4b. BRADFORD SERVICE GUIDE (unique local content) ─── */}
+        <CityServiceGuide
+          eyebrow="Bradford Mobile Tyre Services"
+          heading="Mobile Tyre Fitting Across Bradford and the BD Postcodes"
+          intro="From terraced streets in Manningham to new-build estates in Allerton and Thornton, these are the tyre jobs Bradford drivers call us about most, and how we handle each one."
+          sections={[
+            {
+              title: "Terraced streets and on-street parking",
+              body: "A lot of Bradford homes have no driveway, so the car lives on the street. That is fine for us: we can work at the kerbside as long as there is safe room beside the wheel and the road is reasonably level. On the steeper streets around Wibsey, Queensbury and Eccleshill we chock the wheels before lifting the car.",
+              link: { href: "/home-tyre-fitting", label: "Home tyre fitting" },
+            },
+            {
+              title: "Puncture repair or a new tyre?",
+              body: "Nails and screws picked up on building sites and in industrial yards are a common cause of slow punctures in Bradford. If the damage is in the central part of the tread and the tyre has not been driven flat, we can usually repair it to BS AU 159. If not, we bring a replacement in your size.",
+              link: { href: "/mobile-tyre-repair", label: "Mobile tyre repair" },
+            },
+            {
+              title: "M606, Chain Bar and the Outer Ring Road",
+              body: "If a tyre fails on the M606 or near M62 Junction 26 at Chain Bar, get off the carriageway if you can do it safely, wait behind the barrier and then call us with your location. We also attend breakdowns on the A6177 Outer Ring Road, the A650 towards Shipley and Saltaire, and Leeds Road.",
+              link: { href: "/motorway-tyre-replacement", label: "Motorway tyre replacement" },
+            },
+            {
+              title: "Late shifts and hospital car parks",
+              body: "We take calls through the night, which helps if you finish a late shift at Bradford Royal Infirmary or in the city centre and come back to a flat. Tell us which car park or street you are in and we will confirm your arrival window before we set off.",
+            },
+          ]}
+        />
+
         {/* ── 5. WHY BRADFORD DRIVERS CHOOSE US ─────────────── */}
         <WhyChooseUs city="Bradford" image="/images/tyres-fitting-anywhere.webp" responseTitle="Same-Day Dispatch" responseDesc="Directly employed technicians dispatched the same day — at home, work, or roadside." />
 
@@ -342,6 +371,18 @@ export default function BradfordPage() {
             {
               q: 'Can you repair a puncture in Bradford instead of replacing the tyre?',
               a: "Often, yes. Our technician inspects the tyre first, and if it can be safely repaired to British Standard BS AU 159 we'll do that instead of selling you a full replacement.",
+            },
+            {
+              q: "Can you fit a tyre on a steep street in Bradford?",
+              a: "Usually, yes. We chock the wheels and use a jack suited to the slope. If the street is too steep or narrow to lift the car safely, we will ask you to move it a short distance to a flatter spot before we start.",
+            },
+            {
+              q: "Do you cover Shipley, Saltaire and Keighley?",
+              a: "Yes. Alongside central Bradford we cover Shipley, Saltaire, Baildon, Bingley and Keighley along the A650, plus Idle, Thackley and Queensbury. Send us your postcode and we will confirm availability.",
+            },
+            {
+              q: "How long will the job take once the fitter arrives in Bradford?",
+              a: "Replacing or repairing one tyre normally takes well under an hour, balancing included. Allow longer if the locking wheel nut key is missing or the wheel nuts are seized.",
             },
           ]}
         />

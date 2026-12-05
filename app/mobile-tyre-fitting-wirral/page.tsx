@@ -2,6 +2,7 @@ import Image from 'next/image'
 import BrandCarousel from '@/components/BrandCarousel'
 import WhyChooseUs from '@/components/WhyChooseUs'
 import CityFaq from '@/components/CityFaq'
+import CityServiceGuide from '@/components/CityServiceGuide'
 import NearbyAreas from '@/components/NearbyAreas'
 import ReviewsCarousel from '@/components/ReviewsCarousel'
 import ReviewsCtas from '@/components/ReviewsCtas'
@@ -310,6 +311,35 @@ export default function WirralPage() {
           </div>
         </section>
 
+        {/* ── 4b. WIRRAL SERVICE GUIDE (unique local content) ─── */}
+        <CityServiceGuide
+          eyebrow="Wirral Mobile Tyre Services"
+          heading="Mobile Tyre Fitting Across the Wirral Peninsula"
+          intro="From Birkenhead and Wallasey to Heswall and West Kirby, the Wirral covers a lot of ground between the M53 and the coast. Here is how we help drivers across the CH postcodes."
+          sections={[
+            {
+              title: "Birkenhead, Wallasey and the tunnel approaches",
+              body: "Many of our Wirral callouts are in Birkenhead and Wallasey, close to the Kingsway and Queensway tunnel approaches. If your car breaks down inside a Mersey tunnel, follow the tunnel staff’s instructions. Once the car is out and somewhere safe, call us and we will fit the tyre there.",
+              link: { href: "/emergency-mobile-tyre-fitting", label: "Emergency tyre fitting" },
+            },
+            {
+              title: "M53 from Wallasey to Ellesmere Port",
+              body: "The M53 runs down the spine of the peninsula. If you get a flat, pull onto the hard shoulder or leave at the next junction if it is safe, wait behind the barrier, then call us with the junction number.",
+              link: { href: "/motorway-tyre-replacement", label: "Motorway tyre replacement" },
+            },
+            {
+              title: "West Kirby, Hoylake and Heswall",
+              body: "On the west side of the peninsula we fit tyres on driveways and residential streets in West Kirby, Hoylake, Heswall and Greasby. We can also come to car parks near the coast, as long as the ground is firm enough to jack the car safely.",
+              link: { href: "/home-tyre-fitting", label: "Home tyre fitting" },
+            },
+            {
+              title: "Repair or replace?",
+              body: "A screw or nail in the central part of the tread can usually be repaired to BS AU 159. Damage near the shoulder or sidewall, or a tyre that has been driven flat, needs replacing. Our fitter checks the inside of the tyre and explains the options before starting work.",
+              link: { href: "/mobile-tyre-repair", label: "Mobile tyre repair" },
+            },
+          ]}
+        />
+
         {/* ── 5. WHY LIVERPOOL DRIVERS CHOOSE US ────────────── */}
         <WhyChooseUs city="Wirral" image="/images/tyres-fitting-anywhere.webp" responseTitle="Same-Day Dispatch" responseDesc="Directly employed technicians dispatched the same day — at home, work, or roadside." />
 
@@ -342,6 +372,18 @@ export default function WirralPage() {
             {
               q: 'Can you repair a puncture in Wirral instead of replacing the tyre?',
               a: "Often, yes. Our technician inspects the tyre first, and if it can be safely repaired to British Standard BS AU 159 we'll do that instead of selling you a full replacement.",
+            },
+            {
+              q: "Do you cover Heswall, West Kirby and Bromborough?",
+              a: "Yes. Alongside Birkenhead and Wallasey we cover Heswall, West Kirby, Hoylake, Moreton, Upton, Bebington and Bromborough. Send us your postcode and we will confirm when we can be with you.",
+            },
+            {
+              q: "Can you fit a tyre at Arrowe Park Hospital?",
+              a: "Yes, we can work in hospital and supermarket car parks as long as there is safe room beside the car. Tell us which car park you are in and roughly where the car is.",
+            },
+            {
+              q: "How long does mobile tyre fitting take on the Wirral?",
+              a: "Changing or repairing one tyre normally takes well under an hour once the fitter arrives, including balancing. Missing locking wheel nut keys can add time.",
             },
           ]}
         />

@@ -2,6 +2,7 @@ import Image from 'next/image'
 import BrandCarousel from '@/components/BrandCarousel'
 import WhyChooseUs from '@/components/WhyChooseUs'
 import CityFaq from '@/components/CityFaq'
+import CityServiceGuide from '@/components/CityServiceGuide'
 import NearbyAreas from '@/components/NearbyAreas'
 import ReviewsCarousel from '@/components/ReviewsCarousel'
 import ReviewsCtas from '@/components/ReviewsCtas'
@@ -310,6 +311,35 @@ export default function DoncasterPage() {
           </div>
         </section>
 
+        {/* ── 4b. DONCASTER SERVICE GUIDE (unique local content) ─── */}
+        <CityServiceGuide
+          eyebrow="Doncaster Mobile Tyre Services"
+          heading="Mobile Tyre Services Across Doncaster"
+          intro="Doncaster is a crossroads for the A1(M), M18 and M180, and the borough stretches out to Thorne, Mexborough and Bawtry. Here is how we look after drivers across the DN postcodes."
+          sections={[
+            {
+              title: "A1(M), M18 and M180",
+              body: "Long-distance traffic on the A1(M) and M18 passes right by Doncaster. If you get a puncture, pull onto the hard shoulder or leave at the next junction if it is safe, wait behind the barrier away from the traffic, then call us with your location.",
+              link: { href: "/motorway-tyre-replacement", label: "Motorway tyre replacement" },
+            },
+            {
+              title: "Lorries, vans and work vehicles",
+              body: "With so many logistics and distribution sites around Doncaster, a lot of our callouts are vans and work vehicles. We fit van tyres on site, so the vehicle can get back on the road without a trip to a tyre centre.",
+              link: { href: "/emergency-mobile-tyre-fitting", label: "Emergency tyre fitting" },
+            },
+            {
+              title: "Bessacarr, Balby and the town suburbs",
+              body: "Closer to town we fit tyres on driveways and residential streets in Bessacarr, Balby, Bentley, Wheatley and Armthorpe. All we need is safe room beside the wheel, the locking wheel nut key and someone to meet the fitter.",
+              link: { href: "/home-tyre-fitting", label: "Home tyre fitting" },
+            },
+            {
+              title: "Rural roads and villages",
+              body: "We also cover Thorne, Hatfield, Tickhill, Bawtry, Edlington and Conisbrough, where the nearest tyre centre may be some distance away. We bring the right tyre for your car, so you do not have to risk driving on a damaged one.",
+              link: { href: "/mobile-tyre-repair", label: "Mobile tyre repair" },
+            },
+          ]}
+        />
+
         {/* ── 5. WHY DONCASTER DRIVERS CHOOSE US ────────────── */}
         <WhyChooseUs city="Doncaster" image="/images/tyres-fitting-anywhere.webp" responseTitle="Same-Day Dispatch" responseDesc="Directly employed technicians dispatched the same day — at home, work, or roadside." />
 
@@ -342,6 +372,18 @@ export default function DoncasterPage() {
             {
               q: 'Can you repair a puncture in Doncaster instead of replacing the tyre?',
               a: "Often, yes. Our technician inspects the tyre first, and if it can be safely repaired to British Standard BS AU 159 we'll do that instead of selling you a full replacement.",
+            },
+            {
+              q: "Do you cover Thorne, Bawtry and Mexborough?",
+              a: "Yes. Alongside Doncaster town centre we cover Thorne, Hatfield, Armthorpe, Bawtry, Tickhill, Edlington, Conisbrough and Mexborough. Send us your postcode and we will confirm when we can be with you.",
+            },
+            {
+              q: "Do you fit van tyres in Doncaster?",
+              a: "Yes. We fit van tyres as well as car, run-flat and electric car tyres. Give us your tyre size, which you will find on the sidewall, so we can bring the right one.",
+            },
+            {
+              q: "How long does it take to fit a tyre in Doncaster?",
+              a: "Once the fitter is with you, one tyre usually takes well under an hour, balancing included. Seized or locking wheel nuts can add time.",
             },
           ]}
         />

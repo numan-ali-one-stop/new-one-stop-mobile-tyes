@@ -2,6 +2,7 @@ import Image from 'next/image'
 import BrandCarousel from '@/components/BrandCarousel'
 import WhyChooseUs from '@/components/WhyChooseUs'
 import CityFaq from '@/components/CityFaq'
+import CityServiceGuide from '@/components/CityServiceGuide'
 import NearbyAreas from '@/components/NearbyAreas'
 import ReviewsCarousel from '@/components/ReviewsCarousel'
 import ReviewsCtas from '@/components/ReviewsCtas'
@@ -310,6 +311,35 @@ export default function HuddersfieldPage() {
           </div>
         </section>
 
+        {/* ── 4b. HUDDERSFIELD SERVICE GUIDE (unique local content) ─── */}
+        <CityServiceGuide
+          eyebrow="Huddersfield Mobile Tyre Services"
+          heading="Mobile Tyre Services Across Huddersfield and Kirklees"
+          intro="Huddersfield covers everything from the town-centre ring road to hill villages in the Holme and Colne valleys. Here is how we handle the jobs we are called out for most often across the HD postcodes."
+          sections={[
+            {
+              title: "Holme Valley and Colne Valley callouts",
+              body: "We regularly travel out to Holmfirth, Honley, Marsden, Slaithwaite and Golcar, where the nearest tyre centre can be a long way back down the valley. We fit and balance the tyre where your car is parked, so you do not have to drive down on a damaged tyre or a space-saver spare.",
+              link: { href: "/home-tyre-fitting", label: "Home tyre fitting" },
+            },
+            {
+              title: "M62 Junctions 23 to 25",
+              body: "The M62 near Huddersfield climbs over exposed moorland and parts of it run as a smart motorway. If you get a puncture, use an emergency area or leave at the next junction if it is safe, wait behind the barrier on the verge side, then call us with your location.",
+              link: { href: "/motorway-tyre-replacement", label: "Motorway tyre replacement" },
+            },
+            {
+              title: "Students and staff around the university",
+              body: "If your car has a flat outside the University of Huddersfield, at Huddersfield Royal Infirmary in Lindley or in a town-centre car park, we can come to you there. Make sure the car is somewhere we can work safely beside it and that you have the locking wheel nut key.",
+              link: { href: "/emergency-mobile-tyre-fitting", label: "Emergency tyre fitting" },
+            },
+            {
+              title: "Repairs to British Standard",
+              body: "Not every puncture needs a new tyre. Our fitter removes the tyre and checks the inside first, and if the damage is in the repairable central area we repair it to BS AU 159. If the tyre has been run flat or the damage is near the sidewall, we will explain why a replacement is needed.",
+              link: { href: "/mobile-tyre-repair", label: "Mobile tyre repair" },
+            },
+          ]}
+        />
+
         {/* ── 5. WHY HUDDERSFIELD DRIVERS CHOOSE US ─────────── */}
         <WhyChooseUs city="Huddersfield" image="/images/tyres-fitting-anywhere.webp" responseTitle="Same-Day Dispatch" responseDesc="Directly employed technicians dispatched the same day — at home, work, or roadside." />
 
@@ -342,6 +372,18 @@ export default function HuddersfieldPage() {
             {
               q: 'Can you repair a puncture in Huddersfield instead of replacing the tyre?',
               a: "Often, yes. Our technician inspects the tyre first, and if it can be safely repaired to British Standard BS AU 159 we'll do that instead of selling you a full replacement.",
+            },
+            {
+              q: "Do you cover Holmfirth and the outlying villages?",
+              a: "Yes. We cover the whole HD1 – HD9 area, including Holmfirth, Honley, Meltham, Marsden, Slaithwaite, Kirkburton and Lindley. Send us your postcode and we will confirm when we can be with you.",
+            },
+            {
+              q: "I have a flat on the M62 near Huddersfield. What should I do?",
+              a: "Your safety comes first. Get to an emergency area, a hard shoulder or the next exit if you can, leave the car on the verge side and stand behind the barrier. Once you are safe, call us with the junction number or the nearest marker post and we will come to you.",
+            },
+            {
+              q: "How long does a mobile tyre change take in Huddersfield?",
+              a: "Once the fitter is with you, one tyre normally takes well under an hour, including balancing. Missing locking wheel nut keys or seized nuts can add time, and we will tell you if that is the case.",
             },
           ]}
         />
