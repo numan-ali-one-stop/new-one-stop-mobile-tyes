@@ -346,7 +346,7 @@ export default function MediaCityUKPage() {
             },
             {
               q: 'What areas around MediaCityUK do you cover?',
-              a: 'Yes. We cover MediaCityUK and the surrounding M50 postcode area, along with The Quays and the routes connecting to Salford Quays and Ordsall.',
+              a: 'We cover MediaCityUK and the surrounding M50 postcode area, along with The Quays and the routes connecting to Salford Quays and Ordsall.',
             },
             {
               q: 'Can you repair a puncture instead of replacing my tyre at MediaCityUK?',

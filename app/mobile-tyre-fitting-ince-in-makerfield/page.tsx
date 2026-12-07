@@ -346,7 +346,7 @@ export default function InceInMakerfieldPage() {
             },
             {
               q: 'What areas around Ince-in-Makerfield do you cover?',
-              a: 'Yes. We cover Ince-in-Makerfield and the surrounding WN2 postcode area, along with Wigan Road, Belle Green Lane and the routes connecting to Wigan town centre and Hindley.',
+              a: 'We cover Ince-in-Makerfield and the surrounding WN2 postcode area, along with Wigan Road, Belle Green Lane and the routes connecting to Wigan town centre and Hindley.',
             },
             {
               q: 'Can you repair a puncture instead of replacing my tyre in Ince-in-Makerfield?',

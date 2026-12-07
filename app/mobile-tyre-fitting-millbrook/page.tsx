@@ -346,7 +346,7 @@ export default function MillbrookPage() {
             },
             {
               q: 'What areas around Millbrook do you cover?',
-              a: 'Yes. We cover Millbrook and the surrounding SK15 postcode area, along with Huddersfield Road and the routes connecting to Stalybridge and Mossley.',
+              a: 'We cover Millbrook and the surrounding SK15 postcode area, along with Huddersfield Road and the routes connecting to Stalybridge and Mossley.',
             },
             {
               q: 'Can you repair a puncture instead of replacing my tyre in Millbrook?',

@@ -346,7 +346,7 @@ export default function MottramInLongdendalePage() {
             },
             {
               q: 'What areas around Mottram-in-Longdendale do you cover?',
-              a: 'Yes. We cover Mottram-in-Longdendale and the surrounding SK14 postcode area, along with Market Street, Broadbottom and the routes connecting to Hollingworth and Hattersley.',
+              a: 'We cover Mottram-in-Longdendale and the surrounding SK14 postcode area, along with Market Street, Broadbottom and the routes connecting to Hollingworth and Hattersley.',
             },
             {
               q: 'Can you repair a puncture instead of replacing my tyre in Mottram-in-Longdendale?',

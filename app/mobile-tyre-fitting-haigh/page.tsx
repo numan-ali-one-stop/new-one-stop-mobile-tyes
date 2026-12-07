@@ -346,7 +346,7 @@ export default function HaighPage() {
             },
             {
               q: 'What areas around Haigh do you cover?',
-              a: 'Yes. We cover Haigh and the surrounding WN2 postcode area, along with Haigh Hall and the routes connecting to Aspull and Standish.',
+              a: 'We cover Haigh and the surrounding WN2 postcode area, along with Haigh Hall and the routes connecting to Aspull and Standish.',
             },
             {
               q: 'Can you repair a puncture instead of replacing my tyre in Haigh?',

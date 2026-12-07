@@ -346,7 +346,7 @@ export default function CliftonPage() {
             },
             {
               q: 'What areas around Clifton do you cover?',
-              a: 'Yes. We cover Clifton and the surrounding M27 postcode area, along with Manchester Road and the routes connecting to Pendlebury and Swinton.',
+              a: 'We cover Clifton and the surrounding M27 postcode area, along with Manchester Road and the routes connecting to Pendlebury and Swinton.',
             },
             {
               q: 'Can you repair a puncture instead of replacing my tyre in Clifton?',

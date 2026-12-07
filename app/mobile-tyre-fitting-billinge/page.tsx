@@ -346,7 +346,7 @@ export default function BillingePage() {
             },
             {
               q: 'What areas around Billinge do you cover?',
-              a: 'Yes. We cover Billinge and the surrounding WN5 postcode area, along with Main Street and the routes connecting to Orrell and Winstanley.',
+              a: 'We cover Billinge and the surrounding WN5 postcode area, along with Main Street and the routes connecting to Orrell and Winstanley.',
             },
             {
               q: 'Can you repair a puncture instead of replacing my tyre in Billinge?',

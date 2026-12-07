@@ -346,7 +346,7 @@ export default function IrlamPage() {
             },
             {
               q: 'What areas around Irlam do you cover?',
-              a: 'Yes. We cover Irlam and the surrounding M44 postcode area, along with Liverpool Road and the routes connecting to Cadishead and Partington.',
+              a: 'We cover Irlam and the surrounding M44 postcode area, along with Liverpool Road and the routes connecting to Cadishead and Partington.',
             },
             {
               q: 'Can you repair a puncture instead of replacing my tyre in Irlam?',

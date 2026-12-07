@@ -346,7 +346,7 @@ export default function KirkholtPage() {
             },
             {
               q: 'What areas around Kirkholt do you cover?',
-              a: 'Yes. We cover Kirkholt and the surrounding OL11 postcode area, along with Kirkholt Way and the routes connecting to Rochdale town centre and Castleton.',
+              a: 'We cover Kirkholt and the surrounding OL11 postcode area, along with Kirkholt Way and the routes connecting to Rochdale town centre and Castleton.',
             },
             {
               q: 'Can you repair a puncture instead of replacing my tyre in Kirkholt?',

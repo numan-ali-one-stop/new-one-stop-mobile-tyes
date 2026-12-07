@@ -346,7 +346,7 @@ export default function CheadleHulmePage() {
             },
             {
               q: 'What areas around Cheadle Hulme do you cover?',
-              a: 'Yes. We cover Cheadle Hulme and the surrounding SK8 postcode area, along with Station Road and the routes connecting to Cheadle and Bramhall.',
+              a: 'We cover Cheadle Hulme and the surrounding SK8 postcode area, along with Station Road and the routes connecting to Cheadle and Bramhall.',
             },
             {
               q: 'Can you repair a puncture instead of replacing my tyre in Cheadle Hulme?',

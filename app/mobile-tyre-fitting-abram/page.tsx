@@ -346,7 +346,7 @@ export default function AbramPage() {
             },
             {
               q: 'What areas around Abram do you cover?',
-              a: 'Yes. We cover Abram and the surrounding WN2 postcode area, along with Warrington Road, Bickershaw and the routes connecting to Bryn and Ince-in-Makerfield.',
+              a: 'We cover Abram and the surrounding WN2 postcode area, along with Warrington Road, Bickershaw and the routes connecting to Bryn and Ince-in-Makerfield.',
             },
             {
               q: 'Can you repair a puncture instead of replacing my tyre in Abram?',

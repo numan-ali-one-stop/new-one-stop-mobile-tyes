@@ -346,7 +346,7 @@ export default function BowdonPage() {
             },
             {
               q: 'What areas around Bowdon do you cover?',
-              a: 'Yes. We cover Bowdon and the surrounding WA14 postcode area, along with Green Walk, Langham Road and the routes connecting to Altrincham and Hale.',
+              a: 'We cover Bowdon and the surrounding WA14 postcode area, along with Green Walk, Langham Road and the routes connecting to Altrincham and Hale.',
             },
             {
               q: 'Can you repair a puncture instead of replacing my tyre in Bowdon?',

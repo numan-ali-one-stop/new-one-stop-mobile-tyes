@@ -346,7 +346,7 @@ export default function ShevingtonPage() {
             },
             {
               q: 'What areas around Shevington do you cover?',
-              a: 'Yes. We cover Shevington and the surrounding WN6 postcode area, along with Gathurst Lane, Shevington Vale and the routes connecting to Standish and Gathurst.',
+              a: 'We cover Shevington and the surrounding WN6 postcode area, along with Gathurst Lane, Shevington Vale and the routes connecting to Standish and Gathurst.',
             },
             {
               q: 'Can you repair a puncture instead of replacing my tyre in Shevington?',

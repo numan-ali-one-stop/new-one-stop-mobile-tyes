@@ -2,6 +2,7 @@ import Image from 'next/image'
 import BrandCarousel from '@/components/BrandCarousel'
 import WhyChooseUs from '@/components/WhyChooseUs'
 import CityFaq from '@/components/CityFaq'
+import CityServiceGuide from '@/components/CityServiceGuide'
 import NearbyAreas from '@/components/NearbyAreas'
 import ServiceAreasMap from '@/components/ServiceAreasMap'
 import ReviewsCarousel from '@/components/ReviewsCarousel'
@@ -21,7 +22,8 @@ const _serviceSchema = serviceSchema({
   slug: 'mobile-tyre-fitting-werneth',
   name: 'Mobile Tyre Fitting in Werneth',
   serviceType: 'Mobile Tyre Fitting',
-  areaServed: { '@type': 'City', name: 'Werneth' },
+  areaServed: { '@type': 'Place', name: 'Werneth', containedInPlace: { '@type': 'City', name: 'Oldham' } },
+  description: "Flat tyre or puncture in Werneth? 24/7 mobile tyre fitting & repair at home, work or roadside — usually with you in 20–30 mins. Call 07759 708 646.",
 })
 
 export const metadata = buildMetadata({
@@ -151,7 +153,7 @@ export default function WernethPage() {
                 24/7 Mobile Tyre Fitting &amp; Emergency Tyre Repair In Werneth
               </h2>
               <p className="text-slate-600 max-w-2xl mx-auto text-base">
-                Mobile tyre fitting, emergency tyre replacement and puncture repair across Werneth. We come to your home, workplace or roadside location 24/7 with fast response times and professional service.
+                Kerbside tyre fitting and puncture repair in Werneth and Coppice, around Werneth Park and off the A62 Manchester Road.
               </p>
             </div>
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6">
@@ -294,10 +296,7 @@ export default function WernethPage() {
                 Expert Mobile Tyre Fitting Service Across Werneth
               </h2>
               <p className="text-slate-600 mb-6 sm:mb-8 leading-relaxed text-base sm:text-lg">
-                One Stop Mobile Tyres 24/7 provides day-and-night mobile tyre fitting in Werneth, helping drivers get back on the road quickly when they experience a puncture, tyre blowout or damaged tyre.
-                Our mobile tyre experts come directly to your home, workplace or roadside location anywhere in Werneth and surrounding areas.
-                We supply and fit premium and budget tyres, carry out mobile puncture repairs where safe and suitable, and provide emergency tyre replacement services throughout Werneth.
-                If you&apos;re searching for mobile tyre fitting near me in Werneth, our fast response team is available day and night.
+                Werneth is right next to Oldham town centre, with terraced streets around Werneth Park and Coppice and a lot of traffic on Manchester Road and Featherstall Road. We fit tyres at the kerbside on residential streets and in work and college car parks, never on the main roads. We can supply the same brand you already have or a cheaper alternative, and we will always tell you if a sidewall bulge or cut means the tyre must be replaced.
               </p>
               <ul className="space-y-4 sm:space-y-5 text-left">
                 <FeatureItem
@@ -320,6 +319,35 @@ export default function WernethPage() {
           </div>
         </section>
 
+        {/* ── 4b. WERNETH SERVICE GUIDE (unique local content) ─── */}
+        <CityServiceGuide
+          eyebrow="Werneth Mobile Tyre Services"
+          heading="Mobile Tyre Services in Werneth and Coppice"
+          intro="Werneth and Coppice sit just west of Oldham town centre, around Werneth Park and the A62 Manchester Road. Here is how we help drivers here."
+          sections={[
+            {
+              title: "Terraced streets near Werneth Park",
+              body: "Most homes around Werneth Park and Coppice have on-street parking. We fit tyres at the kerbside as long as there is safe room beside the wheel, and we keep the job short.",
+              link: { href: "/home-tyre-fitting", label: "Home tyre fitting" },
+            },
+            {
+              title: "Manchester Road and Featherstall Road",
+              body: "The A62 Manchester Road and Featherstall Road are too busy for roadside work. If you get a flat on either, turn into a side street and call us from there.",
+              link: { href: "/emergency-mobile-tyre-fitting", label: "Emergency tyre fitting" },
+            },
+            {
+              title: "Students and staff",
+              body: "If your car has a flat at college or work in Werneth, tell us which car park or street you are in. We can fit the tyre there while you are inside.",
+              link: { href: "/mobile-tyre-repair", label: "Mobile tyre repair" },
+            },
+            {
+              title: "Minutes from the town centre",
+              body: "Werneth is right next to Oldham town centre and close to our base. Our typical response across Oldham is 20–30 minutes, and here it is often at the quicker end.",
+              link: { href: "/mobile-tyre-fitting-oldham", label: "Mobile tyre fitting Oldham" },
+            },
+          ]}
+        />
+
         {/* ── 5. WHY WERNETH DRIVERS CHOOSE US ──────────────── */}
         <WhyChooseUs city="Werneth" image="/images/tyres-fitting-anywhere.webp" />
 
@@ -338,6 +366,7 @@ export default function WernethPage() {
         {/* ── 7. FAQ ────────────────────────────────────────── */}
         <CityFaq
           canonical="https://onestoptyres247.co.uk/mobile-tyre-fitting-werneth"
+          parentCrumb={{ name: 'Mobile Tyre Fitting Oldham', item: 'https://onestoptyres247.co.uk/mobile-tyre-fitting-oldham' }}
           city="Werneth"
           faqs={[
             {
@@ -346,7 +375,7 @@ export default function WernethPage() {
             },
             {
               q: 'What areas around Werneth do you cover?',
-              a: 'Yes. We cover Werneth and the surrounding OL9 postcode area, along with Manchester Road and the routes connecting to Oldham town centre and Chadderton.',
+              a: 'We cover Werneth and the surrounding OL9 postcode area, along with Manchester Road and the routes connecting to Oldham town centre and Chadderton.',
             },
             {
               q: 'Can you repair a puncture instead of replacing my tyre in Werneth?',
@@ -355,6 +384,30 @@ export default function WernethPage() {
             {
               q: 'Can you fit tyres at my workplace near Manchester Road or Chadderton?',
               a: 'Yes. We regularly attend offices and business premises around Manchester Road and Chadderton, fitting your tyres while you work.',
+            },
+            {
+              q: "Can you fit tyres on Manchester Road in Werneth?",
+              a: "Not on the main road itself. Turn into a side street off Manchester Road or Featherstall Road and we will meet you there.",
+            },
+            {
+              q: "Can you come to my college or workplace car park?",
+              a: "Yes. Tell us where the car is parked and check you have permission for us to work there. Have the locking wheel nut key ready if your car uses one.",
+            },
+            {
+              q: "Do you cover Coppice, Chadderton and Hollinwood?",
+              a: "Yes. Alongside Werneth we cover Coppice, Chadderton, Hollinwood, Hathershaw and Oldham town centre.",
+            },
+            {
+              q: "Will you tell me the price first?",
+              a: "Yes. Send us your registration or tyre size and we will give you the price before the fitter sets off.",
+            },
+            {
+              q: "Can you replace a tyre with a bulge in the sidewall?",
+              a: "Yes. A sidewall bulge means the tyre structure is damaged and it cannot be repaired. Do not drive on it. Call us and we will fit a replacement where the car is.",
+            },
+            {
+              q: "How long does mobile tyre fitting take in Werneth?",
+              a: "One tyre usually takes well under an hour once our fitter arrives, balancing included.",
             },
           ]}
         />

@@ -346,7 +346,7 @@ export default function FloweryFieldPage() {
             },
             {
               q: 'What areas around Flowery Field do you cover?',
-              a: 'Yes. We cover Flowery Field and the surrounding SK14 postcode area, along with Stockport Road and the routes connecting to Hyde and Newton.',
+              a: 'We cover Flowery Field and the surrounding SK14 postcode area, along with Stockport Road and the routes connecting to Hyde and Newton.',
             },
             {
               q: 'Can you repair a puncture instead of replacing my tyre in Flowery Field?',

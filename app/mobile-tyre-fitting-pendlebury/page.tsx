@@ -346,7 +346,7 @@ export default function PendleburyPage() {
             },
             {
               q: 'What areas around Pendlebury do you cover?',
-              a: 'Yes. We cover Pendlebury and the surrounding M27 postcode area, along with Bolton Road, Wheatsheaf and the routes connecting to Clifton and Swinton.',
+              a: 'We cover Pendlebury and the surrounding M27 postcode area, along with Bolton Road, Wheatsheaf and the routes connecting to Clifton and Swinton.',
             },
             {
               q: 'Can you repair a puncture instead of replacing my tyre in Pendlebury?',

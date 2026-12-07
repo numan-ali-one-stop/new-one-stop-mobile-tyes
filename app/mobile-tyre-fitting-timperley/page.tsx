@@ -346,7 +346,7 @@ export default function TimperleyPage() {
             },
             {
               q: 'What areas around Timperley do you cover?',
-              a: 'Yes. We cover Timperley and the surrounding WA15 postcode area, along with Stockport Road, the Timperley Metrolink stop and the routes connecting to Altrincham and Sale.',
+              a: 'We cover Timperley and the surrounding WA15 postcode area, along with Stockport Road, the Timperley Metrolink stop and the routes connecting to Altrincham and Sale.',
             },
             {
               q: 'Can you repair a puncture instead of replacing my tyre in Timperley?',

@@ -346,7 +346,7 @@ export default function LowtonPage() {
             },
             {
               q: 'What areas around Lowton do you cover?',
-              a: 'Yes. We cover Lowton and the surrounding WA3 postcode area, along with Newton Road and the routes connecting to Golborne and Ashton-in-Makerfield.',
+              a: 'We cover Lowton and the surrounding WA3 postcode area, along with Newton Road and the routes connecting to Golborne and Ashton-in-Makerfield.',
             },
             {
               q: 'Can you repair a puncture instead of replacing my tyre in Lowton?',

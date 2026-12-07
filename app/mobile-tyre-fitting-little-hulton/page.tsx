@@ -346,7 +346,7 @@ export default function LittleHultonPage() {
             },
             {
               q: 'What areas around Little Hulton do you cover?',
-              a: 'Yes. We cover Little Hulton and the surrounding M38 postcode area, along with Manchester Road and the routes connecting to Walkden and Worsley.',
+              a: 'We cover Little Hulton and the surrounding M38 postcode area, along with Manchester Road and the routes connecting to Walkden and Worsley.',
             },
             {
               q: 'Can you repair a puncture instead of replacing my tyre in Little Hulton?',

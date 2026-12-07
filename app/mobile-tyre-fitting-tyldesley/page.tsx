@@ -346,7 +346,7 @@ export default function TyldesleyPage() {
             },
             {
               q: 'What areas around Tyldesley do you cover?',
-              a: 'Yes. We cover Tyldesley and the surrounding M29 postcode area, along with Elliott Street, Shakerley and the routes connecting to Astley and Atherton.',
+              a: 'We cover Tyldesley and the surrounding M29 postcode area, along with Elliott Street, Shakerley and the routes connecting to Astley and Atherton.',
             },
             {
               q: 'Can you repair a puncture instead of replacing my tyre in Tyldesley?',

@@ -346,7 +346,7 @@ export default function LowerBroughtonPage() {
             },
             {
               q: 'What areas around Lower Broughton do you cover?',
-              a: 'Yes. We cover Lower Broughton and the surrounding M7 postcode area, along with Great Clowes Street and the routes connecting to Salford city centre and Broughton.',
+              a: 'We cover Lower Broughton and the surrounding M7 postcode area, along with Great Clowes Street and the routes connecting to Salford city centre and Broughton.',
             },
             {
               q: 'Can you repair a puncture instead of replacing my tyre in Lower Broughton?',

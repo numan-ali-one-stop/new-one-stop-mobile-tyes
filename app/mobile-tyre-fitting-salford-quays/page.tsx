@@ -346,7 +346,7 @@ export default function SalfordQuaysPage() {
             },
             {
               q: 'What areas around Salford Quays do you cover?',
-              a: 'Yes. We cover Salford Quays and the surrounding M50 postcode area, along with The Quays and the routes connecting to MediaCityUK and Ordsall.',
+              a: 'We cover Salford Quays and the surrounding M50 postcode area, along with The Quays and the routes connecting to MediaCityUK and Ordsall.',
             },
             {
               q: 'Can you repair a puncture instead of replacing my tyre in Salford Quays?',

@@ -346,7 +346,7 @@ export default function LumbLanePage() {
             },
             {
               q: 'What areas around Lumb Lane do you cover?',
-              a: 'Yes. We cover Lumb Lane and the surrounding SK16 postcode area, along with the routes connecting to Dukinfield and Ashton-under-Lyne.',
+              a: 'We cover Lumb Lane and the surrounding SK16 postcode area, along with the routes connecting to Dukinfield and Ashton-under-Lyne.',
             },
             {
               q: 'Can you repair a puncture instead of replacing my tyre near Lumb Lane?',

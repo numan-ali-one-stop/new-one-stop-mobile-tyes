@@ -346,7 +346,7 @@ export default function ThrumHallPage() {
             },
             {
               q: 'What areas around Thrum Hall do you cover?',
-              a: 'Yes. We cover Thrum Hall and the surrounding OL11 postcode area, along with Thrum Hall Lane and the routes connecting to Rochdale town centre and Kirkholt.',
+              a: 'We cover Thrum Hall and the surrounding OL11 postcode area, along with Thrum Hall Lane and the routes connecting to Rochdale town centre and Kirkholt.',
             },
             {
               q: 'Can you repair a puncture instead of replacing my tyre in Thrum Hall?',

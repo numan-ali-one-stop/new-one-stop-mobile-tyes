@@ -346,7 +346,7 @@ export default function BrooklandsPage() {
             },
             {
               q: 'What areas around Brooklands do you cover?',
-              a: 'Yes. We cover Brooklands and the surrounding M23 and WA15 postcode areas, along with Brooklands Road and the routes connecting to Sale and Timperley.',
+              a: 'We cover Brooklands and the surrounding M23 and WA15 postcode areas, along with Brooklands Road and the routes connecting to Sale and Timperley.',
             },
             {
               q: 'Can you repair a puncture instead of replacing my tyre in Brooklands?',

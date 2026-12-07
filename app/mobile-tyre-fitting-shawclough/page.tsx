@@ -346,7 +346,7 @@ export default function ShawcloughPage() {
             },
             {
               q: 'What areas around Shawclough do you cover?',
-              a: 'Yes. We cover Shawclough and the surrounding OL12 postcode area, along with Shawclough Road and the routes connecting to Healey and Rochdale town centre.',
+              a: 'We cover Shawclough and the surrounding OL12 postcode area, along with Shawclough Road and the routes connecting to Healey and Rochdale town centre.',
             },
             {
               q: 'Can you repair a puncture instead of replacing my tyre in Shawclough?',

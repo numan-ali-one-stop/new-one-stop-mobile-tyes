@@ -346,7 +346,7 @@ export default function HigherBroughtonPage() {
             },
             {
               q: 'What areas around Higher Broughton do you cover?',
-              a: 'Yes. We cover Higher Broughton and the surrounding M7 postcode area, along with Bury New Road and the routes connecting to Kersal and Broughton.',
+              a: 'We cover Higher Broughton and the surrounding M7 postcode area, along with Bury New Road and the routes connecting to Kersal and Broughton.',
             },
             {
               q: 'Can you repair a puncture instead of replacing my tyre in Higher Broughton?',

@@ -346,7 +346,7 @@ export default function GreengatePage() {
             },
             {
               q: 'What areas around Greengate do you cover?',
-              a: 'Yes. We cover Greengate and the surrounding M3 postcode area, along with Chapel Street, Greengate Square and the routes connecting to Salford Central and Manchester city centre.',
+              a: 'We cover Greengate and the surrounding M3 postcode area, along with Chapel Street, Greengate Square and the routes connecting to Salford Central and Manchester city centre.',
             },
             {
               q: 'Can you repair a puncture instead of replacing my tyre in Greengate?',

@@ -346,7 +346,7 @@ export default function MontonPage() {
             },
             {
               q: 'What areas around Monton do you cover?',
-              a: 'Yes. We cover Monton and the surrounding M30 postcode area, along with Monton Road and the routes connecting to Eccles and Winton.',
+              a: 'We cover Monton and the surrounding M30 postcode area, along with Monton Road and the routes connecting to Eccles and Winton.',
             },
             {
               q: 'Can you repair a puncture instead of replacing my tyre in Monton?',

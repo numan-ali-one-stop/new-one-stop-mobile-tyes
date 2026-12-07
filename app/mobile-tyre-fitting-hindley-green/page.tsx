@@ -346,7 +346,7 @@ export default function HindleyGreenPage() {
             },
             {
               q: 'What areas around Hindley Green do you cover?',
-              a: 'Yes. We cover Hindley Green and the surrounding WN2 postcode area, along with Atherton Road and the routes connecting to Hindley and Abram.',
+              a: 'We cover Hindley Green and the surrounding WN2 postcode area, along with Atherton Road and the routes connecting to Hindley and Abram.',
             },
             {
               q: 'Can you repair a puncture instead of replacing my tyre in Hindley Green?',

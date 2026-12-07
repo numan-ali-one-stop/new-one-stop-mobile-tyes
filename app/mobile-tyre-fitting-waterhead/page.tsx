@@ -2,6 +2,7 @@ import Image from 'next/image'
 import BrandCarousel from '@/components/BrandCarousel'
 import WhyChooseUs from '@/components/WhyChooseUs'
 import CityFaq from '@/components/CityFaq'
+import CityServiceGuide from '@/components/CityServiceGuide'
 import NearbyAreas from '@/components/NearbyAreas'
 import ServiceAreasMap from '@/components/ServiceAreasMap'
 import ReviewsCarousel from '@/components/ReviewsCarousel'
@@ -21,7 +22,8 @@ const _serviceSchema = serviceSchema({
   slug: 'mobile-tyre-fitting-waterhead',
   name: 'Mobile Tyre Fitting in Waterhead',
   serviceType: 'Mobile Tyre Fitting',
-  areaServed: { '@type': 'City', name: 'Waterhead' },
+  areaServed: { '@type': 'Place', name: 'Waterhead', containedInPlace: { '@type': 'City', name: 'Oldham' } },
+  description: "Flat tyre or puncture in Waterhead? 24/7 mobile tyre fitting & repair at home, work or roadside — usually with you in 20–30 mins. Call 07759 708 646.",
 })
 
 export const metadata = buildMetadata({
@@ -151,7 +153,7 @@ export default function WaterheadPage() {
                 24/7 Mobile Tyre Fitting &amp; Emergency Tyre Repair In Waterhead
               </h2>
               <p className="text-slate-600 max-w-2xl mx-auto text-base">
-                Mobile tyre fitting, emergency tyre replacement and puncture repair across Waterhead. We come to your home, workplace or roadside location 24/7 with fast response times and professional service.
+                Tyre fitting and repair in Waterhead, where the A62 and A672 leave Oldham for the moors, and for homes towards Strinesdale.
               </p>
             </div>
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6">
@@ -294,10 +296,7 @@ export default function WaterheadPage() {
                 Expert Mobile Tyre Fitting Service Across Waterhead
               </h2>
               <p className="text-slate-600 mb-6 sm:mb-8 leading-relaxed text-base sm:text-lg">
-                One Stop Mobile Tyres 24/7 provides day-and-night mobile tyre fitting in Waterhead, helping drivers get back on the road quickly when they experience a puncture, tyre blowout or damaged tyre.
-                Our mobile tyre experts come directly to your home, workplace or roadside location anywhere in Waterhead and surrounding areas.
-                We supply and fit premium and budget tyres, carry out mobile puncture repairs where safe and suitable, and provide emergency tyre replacement services throughout Waterhead.
-                If you&apos;re searching for mobile tyre fitting near me in Waterhead, our fast response team is available day and night.
+                Waterhead is the last stop before the roads out of Oldham climb onto higher ground: the A62 towards Saddleworth and the A672 towards Denshaw. If a tyre looks low before you head out, a repair here is far better than a flat on the tops. We fit tyres on residential streets and driveways around Waterhead and towards Strinesdale, and we meet drivers in a side road or car park rather than at the junction.
               </p>
               <ul className="space-y-4 sm:space-y-5 text-left">
                 <FeatureItem
@@ -320,6 +319,35 @@ export default function WaterheadPage() {
           </div>
         </section>
 
+        {/* ── 4b. WATERHEAD SERVICE GUIDE (unique local content) ─── */}
+        <CityServiceGuide
+          eyebrow="Waterhead Mobile Tyre Services"
+          heading="Mobile Tyre Fitting in Waterhead, Where the A62 Meets the A672"
+          intro="Waterhead is on the eastern edge of Oldham, where the A62 Huddersfield Road and the A672 Ripponden Road split. Here is how we help drivers and residents there."
+          sections={[
+            {
+              title: "At the A62 and A672 junction",
+              body: "The junction where the A62 and A672 split is not a safe place to work. If you get a flat nearby, turn into a side road or car park and call us. We will meet you there.",
+              link: { href: "/emergency-mobile-tyre-fitting", label: "Emergency tyre fitting" },
+            },
+            {
+              title: "Residents near Strinesdale",
+              body: "On the residential streets towards Strinesdale reservoirs, there is usually room to work at the kerb or on a driveway. We fit and balance the tyre where the car is parked.",
+              link: { href: "/home-tyre-fitting", label: "Home tyre fitting" },
+            },
+            {
+              title: "Heading out towards the moors",
+              body: "Both the A62 towards Saddleworth and the A672 towards Denshaw climb onto higher ground with fewer places to stop. If your tyre looks low before you set off, call us. A repair in Waterhead is safer than a flat on the tops.",
+              link: { href: "/mobile-tyre-repair", label: "Mobile tyre repair" },
+            },
+            {
+              title: "Close to our Oldham base",
+              body: "Waterhead is on the edge of Oldham town, near our base, and our typical response across Oldham is 20–30 minutes. We work 24 hours a day, including weekends.",
+              link: { href: "/mobile-tyre-fitting-oldham", label: "Mobile tyre fitting Oldham" },
+            },
+          ]}
+        />
+
         {/* ── 5. WHY WATERHEAD DRIVERS CHOOSE US ──────────────── */}
         <WhyChooseUs city="Waterhead" image="/images/tyres-fitting-anywhere.webp" />
 
@@ -338,6 +366,7 @@ export default function WaterheadPage() {
         {/* ── 7. FAQ ────────────────────────────────────────── */}
         <CityFaq
           canonical="https://onestoptyres247.co.uk/mobile-tyre-fitting-waterhead"
+          parentCrumb={{ name: 'Mobile Tyre Fitting Oldham', item: 'https://onestoptyres247.co.uk/mobile-tyre-fitting-oldham' }}
           city="Waterhead"
           faqs={[
             {
@@ -346,7 +375,7 @@ export default function WaterheadPage() {
             },
             {
               q: 'What areas around Waterhead do you cover?',
-              a: 'Yes. We cover Waterhead and the surrounding OL4 postcode area, along with Huddersfield Road and the routes connecting to Lees and Springhead.',
+              a: 'We cover Waterhead and the surrounding OL4 postcode area, along with Huddersfield Road and the routes connecting to Lees and Springhead.',
             },
             {
               q: 'Can you repair a puncture instead of replacing my tyre in Waterhead?',
@@ -355,6 +384,30 @@ export default function WaterheadPage() {
             {
               q: 'Can you fit tyres at my workplace near Huddersfield Road or Lees?',
               a: 'Yes. We regularly attend offices and business premises around Huddersfield Road and Lees, fitting your tyres while you work.',
+            },
+            {
+              q: "How quickly can you get to Waterhead?",
+              a: "Waterhead is close to our Oldham base, and our typical response across Oldham is 20–30 minutes. We will confirm your arrival time when you call.",
+            },
+            {
+              q: "Do you cover Derker, Lees and Austerlands?",
+              a: "Yes. Alongside Waterhead we cover Derker, Lees, Austerlands, Clarksfield and Oldham town centre.",
+            },
+            {
+              q: "My tyre looks low. Should I drive on it?",
+              a: "Check it for damage and do not drive far, especially out towards the moors. Call us and we will check whether it can be repaired before it becomes a flat.",
+            },
+            {
+              q: "Can you fit tyres at night?",
+              a: "Yes. We take calls 24 hours a day, so a flat in the evening or overnight does not have to wait until the morning.",
+            },
+            {
+              q: "I have lost my locking wheel nut key. What now?",
+              a: "We can remove locking wheel nuts without the key and fit standard nuts, so the tyre can still be changed in the same visit.",
+            },
+            {
+              q: "How long does mobile tyre fitting take in Waterhead?",
+              a: "One tyre usually takes well under an hour once the fitter is with you, including balancing.",
             },
           ]}
         />

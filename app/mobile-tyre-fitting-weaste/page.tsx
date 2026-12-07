@@ -346,7 +346,7 @@ export default function WeastePage() {
             },
             {
               q: 'What areas around Weaste do you cover?',
-              a: 'Yes. We cover Weaste and the surrounding M5 postcode area, along with Eccles New Road and the routes connecting to Salford city centre and Ordsall.',
+              a: 'We cover Weaste and the surrounding M5 postcode area, along with Eccles New Road and the routes connecting to Salford city centre and Ordsall.',
             },
             {
               q: 'Can you repair a puncture instead of replacing my tyre in Weaste?',

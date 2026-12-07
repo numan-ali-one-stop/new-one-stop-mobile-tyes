@@ -346,7 +346,7 @@ export default function WinstanleyPage() {
             },
             {
               q: 'What areas around Winstanley do you cover?',
-              a: 'Yes. We cover Winstanley and the surrounding WN3 and WN5 postcode areas, along with Winstanley Road and the routes connecting to Orrell and Billinge.',
+              a: 'We cover Winstanley and the surrounding WN3 and WN5 postcode areas, along with Winstanley Road and the routes connecting to Orrell and Billinge.',
             },
             {
               q: 'Can you repair a puncture instead of replacing my tyre in Winstanley?',

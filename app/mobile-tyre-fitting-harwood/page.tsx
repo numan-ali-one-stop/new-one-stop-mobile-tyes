@@ -346,7 +346,7 @@ export default function HarwoodPage() {
             },
             {
               q: 'What areas around Harwood do you cover?',
-              a: 'Yes. We cover Harwood and the surrounding BL2 postcode area, along with Longsight Lane, Bradshaw and the routes connecting to Breightmet and Bromley Cross.',
+              a: 'We cover Harwood and the surrounding BL2 postcode area, along with Longsight Lane, Bradshaw and the routes connecting to Breightmet and Bromley Cross.',
             },
             {
               q: 'Can you repair a puncture instead of replacing my tyre in Harwood?',

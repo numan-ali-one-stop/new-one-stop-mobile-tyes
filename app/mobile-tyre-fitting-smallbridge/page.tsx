@@ -346,7 +346,7 @@ export default function SmallbridgePage() {
             },
             {
               q: 'What areas around Smallbridge do you cover?',
-              a: 'Yes. We cover Smallbridge and the surrounding OL16 postcode area, along with Halifax Road and the routes connecting to Wardle and Rochdale town centre.',
+              a: 'We cover Smallbridge and the surrounding OL16 postcode area, along with Halifax Road and the routes connecting to Wardle and Rochdale town centre.',
             },
             {
               q: 'Can you repair a puncture instead of replacing my tyre in Smallbridge?',

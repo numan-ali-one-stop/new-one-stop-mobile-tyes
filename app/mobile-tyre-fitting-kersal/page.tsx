@@ -346,7 +346,7 @@ export default function KersalPage() {
             },
             {
               q: 'What areas around Kersal do you cover?',
-              a: 'Yes. We cover Kersal and the surrounding M7 postcode area, along with Moor Lane and the routes connecting to Broughton and Prestwich.',
+              a: 'We cover Kersal and the surrounding M7 postcode area, along with Moor Lane and the routes connecting to Broughton and Prestwich.',
             },
             {
               q: 'Can you repair a puncture instead of replacing my tyre in Kersal?',

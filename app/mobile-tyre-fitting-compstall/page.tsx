@@ -346,7 +346,7 @@ export default function CompstallPage() {
             },
             {
               q: 'What areas around Compstall do you cover?',
-              a: 'Yes. We cover Compstall and the surrounding SK6 postcode area, along with George Street and the routes connecting to Marple Bridge and Romiley.',
+              a: 'We cover Compstall and the surrounding SK6 postcode area, along with George Street and the routes connecting to Marple Bridge and Romiley.',
             },
             {
               q: 'Can you repair a puncture instead of replacing my tyre in Compstall?',

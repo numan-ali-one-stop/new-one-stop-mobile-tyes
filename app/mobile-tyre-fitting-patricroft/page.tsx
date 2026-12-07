@@ -346,7 +346,7 @@ export default function PatricroftPage() {
             },
             {
               q: 'What areas around Patricroft do you cover?',
-              a: 'Yes. We cover Patricroft and the surrounding M30 postcode area, along with Liverpool Road and the routes connecting to Monton and Eccles.',
+              a: 'We cover Patricroft and the surrounding M30 postcode area, along with Liverpool Road and the routes connecting to Monton and Eccles.',
             },
             {
               q: 'Can you repair a puncture instead of replacing my tyre in Patricroft?',

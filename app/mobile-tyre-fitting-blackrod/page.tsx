@@ -346,7 +346,7 @@ export default function BlackrodPage() {
             },
             {
               q: 'What areas around Blackrod do you cover?',
-              a: 'Yes. We cover Blackrod and the surrounding BL6 postcode area, along with Church Street, the M61 corridor and the routes connecting to Horwich and Adlington.',
+              a: 'We cover Blackrod and the surrounding BL6 postcode area, along with Church Street, the M61 corridor and the routes connecting to Horwich and Adlington.',
             },
             {
               q: 'Can you repair a puncture instead of replacing my tyre in Blackrod?',

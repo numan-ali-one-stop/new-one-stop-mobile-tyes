@@ -21,8 +21,9 @@ const _serviceSchema = pageServiceSchema({
   slug: 'mobile-tyre-fitting-saddleworth',
   alternateName: '24/7 Mobile Tyre Fitting Saddleworth',
   areaServed: 'Saddleworth, Greater Manchester',
+  containedIn: 'Oldham',
   description:
-    'Need mobile tyre fitting in Saddleworth? Get 24/7 tyre fitting, emergency tyre replacement and puncture repair at home, work or roadside.',
+    "Flat tyre in Saddleworth (OL3)? 24/7 mobile tyre fitting & puncture repair at home, work or roadside — typically 20–30 mins from our Oldham base. Call 07759 708 646.",
 })
 
 const _organizationSchema = pageOrganizationSchema('mobile-tyre-fitting-saddleworth')
@@ -34,9 +35,9 @@ const _automotiveBusinessSchema = automotiveBusinessSchema({
 })
 
 export const metadata = buildMetadata({
-  title: 'Mobile Tyre Fitting Saddleworth | 24/7 Tyre Replacement',
+  title: "Mobile Tyre Fitting Saddleworth | 24/7 Puncture Repair, OL3",
   description:
-    'Need mobile tyre fitting in Saddleworth? Get 24/7 tyre fitting, emergency tyre replacement and puncture repair at home, work or roadside.',
+    "Flat tyre in Saddleworth (OL3)? 24/7 mobile tyre fitting & puncture repair at home, work or roadside — typically 20–30 mins from our Oldham base. Call 07759 708 646.",
   path: '/mobile-tyre-fitting-saddleworth',
 })
 
@@ -436,6 +437,7 @@ export default function SaddleworthPage() {
         {/* ── 10. FAQ ───────────────────────────────────────── */}
         <CityFaq
           canonical="https://onestoptyres247.co.uk/mobile-tyre-fitting-saddleworth"
+          parentCrumb={{ name: 'Mobile Tyre Fitting Oldham', item: 'https://onestoptyres247.co.uk/mobile-tyre-fitting-oldham' }}
           city="Saddleworth"
           faqs={[
             {

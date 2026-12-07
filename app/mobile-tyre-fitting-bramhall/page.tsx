@@ -346,7 +346,7 @@ export default function BramhallPage() {
             },
             {
               q: 'What areas around Bramhall do you cover?',
-              a: 'Yes. We cover Bramhall and the surrounding SK7 postcode area, along with Bramhall Park, Moor Road and the routes connecting to Hazel Grove and Cheadle Hulme.',
+              a: 'We cover Bramhall and the surrounding SK7 postcode area, along with Bramhall Park, Moor Road and the routes connecting to Hazel Grove and Cheadle Hulme.',
             },
             {
               q: 'Can you repair a puncture instead of replacing my tyre in Bramhall?',

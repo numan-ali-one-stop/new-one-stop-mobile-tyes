@@ -2,6 +2,7 @@ import Image from 'next/image'
 import BrandCarousel from '@/components/BrandCarousel'
 import WhyChooseUs from '@/components/WhyChooseUs'
 import CityFaq from '@/components/CityFaq'
+import CityServiceGuide from '@/components/CityServiceGuide'
 import NearbyAreas from '@/components/NearbyAreas'
 import ServiceAreasMap from '@/components/ServiceAreasMap'
 import ReviewsCarousel from '@/components/ReviewsCarousel'
@@ -21,7 +22,8 @@ const _serviceSchema = serviceSchema({
   slug: 'mobile-tyre-fitting-fitton-hill',
   name: 'Mobile Tyre Fitting in Fitton Hill',
   serviceType: 'Mobile Tyre Fitting',
-  areaServed: { '@type': 'City', name: 'Fitton Hill' },
+  areaServed: { '@type': 'Place', name: 'Fitton Hill', containedInPlace: { '@type': 'City', name: 'Oldham' } },
+  description: "Flat tyre or puncture in Fitton Hill? 24/7 mobile tyre fitting & repair at home, work or roadside — usually with you in 20–30 mins. Call 07759 708 646.",
 })
 
 export const metadata = buildMetadata({
@@ -151,7 +153,7 @@ export default function FittonHillPage() {
                 24/7 Mobile Tyre Fitting &amp; Emergency Tyre Repair In Fitton Hill
               </h2>
               <p className="text-slate-600 max-w-2xl mx-auto text-base">
-                Mobile tyre fitting, emergency tyre replacement and puncture repair across Fitton Hill. We come to your home, workplace or roadside location 24/7 with fast response times and professional service.
+                Tyres fitted at home across the Fitton Hill estate, plus puncture repair and emergency replacement on the A627 Ashton Road.
               </p>
             </div>
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6">
@@ -294,10 +296,7 @@ export default function FittonHillPage() {
                 Expert Mobile Tyre Fitting Service Across Fitton Hill
               </h2>
               <p className="text-slate-600 mb-6 sm:mb-8 leading-relaxed text-base sm:text-lg">
-                One Stop Mobile Tyres 24/7 provides day-and-night mobile tyre fitting in Fitton Hill, helping drivers get back on the road quickly when they experience a puncture, tyre blowout or damaged tyre.
-                Our mobile tyre experts come directly to your home, workplace or roadside location anywhere in Fitton Hill and surrounding areas.
-                We supply and fit premium and budget tyres, carry out mobile puncture repairs where safe and suitable, and provide emergency tyre replacement services throughout Fitton Hill.
-                If you&apos;re searching for mobile tyre fitting near me in Fitton Hill, our fast response team is available day and night.
+                Most of our work in Fitton Hill is at people’s homes. A flat tyre on the drive first thing in the morning, or a slow puncture that has finally gone down overnight. Because Fitton Hill is on the south side of Oldham, close to our base, we can often be with you before you would have had to leave for work. We fit and balance on the drive, take the old tyre away, and reset the tyre pressure warning if your car needs it.
               </p>
               <ul className="space-y-4 sm:space-y-5 text-left">
                 <FeatureItem
@@ -320,6 +319,35 @@ export default function FittonHillPage() {
           </div>
         </section>
 
+        {/* ── 4b. FITTON HILL SERVICE GUIDE (unique local content) ─── */}
+        <CityServiceGuide
+          eyebrow="Fitton Hill Mobile Tyre Services"
+          heading="Mobile Tyre Services Across Fitton Hill"
+          intro="Fitton Hill is a residential estate on the south side of Oldham, between Ashton Road and Hathershaw. Most of our work here is at people’s homes."
+          sections={[
+            {
+              title: "Fitted on your drive",
+              body: "Many homes on the Fitton Hill estate have driveways or wide roads, which makes mobile fitting straightforward. We fit and balance the tyre outside your home while you carry on with your day.",
+              link: { href: "/home-tyre-fitting", label: "Home tyre fitting" },
+            },
+            {
+              title: "Morning flats before work",
+              body: "If you find a flat on Fitton Hill Road or Ridgefield Street before work, call us early. Our typical response across Oldham is 20–30 minutes, so in many cases the tyre can be sorted before you would otherwise have left.",
+              link: { href: "/emergency-mobile-tyre-fitting", label: "Emergency tyre fitting" },
+            },
+            {
+              title: "Repair or replace?",
+              body: "A nail or screw in the central part of the tread can usually be repaired to British Standard BS AU 159, which costs much less than a new tyre. Our fitter checks the inside of the tyre and explains the options first.",
+              link: { href: "/mobile-tyre-repair", label: "Mobile tyre repair" },
+            },
+            {
+              title: "Flat battery too?",
+              body: "A car that has been sitting on a flat tyre may also have a flat battery. Tell us when you call, because we also offer a mobile jump start service and can sort both in one visit.",
+              link: { href: "/jump-start", label: "Jump start service" },
+            },
+          ]}
+        />
+
         {/* ── 5. WHY FITTON HILL DRIVERS CHOOSE US ──────────────── */}
         <WhyChooseUs city="Fitton Hill" image="/images/tyres-fitting-anywhere.webp" />
 
@@ -338,6 +366,7 @@ export default function FittonHillPage() {
         {/* ── 7. FAQ ────────────────────────────────────────── */}
         <CityFaq
           canonical="https://onestoptyres247.co.uk/mobile-tyre-fitting-fitton-hill"
+          parentCrumb={{ name: 'Mobile Tyre Fitting Oldham', item: 'https://onestoptyres247.co.uk/mobile-tyre-fitting-oldham' }}
           city="Fitton Hill"
           faqs={[
             {
@@ -346,7 +375,7 @@ export default function FittonHillPage() {
             },
             {
               q: 'What areas around Fitton Hill do you cover?',
-              a: 'Yes. We cover Fitton Hill and the surrounding OL8 postcode area, along with Fitton Hill Road and the routes connecting to Hathershaw and Oldham town centre.',
+              a: 'We cover Fitton Hill and the surrounding OL8 postcode area, along with Fitton Hill Road and the routes connecting to Hathershaw and Oldham town centre.',
             },
             {
               q: 'Can you repair a puncture instead of replacing my tyre in Fitton Hill?',
@@ -355,6 +384,30 @@ export default function FittonHillPage() {
             {
               q: 'Can you fit tyres at my workplace near Fitton Hill Road or Hathershaw?',
               a: 'Yes. We regularly attend offices and business premises around Fitton Hill Road and Hathershaw, fitting your tyres while you work.',
+            },
+            {
+              q: "Do you cover the whole Fitton Hill estate?",
+              a: "Yes. We cover Fitton Hill, Bardsley, Hathershaw and the OL8 streets around them, and the A627 Ashton Road.",
+            },
+            {
+              q: "Can you fit my tyre before I leave for work?",
+              a: "Often, yes. Call us as soon as you find the flat. Our typical response across Oldham is 20–30 minutes, and we will confirm your arrival time on the phone.",
+            },
+            {
+              q: "Do I need to stay with the car?",
+              a: "It is best if someone can meet the fitter and hand over the locking wheel nut key, if your car has one. Once the job has started you do not need to stand beside it.",
+            },
+            {
+              q: "Can you fit tyres on a van?",
+              a: "Yes. We fit van tyres as well as car, run-flat and electric car tyres. Give us your tyre size so we can bring the right one.",
+            },
+            {
+              q: "How do I know what tyre size I need?",
+              a: "It is printed on the tyre sidewall, for example 205/55 R16. If you cannot find it, send us your registration and we will look it up for you.",
+            },
+            {
+              q: "How long does it take to fit a tyre in Fitton Hill?",
+              a: "Changing or repairing one tyre usually takes well under an hour from when the fitter arrives, including balancing.",
             },
           ]}
         />

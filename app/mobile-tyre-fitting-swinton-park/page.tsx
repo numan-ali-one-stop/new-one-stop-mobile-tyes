@@ -346,7 +346,7 @@ export default function SwintonParkPage() {
             },
             {
               q: 'What areas around Swinton Park do you cover?',
-              a: 'Yes. We cover Swinton Park and the surrounding M27 postcode area, along with Swinton Park Road and the routes connecting to Swinton and Pendlebury.',
+              a: 'We cover Swinton Park and the surrounding M27 postcode area, along with Swinton Park Road and the routes connecting to Swinton and Pendlebury.',
             },
             {
               q: 'Can you repair a puncture instead of replacing my tyre in Swinton Park?',

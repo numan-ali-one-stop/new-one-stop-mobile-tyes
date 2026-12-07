@@ -2,6 +2,7 @@ import Image from 'next/image'
 import BrandCarousel from '@/components/BrandCarousel'
 import WhyChooseUs from '@/components/WhyChooseUs'
 import CityFaq from '@/components/CityFaq'
+import CityServiceGuide from '@/components/CityServiceGuide'
 import NearbyAreas from '@/components/NearbyAreas'
 import ServiceAreasMap from '@/components/ServiceAreasMap'
 import ReviewsCarousel from '@/components/ReviewsCarousel'
@@ -21,7 +22,8 @@ const _serviceSchema = serviceSchema({
   slug: 'mobile-tyre-fitting-diggle',
   name: 'Mobile Tyre Fitting in Diggle',
   serviceType: 'Mobile Tyre Fitting',
-  areaServed: { '@type': 'City', name: 'Diggle' },
+  areaServed: { '@type': 'Place', name: 'Diggle', containedInPlace: { '@type': 'City', name: 'Oldham' } },
+  description: "Flat tyre or puncture in Diggle? 24/7 mobile tyre fitting & repair at home, work or roadside — usually with you in 20–30 mins. Call 07759 708 646.",
 })
 
 export const metadata = buildMetadata({
@@ -151,7 +153,7 @@ export default function DigglePage() {
                 24/7 Mobile Tyre Fitting &amp; Emergency Tyre Repair In Diggle
               </h2>
               <p className="text-slate-600 max-w-2xl mx-auto text-base">
-                Mobile tyre fitting, emergency tyre replacement and puncture repair across Diggle. We come to your home, workplace or roadside location 24/7 with fast response times and professional service.
+                Tyres fitted, repaired and balanced in Diggle, from cottages on Harrop Edge Road to cars parked near the canal. No need to drive down to Oldham on a damaged tyre.
               </p>
             </div>
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6">
@@ -294,10 +296,7 @@ export default function DigglePage() {
                 Expert Mobile Tyre Fitting Service Across Diggle
               </h2>
               <p className="text-slate-600 mb-6 sm:mb-8 leading-relaxed text-base sm:text-lg">
-                One Stop Mobile Tyres 24/7 provides day-and-night mobile tyre fitting in Diggle, helping drivers get back on the road quickly when they experience a puncture, tyre blowout or damaged tyre.
-                Our mobile tyre experts come directly to your home, workplace or roadside location anywhere in Diggle and surrounding areas.
-                We supply and fit premium and budget tyres, carry out mobile puncture repairs where safe and suitable, and provide emergency tyre replacement services throughout Diggle.
-                If you&apos;re searching for mobile tyre fitting near me in Diggle, our fast response team is available day and night.
+                In a village as tucked away as Diggle, a flat tyre can feel like a big problem: the nearest tyre centre is miles away and the lanes are too narrow for most recovery trucks. Our van carries the tyre-changing machine and wheel balancer, so the whole job is done where your car is parked. We stock budget, mid-range and premium tyres in common sizes, and repair punctures to BS AU 159 whenever it is safe. For the rest of Saddleworth, see our Saddleworth page.
               </p>
               <ul className="space-y-4 sm:space-y-5 text-left">
                 <FeatureItem
@@ -320,6 +319,35 @@ export default function DigglePage() {
           </div>
         </section>
 
+        {/* ── 4b. DIGGLE SERVICE GUIDE (unique local content) ─── */}
+        <CityServiceGuide
+          eyebrow="Diggle Mobile Tyre Services"
+          heading="Mobile Tyre Fitting in Diggle, at the Top of Saddleworth"
+          intro="Diggle sits where the A62 climbs towards Standedge, with narrow lanes and very few tyre garages nearby. Here is how we help drivers in and around the village."
+          sections={[
+            {
+              title: "Lanes where recovery trucks struggle",
+              body: "Around Station Road, Harrop Edge Road and the lanes by the canal, there is often no room for a recovery truck to load a car. You do not need one. The fitter brings the tyre, the jack and the balancing kit, and fits the new tyre where the car is parked.",
+              link: { href: "/home-tyre-fitting", label: "Home tyre fitting" },
+            },
+            {
+              title: "A flat on the A62 over Standedge",
+              body: "The A62 between Diggle and Marsden runs over open moorland with few safe places to stop. If a tyre fails, pull into a lay-by or side road if you can do so safely, put your hazard lights on, and call us with the nearest landmark.",
+              link: { href: "/emergency-mobile-tyre-fitting", label: "Emergency tyre fitting" },
+            },
+            {
+              title: "Parked for the canal or a walk",
+              body: "Walkers and boaters often leave cars near the Huddersfield Narrow Canal at the Diggle end of the Standedge tunnel. If you come back to a flat, tell us which car park or lane you are in and we will come to the car.",
+              link: { href: "/mobile-tyre-repair", label: "Mobile tyre repair" },
+            },
+            {
+              title: "Covered by our Oldham team",
+              body: "Diggle is part of the Oldham borough, so callouts here go to our local Oldham technicians. Our typical response across the borough is 20–30 minutes, although snow or ice on the hill roads can add time and we will tell you if it does.",
+              link: { href: "/mobile-tyre-fitting-saddleworth", label: "Mobile tyre fitting Saddleworth" },
+            },
+          ]}
+        />
+
         {/* ── 5. WHY DIGGLE DRIVERS CHOOSE US ──────────────── */}
         <WhyChooseUs city="Diggle" image="/images/tyres-fitting-anywhere.webp" />
 
@@ -338,6 +366,7 @@ export default function DigglePage() {
         {/* ── 7. FAQ ────────────────────────────────────────── */}
         <CityFaq
           canonical="https://onestoptyres247.co.uk/mobile-tyre-fitting-diggle"
+          parentCrumb={{ name: 'Mobile Tyre Fitting Oldham', item: 'https://onestoptyres247.co.uk/mobile-tyre-fitting-oldham' }}
           city="Diggle"
           faqs={[
             {
@@ -355,6 +384,30 @@ export default function DigglePage() {
             {
               q: 'Can you fit tyres at my workplace near the Standedge Tunnel or Uppermill?',
               a: 'Yes. We regularly attend offices and business premises around the Standedge Tunnel area and the routes to Uppermill, fitting your tyres while you work.',
+            },
+            {
+              q: "Can you get to Diggle in bad weather?",
+              a: "Yes, we work in rain and wind. In snow or ice the hill roads can take longer, so we will give you a realistic arrival time when you call rather than a best-case one.",
+            },
+            {
+              q: "My car is on a narrow lane in Diggle. Can you still fit the tyre?",
+              a: "Usually, yes. We need enough room to lift the car and work at the wheel. If the lane is too tight, we will ask you to move a short distance to a wider spot, if the tyre allows.",
+            },
+            {
+              q: "Do you cover the villages around Diggle?",
+              a: "Yes. We cover Dobcross, Uppermill, Delph, Denshaw, Greenfield and the rest of Saddleworth, plus the OL3 lanes between them.",
+            },
+            {
+              q: "How much does a tyre cost to fit in Diggle?",
+              a: "It depends on your tyre size and the brand you choose: budget, mid-range or premium. Send us your registration and we will give you the price before the fitter sets off.",
+            },
+            {
+              q: "I am on a space-saver spare. Can I drive down to Oldham?",
+              a: "Most space-saver spares are limited to 50mph and are only meant for short distances. Rather than driving over the hills on one, call us and we will fit a proper tyre where you are.",
+            },
+            {
+              q: "How long does the tyre change take in Diggle?",
+              a: "Once the fitter is with you, one tyre usually takes well under an hour, balancing included. A missing locking wheel nut key can add time.",
             },
           ]}
         />

@@ -346,7 +346,7 @@ export default function BromleyCrossPage() {
             },
             {
               q: 'What areas around Bromley Cross do you cover?',
-              a: 'Yes. We cover Bromley Cross and the surrounding BL7 postcode area, along with Darwen Road, Ashworth Lane and the routes connecting to Turton and Eagley.',
+              a: 'We cover Bromley Cross and the surrounding BL7 postcode area, along with Darwen Road, Ashworth Lane and the routes connecting to Turton and Eagley.',
             },
             {
               q: 'Can you repair a puncture instead of replacing my tyre in Bromley Cross?',

@@ -346,7 +346,7 @@ export default function CrownOilAreaHeywoodPage() {
             },
             {
               q: 'What areas around the Crown Oil area/Heywood do you cover?',
-              a: 'Yes. We cover the Crown Oil area of Heywood and the surrounding OL10 postcode area, along with Bury Road and the routes connecting to Heywood town centre and Castleton.',
+              a: 'We cover the Crown Oil area of Heywood and the surrounding OL10 postcode area, along with Bury Road and the routes connecting to Heywood town centre and Castleton.',
             },
             {
               q: 'Can you repair a puncture instead of replacing my tyre near the Crown Oil area?',

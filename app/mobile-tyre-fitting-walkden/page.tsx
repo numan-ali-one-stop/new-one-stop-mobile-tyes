@@ -346,7 +346,7 @@ export default function WalkdenPage() {
             },
             {
               q: 'What areas around Walkden do you cover?',
-              a: 'Yes. We cover Walkden and the surrounding M28 postcode area, along with Bolton Road, the East Lancashire Road (A580) and the routes connecting to Worsley and Little Hulton.',
+              a: 'We cover Walkden and the surrounding M28 postcode area, along with Bolton Road, the East Lancashire Road (A580) and the routes connecting to Worsley and Little Hulton.',
             },
             {
               q: 'Can you repair a puncture instead of replacing my tyre in Walkden?',

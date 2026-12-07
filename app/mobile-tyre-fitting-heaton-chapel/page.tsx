@@ -346,7 +346,7 @@ export default function HeatonChapelPage() {
             },
             {
               q: 'What areas around Heaton Chapel do you cover?',
-              a: 'Yes. We cover Heaton Chapel and the surrounding SK4 postcode area, along with Wellington Road North, Green Lane and the routes connecting to Heaton Moor and Levenshulme.',
+              a: 'We cover Heaton Chapel and the surrounding SK4 postcode area, along with Wellington Road North, Green Lane and the routes connecting to Heaton Moor and Levenshulme.',
             },
             {
               q: 'Can you repair a puncture instead of replacing my tyre in Heaton Chapel?',

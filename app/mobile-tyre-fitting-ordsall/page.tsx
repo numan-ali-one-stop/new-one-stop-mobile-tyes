@@ -346,7 +346,7 @@ export default function OrdsallPage() {
             },
             {
               q: 'What areas around Ordsall do you cover?',
-              a: 'Yes. We cover Ordsall and the surrounding M5 postcode area, along with Ordsall Lane and the routes connecting to Salford Quays and Weaste.',
+              a: 'We cover Ordsall and the surrounding M5 postcode area, along with Ordsall Lane and the routes connecting to Salford Quays and Weaste.',
             },
             {
               q: 'Can you repair a puncture instead of replacing my tyre in Ordsall?',

@@ -2,6 +2,7 @@ import Image from 'next/image'
 import BrandCarousel from '@/components/BrandCarousel'
 import WhyChooseUs from '@/components/WhyChooseUs'
 import CityFaq from '@/components/CityFaq'
+import CityServiceGuide from '@/components/CityServiceGuide'
 import NearbyAreas from '@/components/NearbyAreas'
 import ServiceAreasMap from '@/components/ServiceAreasMap'
 import ReviewsCarousel from '@/components/ReviewsCarousel'
@@ -21,7 +22,8 @@ const _serviceSchema = serviceSchema({
   slug: 'mobile-tyre-fitting-hathershaw',
   name: 'Mobile Tyre Fitting in Hathershaw',
   serviceType: 'Mobile Tyre Fitting',
-  areaServed: { '@type': 'City', name: 'Hathershaw' },
+  areaServed: { '@type': 'Place', name: 'Hathershaw', containedInPlace: { '@type': 'City', name: 'Oldham' } },
+  description: "Flat tyre or puncture in Hathershaw? 24/7 mobile tyre fitting & repair at home, work or roadside — usually with you in 20–30 mins. Call 07759 708 646.",
 })
 
 export const metadata = buildMetadata({
@@ -151,7 +153,7 @@ export default function HathershawPage() {
                 24/7 Mobile Tyre Fitting &amp; Emergency Tyre Repair In Hathershaw
               </h2>
               <p className="text-slate-600 max-w-2xl mx-auto text-base">
-                Mobile tyre fitting, emergency tyre replacement and puncture repair across Hathershaw. We come to your home, workplace or roadside location 24/7 with fast response times and professional service.
+                Mobile tyre fitting for Hathershaw residents and for commuters on the A627 Ashton Road between Oldham and Ashton.
               </p>
             </div>
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6">
@@ -294,10 +296,7 @@ export default function HathershawPage() {
                 Expert Mobile Tyre Fitting Service Across Hathershaw
               </h2>
               <p className="text-slate-600 mb-6 sm:mb-8 leading-relaxed text-base sm:text-lg">
-                One Stop Mobile Tyres 24/7 provides day-and-night mobile tyre fitting in Hathershaw, helping drivers get back on the road quickly when they experience a puncture, tyre blowout or damaged tyre.
-                Our mobile tyre experts come directly to your home, workplace or roadside location anywhere in Hathershaw and surrounding areas.
-                We supply and fit premium and budget tyres, carry out mobile puncture repairs where safe and suitable, and provide emergency tyre replacement services throughout Hathershaw.
-                If you&apos;re searching for mobile tyre fitting near me in Hathershaw, our fast response team is available day and night.
+                Hathershaw sits right on the A627, the main road between Oldham and Ashton-under-Lyne, so many of our callouts here are to commuters who have picked up a puncture on the way to or from work. We will never work on Ashton Road itself. Instead, we meet you on a quieter side street or at home. Our vans carry the same fitting and balancing equipment as a tyre centre, so the job is done properly where you are.
               </p>
               <ul className="space-y-4 sm:space-y-5 text-left">
                 <FeatureItem
@@ -320,6 +319,35 @@ export default function HathershawPage() {
           </div>
         </section>
 
+        {/* ── 4b. HATHERSHAW SERVICE GUIDE (unique local content) ─── */}
+        <CityServiceGuide
+          eyebrow="Hathershaw Mobile Tyre Services"
+          heading="Mobile Tyre Fitting in Hathershaw, on the A627"
+          intro="Hathershaw sits on the A627 Ashton Road between Oldham and Ashton-under-Lyne. Many of our callouts here are to commuters on that road and to residents nearby."
+          sections={[
+            {
+              title: "Flat on the A627 Ashton Road",
+              body: "Ashton Road carries steady traffic between Oldham and Ashton, so we will not work on the carriageway. If a tyre fails, turn into Hathershaw Lane or another side street and call us from there.",
+              link: { href: "/emergency-mobile-tyre-fitting", label: "Emergency tyre fitting" },
+            },
+            {
+              title: "At home in Hathershaw",
+              body: "On the residential streets off Ashton Road we fit tyres on driveways and at the kerbside. Make sure there is safe room beside the wheel, and have the locking wheel nut key ready if your car uses one.",
+              link: { href: "/home-tyre-fitting", label: "Home tyre fitting" },
+            },
+            {
+              title: "School-run punctures",
+              body: "If you find a flat on the school run, perhaps near Hathershaw College, park safely and call us. We can fit the tyre where you have parked, or at home once you are back.",
+              link: { href: "/mobile-tyre-repair", label: "Mobile tyre repair" },
+            },
+            {
+              title: "TPMS warning after the change",
+              body: "Some cars keep showing a tyre pressure warning after a new tyre until the system is reset. We can reset the tyre pressure monitoring system after fitting, so the light goes off before we leave.",
+              link: { href: "/tpms-reset", label: "TPMS reset" },
+            },
+          ]}
+        />
+
         {/* ── 5. WHY HATHERSHAW DRIVERS CHOOSE US ──────────────── */}
         <WhyChooseUs city="Hathershaw" image="/images/tyres-fitting-anywhere.webp" />
 
@@ -338,6 +366,7 @@ export default function HathershawPage() {
         {/* ── 7. FAQ ────────────────────────────────────────── */}
         <CityFaq
           canonical="https://onestoptyres247.co.uk/mobile-tyre-fitting-hathershaw"
+          parentCrumb={{ name: 'Mobile Tyre Fitting Oldham', item: 'https://onestoptyres247.co.uk/mobile-tyre-fitting-oldham' }}
           city="Hathershaw"
           faqs={[
             {
@@ -346,7 +375,7 @@ export default function HathershawPage() {
             },
             {
               q: 'What areas around Hathershaw do you cover?',
-              a: 'Yes. We cover Hathershaw and the surrounding OL8 postcode area, along with Ashton Road and the routes connecting to Fitton Hill and Oldham town centre.',
+              a: 'We cover Hathershaw and the surrounding OL8 postcode area, along with Ashton Road and the routes connecting to Fitton Hill and Oldham town centre.',
             },
             {
               q: 'Can you repair a puncture instead of replacing my tyre in Hathershaw?',
@@ -355,6 +384,30 @@ export default function HathershawPage() {
             {
               q: 'Can you fit tyres at my workplace near Ashton Road or Fitton Hill?',
               a: 'Yes. We regularly attend offices and business premises around Ashton Road and Fitton Hill, fitting your tyres while you work.',
+            },
+            {
+              q: "Can you fit a tyre on Ashton Road in Hathershaw?",
+              a: "Not on the main road itself. Turn into a side street such as Hathershaw Lane, where it is safe to work, and we will meet you there.",
+            },
+            {
+              q: "How quickly can you reach Hathershaw?",
+              a: "Hathershaw is close to our Oldham base, and our typical response across Oldham is 20–30 minutes. We will confirm your arrival time when you call.",
+            },
+            {
+              q: "Do you cover Fitton Hill, Bardsley and Werneth?",
+              a: "Yes. Alongside Hathershaw we cover Fitton Hill, Bardsley, Werneth, Hollinwood and the A627 towards Ashton-under-Lyne.",
+            },
+            {
+              q: "Is a mobile tyre fitter as good as a garage?",
+              a: "For tyre fitting, yes. Our vans carry tyre-changing and wheel-balancing equipment, so the tyre is fitted and balanced properly where you are. Wheel alignment still needs a garage.",
+            },
+            {
+              q: "Can you come out at the weekend?",
+              a: "Yes. We work 24 hours a day, 7 days a week, including weekends and bank holidays.",
+            },
+            {
+              q: "How long does mobile tyre fitting take in Hathershaw?",
+              a: "Changing one tyre usually takes well under an hour from when the fitter arrives, balancing included.",
             },
           ]}
         />

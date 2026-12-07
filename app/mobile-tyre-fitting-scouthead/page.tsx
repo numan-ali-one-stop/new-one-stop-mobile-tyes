@@ -2,6 +2,7 @@ import Image from 'next/image'
 import BrandCarousel from '@/components/BrandCarousel'
 import WhyChooseUs from '@/components/WhyChooseUs'
 import CityFaq from '@/components/CityFaq'
+import CityServiceGuide from '@/components/CityServiceGuide'
 import NearbyAreas from '@/components/NearbyAreas'
 import ServiceAreasMap from '@/components/ServiceAreasMap'
 import ReviewsCarousel from '@/components/ReviewsCarousel'
@@ -21,7 +22,8 @@ const _serviceSchema = serviceSchema({
   slug: 'mobile-tyre-fitting-scouthead',
   name: 'Mobile Tyre Fitting in Scouthead',
   serviceType: 'Mobile Tyre Fitting',
-  areaServed: { '@type': 'City', name: 'Scouthead' },
+  areaServed: { '@type': 'Place', name: 'Scouthead', containedInPlace: { '@type': 'City', name: 'Oldham' } },
+  description: "Flat tyre or puncture in Scouthead? 24/7 mobile tyre fitting & repair at home, work or roadside — usually with you in 20–30 mins. Call 07759 708 646.",
 })
 
 export const metadata = buildMetadata({
@@ -151,7 +153,7 @@ export default function ScoutheadPage() {
                 24/7 Mobile Tyre Fitting &amp; Emergency Tyre Repair In Scouthead
               </h2>
               <p className="text-slate-600 max-w-2xl mx-auto text-base">
-                Mobile tyre fitting, emergency tyre replacement and puncture repair across Scouthead. We come to your home, workplace or roadside location 24/7 with fast response times and professional service.
+                Tyre fitting and puncture repair in Scouthead and on the exposed stretch of the A62 between Austerlands and Delph.
               </p>
             </div>
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6">
@@ -294,10 +296,7 @@ export default function ScoutheadPage() {
                 Expert Mobile Tyre Fitting Service Across Scouthead
               </h2>
               <p className="text-slate-600 mb-6 sm:mb-8 leading-relaxed text-base sm:text-lg">
-                One Stop Mobile Tyres 24/7 provides day-and-night mobile tyre fitting in Scouthead, helping drivers get back on the road quickly when they experience a puncture, tyre blowout or damaged tyre.
-                Our mobile tyre experts come directly to your home, workplace or roadside location anywhere in Scouthead and surrounding areas.
-                We supply and fit premium and budget tyres, carry out mobile puncture repairs where safe and suitable, and provide emergency tyre replacement services throughout Scouthead.
-                If you&apos;re searching for mobile tyre fitting near me in Scouthead, our fast response team is available day and night.
+                Scouthead is one of the highest places we cover, and the A62 here is exposed to wind and rain in a way that the town centre is not. That makes a roadside wheel change unpleasant and sometimes unsafe, which is why we look for the most sheltered spot near your car before starting. For residents of the hamlet, we fit tyres on the drive. We repair punctures where it is safe to and fit replacements where it is not.
               </p>
               <ul className="space-y-4 sm:space-y-5 text-left">
                 <FeatureItem
@@ -320,6 +319,35 @@ export default function ScoutheadPage() {
           </div>
         </section>
 
+        {/* ── 4b. SCOUTHEAD SERVICE GUIDE (unique local content) ─── */}
+        <CityServiceGuide
+          eyebrow="Scouthead Mobile Tyre Services"
+          heading="Mobile Tyre Fitting in Scouthead, High on the A62"
+          intro="Scouthead sits high on the A62 Huddersfield Road between Austerlands and Delph, where the weather can change quickly. Here is how we help drivers there."
+          sections={[
+            {
+              title: "Exposed roadside work",
+              body: "Wind and rain make roadside tyre work harder on the A62 at Scouthead. We look for the most sheltered safe spot near your car. If you can, turn into Thurston Clough Road or a side road before stopping.",
+              link: { href: "/emergency-mobile-tyre-fitting", label: "Emergency tyre fitting" },
+            },
+            {
+              title: "Homes in the hamlet",
+              body: "For residents in Scouthead, we fit tyres on driveways and outside homes. We bring everything with us, including the balancing equipment, so there is no need to drive down to Oldham on a damaged tyre.",
+              link: { href: "/home-tyre-fitting", label: "Home tyre fitting" },
+            },
+            {
+              title: "Between Oldham and Saddleworth",
+              body: "Scouthead is on the route between Oldham and Saddleworth villages such as Delph, Denshaw and Dobcross. Our typical response across the borough is 20–30 minutes, although bad weather on the tops can add time.",
+              link: { href: "/mobile-tyre-fitting-saddleworth", label: "Mobile tyre fitting Saddleworth" },
+            },
+            {
+              title: "Repair first where it is safe",
+              body: "If the damage is in the central part of the tread and the tyre has not been run flat, we can usually repair it to BS AU 159. If not, we bring a replacement in your size.",
+              link: { href: "/mobile-tyre-repair", label: "Mobile tyre repair" },
+            },
+          ]}
+        />
+
         {/* ── 5. WHY SCOUTHEAD DRIVERS CHOOSE US ──────────────── */}
         <WhyChooseUs city="Scouthead" image="/images/tyres-fitting-anywhere.webp" />
 
@@ -338,6 +366,7 @@ export default function ScoutheadPage() {
         {/* ── 7. FAQ ────────────────────────────────────────── */}
         <CityFaq
           canonical="https://onestoptyres247.co.uk/mobile-tyre-fitting-scouthead"
+          parentCrumb={{ name: 'Mobile Tyre Fitting Oldham', item: 'https://onestoptyres247.co.uk/mobile-tyre-fitting-oldham' }}
           city="Scouthead"
           faqs={[
             {
@@ -346,7 +375,7 @@ export default function ScoutheadPage() {
             },
             {
               q: 'What areas around Scouthead do you cover?',
-              a: 'Yes. We cover Scouthead and the surrounding OL4 postcode area, along with Huddersfield Road and the routes connecting to Grasscroft and Delph.',
+              a: 'We cover Scouthead and the surrounding OL4 postcode area, along with Huddersfield Road and the routes connecting to Grasscroft and Delph.',
             },
             {
               q: 'Can you repair a puncture instead of replacing my tyre in Scouthead?',
@@ -355,6 +384,30 @@ export default function ScoutheadPage() {
             {
               q: 'Can you fit tyres at my workplace near Huddersfield Road or Grasscroft?',
               a: 'Yes. We regularly attend offices and business premises around Huddersfield Road and Grasscroft, fitting your tyres while you work.',
+            },
+            {
+              q: "Can you change a tyre in bad weather at Scouthead?",
+              a: "Yes, we work in rain and wind. We choose the most sheltered safe spot near the car, and in snow or ice we will give you a realistic arrival time.",
+            },
+            {
+              q: "Do you cover Austerlands, Delph and Denshaw?",
+              a: "Yes. Alongside Scouthead we cover Austerlands, Delph, Denshaw, Dobcross and the rest of Saddleworth.",
+            },
+            {
+              q: "What should I do if my tyre fails on the A62?",
+              a: "Pull off the road where it is safe, ideally into a side road or lay-by, put your hazard lights on and stay away from the traffic side of the car. Then call us with your location.",
+            },
+            {
+              q: "How much does mobile tyre fitting cost in Scouthead?",
+              a: "It depends on your tyre size and the brand you choose. Send us your registration and we will give you the price before the fitter sets off.",
+            },
+            {
+              q: "Can you fit run-flat tyres?",
+              a: "Yes. We fit run-flat tyres, van tyres and tyres for electric and hybrid cars. Tell us your tyre size so we bring the right one.",
+            },
+            {
+              q: "How long does it take to fit a tyre in Scouthead?",
+              a: "One tyre usually takes well under an hour once the fitter is with you, including balancing.",
             },
           ]}
         />

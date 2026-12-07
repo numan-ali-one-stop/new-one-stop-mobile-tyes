@@ -346,7 +346,7 @@ export default function RomileyPage() {
             },
             {
               q: 'What areas around Romiley do you cover?',
-              a: 'Yes. We cover Romiley and the surrounding SK6 postcode area, along with Compstall Road, Stockport Road and the routes connecting to Bredbury and Marple.',
+              a: 'We cover Romiley and the surrounding SK6 postcode area, along with Compstall Road, Stockport Road and the routes connecting to Bredbury and Marple.',
             },
             {
               q: 'Can you repair a puncture instead of replacing my tyre in Romiley?',

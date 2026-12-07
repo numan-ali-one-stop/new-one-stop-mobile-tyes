@@ -9,6 +9,7 @@ import ReviewsCarousel from '@/components/ReviewsCarousel'
 import ReviewsCtas from '@/components/ReviewsCtas'
 import JsonLd from '@/components/JsonLd'
 import LocalAreaInfo from '@/components/LocalAreaInfo'
+import BoroughAreaLinks from '@/components/BoroughAreaLinks'
 import { pageServiceSchema, pageOrganizationSchema, pageWebsiteSchema, automotiveBusinessSchema } from '@/lib/schema'
 import { buildMetadata } from '@/lib/seo'
 import HeroMapBackground from '@/components/HeroMapBackground'
@@ -37,7 +38,7 @@ const _automotiveBusinessSchema = automotiveBusinessSchema({
 export const metadata = buildMetadata({
   title: 'Mobile Tyre Fitting Oldham | 24/7 Tyre Replacement',
   description:
-    'Need mobile tyre fitting in Oldham? Get 24/7 tyre fitting and puncture repair across Oldham. We cover Oldham and the Surrounding OL1-OL9 areas.',
+    "Oldham-based mobile tyre fitters at Alliance Mill, OL1. 24/7 tyre replacement & puncture repair at home, work or roadside — typically 20–30 mins. Call 07759 708 646.",
   path: '/mobile-tyre-fitting-oldham',
 })
 
@@ -520,6 +521,9 @@ export default function OldhamPage() {
 
         {/* ── LOCAL AREA DETAILS ─────────────────────────────── */}
         <LocalAreaInfo currentSlug="oldham" />
+
+        {/* ── ALL OLDHAM AREAS ───────────────────────────────── */}
+        <BoroughAreaLinks borough="oldham" />
 
         {/* ── 10. FAQ ───────────────────────────────────────── */}
         <CityFaq

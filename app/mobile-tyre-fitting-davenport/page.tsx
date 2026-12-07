@@ -346,7 +346,7 @@ export default function DavenportPage() {
             },
             {
               q: 'What areas around Davenport do you cover?',
-              a: 'Yes. We cover Davenport and the surrounding SK3 postcode area, along with Bramhall Lane and the routes connecting to Stockport town centre and Great Moor.',
+              a: 'We cover Davenport and the surrounding SK3 postcode area, along with Bramhall Lane and the routes connecting to Stockport town centre and Great Moor.',
             },
             {
               q: 'Can you repair a puncture instead of replacing my tyre in Davenport?',

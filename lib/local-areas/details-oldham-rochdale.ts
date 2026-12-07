@@ -111,7 +111,7 @@ export const DETAILS_OLDHAM_ROCHDALE: Record<string, LocalDetail> = {
     parking: "Kerbside work on the residential side streets, away from the Ashton Road traffic.",
   },
   coldhurst: {
-    scenarios: "Coldhurst call-outs include residents around Honeywell Lane and drivers on the A663 Rochdale Road just north of Oldham town centre.",
+    scenarios: "Coldhurst call-outs include residents around Honeywell Lane and drivers on the A671 Rochdale Road just north of Oldham town centre.",
     parking: "Kerbside work on the residential streets off Rochdale Road, away from the main carriageway.",
   },
   westwood: {

@@ -346,7 +346,7 @@ export default function HollingworthPage() {
             },
             {
               q: 'What areas around Hollingworth do you cover?',
-              a: 'Yes. We cover Hollingworth and the surrounding SK14 postcode area, along with Market Street, Roe Cross and the routes connecting to Mottram-in-Longdendale and Tintwistle.',
+              a: 'We cover Hollingworth and the surrounding SK14 postcode area, along with Market Street, Roe Cross and the routes connecting to Mottram-in-Longdendale and Tintwistle.',
             },
             {
               q: 'Can you repair a puncture instead of replacing my tyre in Hollingworth?',

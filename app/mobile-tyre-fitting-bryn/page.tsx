@@ -346,7 +346,7 @@ export default function BrynPage() {
             },
             {
               q: 'What areas around Bryn do you cover?',
-              a: 'Yes. We cover Bryn and the surrounding WN4 postcode area, along with Bryn Road, Bamfurlong and the routes connecting to Ashton-in-Makerfield and Abram.',
+              a: 'We cover Bryn and the surrounding WN4 postcode area, along with Bryn Road, Bamfurlong and the routes connecting to Ashton-in-Makerfield and Abram.',
             },
             {
               q: 'Can you repair a puncture instead of replacing my tyre in Bryn?',

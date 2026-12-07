@@ -346,7 +346,7 @@ export default function BelfieldPage() {
             },
             {
               q: 'What areas around Belfield do you cover?',
-              a: 'Yes. We cover Belfield and the surrounding OL16 postcode area, along with Belfield Road and the routes connecting to Rochdale town centre and Smallbridge.',
+              a: 'We cover Belfield and the surrounding OL16 postcode area, along with Belfield Road and the routes connecting to Rochdale town centre and Smallbridge.',
             },
             {
               q: 'Can you repair a puncture instead of replacing my tyre in Belfield?',

@@ -346,7 +346,7 @@ export default function BreightmetPage() {
             },
             {
               q: 'What areas around Breightmet do you cover?',
-              a: 'Yes. We cover Breightmet and the surrounding BL2 postcode area, along with Bury Road, Breightmet Fold Lane and the routes connecting to Bolton town centre and Harwood.',
+              a: 'We cover Breightmet and the surrounding BL2 postcode area, along with Bury Road, Breightmet Fold Lane and the routes connecting to Bolton town centre and Harwood.',
             },
             {
               q: 'Can you repair a puncture instead of replacing my tyre in Breightmet?',

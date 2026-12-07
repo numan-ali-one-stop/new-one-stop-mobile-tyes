@@ -21,8 +21,9 @@ const _serviceSchema = pageServiceSchema({
   slug: 'mobile-tyre-fitting-chadderton',
   alternateName: '24/7 Mobile Tyre Fitting Chadderton',
   areaServed: 'Chadderton, Greater Manchester',
+  containedIn: 'Oldham',
   description:
-    'Need mobile tyre fitting in Chadderton? Get 24/7 tyre fitting, emergency tyre replacement and puncture repair at home, work or roadside.',
+    "Flat tyre in Chadderton (OL9)? 24/7 mobile tyre fitting & puncture repair at home, work or roadside — typically 20–30 mins from our Oldham base. Call 07759 708 646.",
 })
 
 const _organizationSchema = pageOrganizationSchema('mobile-tyre-fitting-chadderton')
@@ -34,9 +35,9 @@ const _automotiveBusinessSchema = automotiveBusinessSchema({
 })
 
 export const metadata = buildMetadata({
-  title: 'Mobile Tyre Fitting Chadderton | 24/7 Tyre Replacement',
+  title: "Mobile Tyre Fitting Chadderton, Oldham | 24/7 Puncture Repair",
   description:
-    'Need mobile tyre fitting in Chadderton? Get 24/7 tyre fitting, emergency tyre replacement and puncture repair at home, work or roadside.',
+    "Flat tyre in Chadderton (OL9)? 24/7 mobile tyre fitting & puncture repair at home, work or roadside — typically 20–30 mins from our Oldham base. Call 07759 708 646.",
   path: '/mobile-tyre-fitting-chadderton',
 })
 
@@ -427,6 +428,7 @@ export default function ChaddertonPage() {
         {/* ── 10. FAQ ───────────────────────────────────────── */}
         <CityFaq
           canonical="https://onestoptyres247.co.uk/mobile-tyre-fitting-chadderton"
+          parentCrumb={{ name: 'Mobile Tyre Fitting Oldham', item: 'https://onestoptyres247.co.uk/mobile-tyre-fitting-oldham' }}
           city="Chadderton"
           faqs={[
             { q: 'Do you provide 24/7 mobile tyre fitting in Chadderton?', a: 'Yes. Our service operates 24 hours a day, seven days a week, subject to technician availability and suitable tyre stock.' },

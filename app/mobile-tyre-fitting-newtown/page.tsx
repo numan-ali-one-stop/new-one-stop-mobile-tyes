@@ -346,7 +346,7 @@ export default function NewtownPage() {
             },
             {
               q: 'What areas around Newtown do you cover?',
-              a: 'Yes. We cover Newtown and the surrounding WN5 postcode area, along with the routes connecting to Pemberton and Wigan town centre.',
+              a: 'We cover Newtown and the surrounding WN5 postcode area, along with the routes connecting to Pemberton and Wigan town centre.',
             },
             {
               q: 'Can you repair a puncture instead of replacing my tyre in Newtown?',

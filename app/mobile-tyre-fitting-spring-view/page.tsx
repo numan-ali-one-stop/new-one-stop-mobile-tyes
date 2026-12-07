@@ -346,7 +346,7 @@ export default function SpringViewPage() {
             },
             {
               q: 'What areas around Spring View do you cover?',
-              a: 'Yes. We cover Spring View and the surrounding WN2 postcode area, along with the routes connecting to Ince-in-Makerfield and Platt Bridge.',
+              a: 'We cover Spring View and the surrounding WN2 postcode area, along with the routes connecting to Ince-in-Makerfield and Platt Bridge.',
             },
             {
               q: 'Can you repair a puncture instead of replacing my tyre in Spring View?',

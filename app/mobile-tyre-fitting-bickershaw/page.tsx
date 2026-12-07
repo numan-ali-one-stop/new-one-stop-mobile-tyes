@@ -346,7 +346,7 @@ export default function BickershawPage() {
             },
             {
               q: 'What areas around Bickershaw do you cover?',
-              a: 'Yes. We cover Bickershaw and the surrounding WN2 postcode area, along with Bickershaw Lane and the routes connecting to Abram and Leigh.',
+              a: 'We cover Bickershaw and the surrounding WN2 postcode area, along with Bickershaw Lane and the routes connecting to Abram and Leigh.',
             },
             {
               q: 'Can you repair a puncture instead of replacing my tyre in Bickershaw?',

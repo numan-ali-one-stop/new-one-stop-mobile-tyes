@@ -346,7 +346,7 @@ export default function AspullPage() {
             },
             {
               q: 'What areas around Aspull do you cover?',
-              a: 'Yes. We cover Aspull and the surrounding WN2 postcode area, along with Wigan Road, Haigh and the routes connecting to Standish and Aspull Common.',
+              a: 'We cover Aspull and the surrounding WN2 postcode area, along with Wigan Road, Haigh and the routes connecting to Standish and Aspull Common.',
             },
             {
               q: 'Can you repair a puncture instead of replacing my tyre in Aspull?',

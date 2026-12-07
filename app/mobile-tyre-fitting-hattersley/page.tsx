@@ -346,7 +346,7 @@ export default function HattersleyPage() {
             },
             {
               q: 'What areas around Hattersley do you cover?',
-              a: 'Yes. We cover Hattersley and the surrounding SK14 postcode area, along with Stockport Road, Gorse Hall and the routes connecting to Hyde and Mottram.',
+              a: 'We cover Hattersley and the surrounding SK14 postcode area, along with Stockport Road, Gorse Hall and the routes connecting to Hyde and Mottram.',
             },
             {
               q: 'Can you repair a puncture instead of replacing my tyre in Hattersley?',

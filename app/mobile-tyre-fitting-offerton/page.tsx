@@ -346,7 +346,7 @@ export default function OffertonPage() {
             },
             {
               q: 'What areas around Offerton do you cover?',
-              a: 'Yes. We cover Offerton and the surrounding SK1 and SK2 postcode areas, along with Offerton Lane and the routes connecting to Hazel Grove and Stockport town centre.',
+              a: 'We cover Offerton and the surrounding SK1 and SK2 postcode areas, along with Offerton Lane and the routes connecting to Hazel Grove and Stockport town centre.',
             },
             {
               q: 'Can you repair a puncture instead of replacing my tyre in Offerton?',

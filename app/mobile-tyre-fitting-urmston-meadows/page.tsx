@@ -346,7 +346,7 @@ export default function UrmstonMeadowsPage() {
             },
             {
               q: 'What areas around Urmston Meadows do you cover?',
-              a: 'Yes. We cover Urmston Meadows and the surrounding M41 postcode area, along with the routes connecting to Urmston and Flixton.',
+              a: 'We cover Urmston Meadows and the surrounding M41 postcode area, along with the routes connecting to Urmston and Flixton.',
             },
             {
               q: 'Can you repair a puncture instead of replacing my tyre near Urmston Meadows?',

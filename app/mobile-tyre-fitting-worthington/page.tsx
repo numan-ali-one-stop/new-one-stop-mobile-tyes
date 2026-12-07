@@ -346,7 +346,7 @@ export default function WorthingtonPage() {
             },
             {
               q: 'What areas around Worthington do you cover?',
-              a: 'Yes. We cover Worthington and the surrounding WN1 postcode area, along with Wigan Road and the routes connecting to Standish and Aspull.',
+              a: 'We cover Worthington and the surrounding WN1 postcode area, along with Wigan Road and the routes connecting to Standish and Aspull.',
             },
             {
               q: 'Can you repair a puncture instead of replacing my tyre in Worthington?',

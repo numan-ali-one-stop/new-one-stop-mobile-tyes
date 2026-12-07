@@ -2,6 +2,7 @@ import Image from 'next/image'
 import BrandCarousel from '@/components/BrandCarousel'
 import WhyChooseUs from '@/components/WhyChooseUs'
 import CityFaq from '@/components/CityFaq'
+import CityServiceGuide from '@/components/CityServiceGuide'
 import NearbyAreas from '@/components/NearbyAreas'
 import ServiceAreasMap from '@/components/ServiceAreasMap'
 import ReviewsCarousel from '@/components/ReviewsCarousel'
@@ -21,7 +22,8 @@ const _serviceSchema = serviceSchema({
   slug: 'mobile-tyre-fitting-glodwick',
   name: 'Mobile Tyre Fitting in Glodwick',
   serviceType: 'Mobile Tyre Fitting',
-  areaServed: { '@type': 'City', name: 'Glodwick' },
+  areaServed: { '@type': 'Place', name: 'Glodwick', containedInPlace: { '@type': 'City', name: 'Oldham' } },
+  description: "Flat tyre or puncture in Glodwick? 24/7 mobile tyre fitting & repair at home, work or roadside — usually with you in 20–30 mins. Call 07759 708 646.",
 })
 
 export const metadata = buildMetadata({
@@ -151,7 +153,7 @@ export default function GlodwickPage() {
                 24/7 Mobile Tyre Fitting &amp; Emergency Tyre Repair In Glodwick
               </h2>
               <p className="text-slate-600 max-w-2xl mx-auto text-base">
-                Mobile tyre fitting, emergency tyre replacement and puncture repair across Glodwick. We come to your home, workplace or roadside location 24/7 with fast response times and professional service.
+                Kerbside tyre fitting and puncture repair on the terraced streets of Glodwick and around Alexandra Park.
               </p>
             </div>
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6">
@@ -294,10 +296,7 @@ export default function GlodwickPage() {
                 Expert Mobile Tyre Fitting Service Across Glodwick
               </h2>
               <p className="text-slate-600 mb-6 sm:mb-8 leading-relaxed text-base sm:text-lg">
-                One Stop Mobile Tyres 24/7 provides day-and-night mobile tyre fitting in Glodwick, helping drivers get back on the road quickly when they experience a puncture, tyre blowout or damaged tyre.
-                Our mobile tyre experts come directly to your home, workplace or roadside location anywhere in Glodwick and surrounding areas.
-                We supply and fit premium and budget tyres, carry out mobile puncture repairs where safe and suitable, and provide emergency tyre replacement services throughout Glodwick.
-                If you&apos;re searching for mobile tyre fitting near me in Glodwick, our fast response team is available day and night.
+                Glodwick is one of the closest neighbourhoods to our Oldham base, and it is also one of the trickiest for parking, with tightly packed terraces and few driveways. That is exactly what mobile tyre fitting is for. We work at the kerb beside your car, keep the street clear and finish quickly. If the tyre can be repaired to BS AU 159 we will repair it. If not, we fit a replacement from our budget, mid-range or premium range.
               </p>
               <ul className="space-y-4 sm:space-y-5 text-left">
                 <FeatureItem
@@ -320,6 +319,35 @@ export default function GlodwickPage() {
           </div>
         </section>
 
+        {/* ── 4b. GLODWICK SERVICE GUIDE (unique local content) ─── */}
+        <CityServiceGuide
+          eyebrow="Glodwick Mobile Tyre Services"
+          heading="Mobile Tyre Fitting in Glodwick, Next to Alexandra Park"
+          intro="Glodwick is one of the closest areas to our Oldham base, with tightly parked terraced streets around Glodwick Road and Alexandra Park."
+          sections={[
+            {
+              title: "Kerbside on the terraced streets",
+              body: "Most Glodwick homes have no driveway, so the car is on the street. That works for us as long as there is safe room beside the wheel. We keep the job tidy and short so the street is not blocked for long.",
+              link: { href: "/home-tyre-fitting", label: "Home tyre fitting" },
+            },
+            {
+              title: "Glodwick Road and Lees Road",
+              body: "If you get a flat on Glodwick Road or the A669 Lees Road, turn into a side street before stopping where you can. Call us with the street name and we will come to you.",
+              link: { href: "/emergency-mobile-tyre-fitting", label: "Emergency tyre fitting" },
+            },
+            {
+              title: "Parked at Alexandra Park",
+              body: "If you come back to a flat after a visit to Alexandra Park, tell us which entrance or street you parked on. We can repair or replace the tyre where the car is.",
+              link: { href: "/mobile-tyre-repair", label: "Mobile tyre repair" },
+            },
+            {
+              title: "Among our quickest callouts",
+              body: "Because Glodwick is so close to our Oldham base, it is usually one of our fastest areas to reach. Our typical response across Oldham is 20–30 minutes, and here it is often at the quicker end.",
+              link: { href: "/mobile-tyre-fitting-oldham", label: "Mobile tyre fitting Oldham" },
+            },
+          ]}
+        />
+
         {/* ── 5. WHY GLODWICK DRIVERS CHOOSE US ──────────────── */}
         <WhyChooseUs city="Glodwick" image="/images/tyres-fitting-anywhere.webp" />
 
@@ -338,6 +366,7 @@ export default function GlodwickPage() {
         {/* ── 7. FAQ ────────────────────────────────────────── */}
         <CityFaq
           canonical="https://onestoptyres247.co.uk/mobile-tyre-fitting-glodwick"
+          parentCrumb={{ name: 'Mobile Tyre Fitting Oldham', item: 'https://onestoptyres247.co.uk/mobile-tyre-fitting-oldham' }}
           city="Glodwick"
           faqs={[
             {
@@ -346,7 +375,7 @@ export default function GlodwickPage() {
             },
             {
               q: 'What areas around Glodwick do you cover?',
-              a: 'Yes. We cover Glodwick and the surrounding OL4 postcode area, along with Waterloo Street and the routes connecting to Oldham town centre and Glodwick Road.',
+              a: 'We cover Glodwick and the surrounding OL4 postcode area, along with Waterloo Street and the routes connecting to Oldham town centre and Glodwick Road.',
             },
             {
               q: 'Can you repair a puncture instead of replacing my tyre in Glodwick?',
@@ -355,6 +384,30 @@ export default function GlodwickPage() {
             {
               q: 'Can you fit tyres at my workplace near Waterloo Street or Glodwick Road?',
               a: 'Yes. We regularly attend offices and business premises around Waterloo Street and Glodwick Road, fitting your tyres while you work.',
+            },
+            {
+              q: "How fast can you get to Glodwick?",
+              a: "Glodwick is close to our Oldham base, so it is usually one of our quickest areas to reach. Our typical response across Oldham is 20–30 minutes, and we will confirm your time when you call.",
+            },
+            {
+              q: "There is no driveway. Can you work on the street?",
+              a: "Yes. We regularly fit tyres at the kerbside on Glodwick’s terraced streets, as long as there is safe room beside the wheel.",
+            },
+            {
+              q: "Do you cover Clarksfield, Lees and Fitton Hill too?",
+              a: "Yes. Alongside Glodwick we cover Clarksfield, Lees, Fitton Hill, Hathershaw and Oldham town centre.",
+            },
+            {
+              q: "Can you come out late at night?",
+              a: "Yes. We take calls 24 hours a day, so a flat after a late shift or a night out does not have to wait until the morning.",
+            },
+            {
+              q: "I have lost my locking wheel nut key. Can you help?",
+              a: "Yes. We can remove locking wheel nuts without the key and fit standard nuts, so the tyre can be changed on the same visit.",
+            },
+            {
+              q: "How long does mobile tyre fitting take in Glodwick?",
+              a: "One tyre normally takes well under an hour once the fitter arrives, including balancing.",
             },
           ]}
         />

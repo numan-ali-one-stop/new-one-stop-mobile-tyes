@@ -346,7 +346,7 @@ export default function NewheyPage() {
             },
             {
               q: 'What areas around Newhey do you cover?',
-              a: 'Yes. We cover Newhey and the surrounding OL16 postcode area, along with Huddersfield Road, Foxholes and the routes connecting to Milnrow and Shaw.',
+              a: 'We cover Newhey and the surrounding OL16 postcode area, along with Huddersfield Road, Foxholes and the routes connecting to Milnrow and Shaw.',
             },
             {
               q: 'Can you repair a puncture instead of replacing my tyre in Newhey?',

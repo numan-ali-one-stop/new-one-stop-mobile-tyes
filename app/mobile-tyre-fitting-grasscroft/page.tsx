@@ -2,6 +2,7 @@ import Image from 'next/image'
 import BrandCarousel from '@/components/BrandCarousel'
 import WhyChooseUs from '@/components/WhyChooseUs'
 import CityFaq from '@/components/CityFaq'
+import CityServiceGuide from '@/components/CityServiceGuide'
 import NearbyAreas from '@/components/NearbyAreas'
 import ServiceAreasMap from '@/components/ServiceAreasMap'
 import ReviewsCarousel from '@/components/ReviewsCarousel'
@@ -21,7 +22,8 @@ const _serviceSchema = serviceSchema({
   slug: 'mobile-tyre-fitting-grasscroft',
   name: 'Mobile Tyre Fitting in Grasscroft',
   serviceType: 'Mobile Tyre Fitting',
-  areaServed: { '@type': 'City', name: 'Grasscroft' },
+  areaServed: { '@type': 'Place', name: 'Grasscroft', containedInPlace: { '@type': 'City', name: 'Oldham' } },
+  description: "Flat tyre or puncture in Grasscroft? 24/7 mobile tyre fitting & repair at home, work or roadside — usually with you in 20–30 mins. Call 07759 708 646.",
 })
 
 export const metadata = buildMetadata({
@@ -151,7 +153,7 @@ export default function GrasscroftPage() {
                 24/7 Mobile Tyre Fitting &amp; Emergency Tyre Repair In Grasscroft
               </h2>
               <p className="text-slate-600 max-w-2xl mx-auto text-base">
-                Mobile tyre fitting, emergency tyre replacement and puncture repair across Grasscroft. We come to your home, workplace or roadside location 24/7 with fast response times and professional service.
+                Tyre fitting and repair for homes on Grasscroft’s hillside lanes, and for drivers heading for Greenfield and Dovestone.
               </p>
             </div>
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6">
@@ -294,10 +296,7 @@ export default function GrasscroftPage() {
                 Expert Mobile Tyre Fitting Service Across Grasscroft
               </h2>
               <p className="text-slate-600 mb-6 sm:mb-8 leading-relaxed text-base sm:text-lg">
-                One Stop Mobile Tyres 24/7 provides day-and-night mobile tyre fitting in Grasscroft, helping drivers get back on the road quickly when they experience a puncture, tyre blowout or damaged tyre.
-                Our mobile tyre experts come directly to your home, workplace or roadside location anywhere in Grasscroft and surrounding areas.
-                We supply and fit premium and budget tyres, carry out mobile puncture repairs where safe and suitable, and provide emergency tyre replacement services throughout Grasscroft.
-                If you&apos;re searching for mobile tyre fitting near me in Grasscroft, our fast response team is available day and night.
+                Grasscroft is where Oldham starts to turn into Saddleworth. Homes sit on sloping lanes, and the roads towards Greenfield and Dovestone get busy at weekends. We fit tyres on driveways and in safe lay-bys, using wheel chocks and a stable jack base on slopes. Stones and debris on rural lanes cause many slow punctures here, and most can be repaired rather than replaced if you catch them early. Call us before the tyre is fully flat if you can.
               </p>
               <ul className="space-y-4 sm:space-y-5 text-left">
                 <FeatureItem
@@ -320,6 +319,35 @@ export default function GrasscroftPage() {
           </div>
         </section>
 
+        {/* ── 4b. GRASSCROFT SERVICE GUIDE (unique local content) ─── */}
+        <CityServiceGuide
+          eyebrow="Grasscroft Mobile Tyre Services"
+          heading="Mobile Tyre Services in Grasscroft and the Saddleworth Fringe"
+          intro="Grasscroft sits on the A669 at the gateway to Saddleworth, with homes spread over hillside lanes towards Greenfield. Here is how we help drivers here."
+          sections={[
+            {
+              title: "Hillside lanes and driveways",
+              body: "Many Grasscroft homes are on sloping lanes such as Ladhill Lane. A driveway is ideal. If the car is on a steep or narrow lane, we chock the wheels and, if needed, help you find a safer spot nearby.",
+              link: { href: "/home-tyre-fitting", label: "Home tyre fitting" },
+            },
+            {
+              title: "Heading for Dovestone",
+              body: "Grasscroft is on the way to Greenfield and the A635 Holmfirth Road towards Dovestone Reservoir. If you pick up a puncture on the way, pull into a lay-by or car park and call us with your location.",
+              link: { href: "/emergency-mobile-tyre-fitting", label: "Emergency tyre fitting" },
+            },
+            {
+              title: "Slow punctures from country lanes",
+              body: "Stones and debris on rural lanes are a common cause of slow punctures. If the damage is in the repairable central area of the tread, we can usually repair it to BS AU 159 rather than fit a new tyre.",
+              link: { href: "/mobile-tyre-repair", label: "Mobile tyre repair" },
+            },
+            {
+              title: "Part of our Saddleworth patch",
+              body: "Grasscroft is covered by the same Oldham team that serves Uppermill, Greenfield and Lees. Our typical response across the borough is 20–30 minutes, depending on traffic and weather.",
+              link: { href: "/mobile-tyre-fitting-saddleworth", label: "Mobile tyre fitting Saddleworth" },
+            },
+          ]}
+        />
+
         {/* ── 5. WHY GRASSCROFT DRIVERS CHOOSE US ──────────────── */}
         <WhyChooseUs city="Grasscroft" image="/images/tyres-fitting-anywhere.webp" />
 
@@ -338,6 +366,7 @@ export default function GrasscroftPage() {
         {/* ── 7. FAQ ────────────────────────────────────────── */}
         <CityFaq
           canonical="https://onestoptyres247.co.uk/mobile-tyre-fitting-grasscroft"
+          parentCrumb={{ name: 'Mobile Tyre Fitting Oldham', item: 'https://onestoptyres247.co.uk/mobile-tyre-fitting-oldham' }}
           city="Grasscroft"
           faqs={[
             {
@@ -346,7 +375,7 @@ export default function GrasscroftPage() {
             },
             {
               q: 'What areas around Grasscroft do you cover?',
-              a: 'Yes. We cover Grasscroft and the surrounding OL4 postcode area, along with Manchester Road and the routes connecting to Greenfield and Austerlands.',
+              a: 'We cover Grasscroft and the surrounding OL4 postcode area, along with Manchester Road and the routes connecting to Greenfield and Austerlands.',
             },
             {
               q: 'Can you repair a puncture instead of replacing my tyre in Grasscroft?',
@@ -355,6 +384,30 @@ export default function GrasscroftPage() {
             {
               q: 'Can you fit tyres at my workplace near Manchester Road or Greenfield?',
               a: 'Yes. We regularly attend offices and business premises around Manchester Road and Greenfield, fitting your tyres while you work.',
+            },
+            {
+              q: "Do you cover Grasscroft and Greenfield?",
+              a: "Yes. We cover Grasscroft, Greenfield, Springhead, Lydgate, Uppermill and the rest of Saddleworth.",
+            },
+            {
+              q: "Can you fit a tyre on a sloping driveway?",
+              a: "Usually, yes. We chock the wheels and check the car is stable before lifting it. If the slope is too steep, we will ask you to move the car to a flatter spot, if the tyre allows.",
+            },
+            {
+              q: "I got a flat on the way to Dovestone. Can you come out?",
+              a: "Yes. Pull into a lay-by or car park where it is safe, then call us with your location. On a remote road, a what3words address or a nearby landmark helps us find you.",
+            },
+            {
+              q: "Do you fit run-flat and electric car tyres?",
+              a: "We fit run-flat tyres, van tyres and tyres for electric and hybrid cars. Tell us your tyre size so we bring the right one.",
+            },
+            {
+              q: "Will you tell me the price before you start?",
+              a: "Yes. Send us your registration or tyre size and we will give you the price first, so you can decide before anything is booked.",
+            },
+            {
+              q: "How long does it take to fit a tyre in Grasscroft?",
+              a: "Once the fitter is with you, one tyre usually takes well under an hour, including balancing.",
             },
           ]}
         />

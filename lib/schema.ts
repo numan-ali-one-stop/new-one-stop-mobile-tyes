@@ -69,7 +69,7 @@ export function faqSchema(faqs: FaqEntry[]) {
   }
 }
 
-type AreaServedEntry = { '@type': string; name: string }
+type AreaServedEntry = { '@type': string; name: string; containedInPlace?: { '@type': string; name: string } }
 
 export interface ServiceSchemaOptions {
   /** URL slug, e.g. "mobile-tyre-fitting-manchester" (no leading slash) */
@@ -110,6 +110,8 @@ export interface PageServiceSchemaOptions {
   alternateName: string
   areaServed: string
   description: string
+  /** Parent town/borough the area sits in, e.g. "Oldham" — emitted as areaServed.containedInPlace. */
+  containedIn?: string
 }
 
 /**
@@ -117,7 +119,7 @@ export interface PageServiceSchemaOptions {
  * {@link serviceSchema} on pages where the SEO team supplies this markup directly, so each
  * page carries exactly one Service entity instead of two conflicting ones under the same @id.
  */
-export function pageServiceSchema({ slug, alternateName, areaServed, description }: PageServiceSchemaOptions) {
+export function pageServiceSchema({ slug, alternateName, areaServed, description, containedIn }: PageServiceSchemaOptions) {
   const url = `${SITE_URL}/${slug}`
   return {
     '@context': 'https://schema.org',
@@ -126,7 +128,11 @@ export function pageServiceSchema({ slug, alternateName, areaServed, description
     name: alternateName,
     serviceType: 'Mobile Tyre Fitting',
     alternateName,
-    areaServed: { '@type': 'Place', name: areaServed },
+    areaServed: {
+      '@type': 'Place',
+      name: areaServed,
+      ...(containedIn ? { containedInPlace: { '@type': 'City', name: containedIn } } : {}),
+    },
     category: 'Tyre Fitting',
     description,
     provider: BUSINESS_PROVIDER,

@@ -346,7 +346,7 @@ export default function AdswoodPage() {
             },
             {
               q: 'What areas around Adswood do you cover?',
-              a: 'Yes. We cover Adswood and the surrounding SK3 postcode area, along with Adswood Road and the routes connecting to Cale Green and Cheadle Heath.',
+              a: 'We cover Adswood and the surrounding SK3 postcode area, along with Adswood Road and the routes connecting to Cale Green and Cheadle Heath.',
             },
             {
               q: 'Can you repair a puncture instead of replacing my tyre in Adswood?',

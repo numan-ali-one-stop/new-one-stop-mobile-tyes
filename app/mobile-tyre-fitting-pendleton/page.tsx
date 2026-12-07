@@ -346,7 +346,7 @@ export default function PendletonPage() {
             },
             {
               q: 'What areas around Pendleton do you cover?',
-              a: 'Yes. We cover Pendleton and the surrounding M6 postcode area, along with Broad Street, the Salford Shopping Centre and the routes connecting to Salford Crescent and Weaste.',
+              a: 'We cover Pendleton and the surrounding M6 postcode area, along with Broad Street, the Salford Shopping Centre and the routes connecting to Salford Crescent and Weaste.',
             },
             {
               q: 'Can you repair a puncture instead of replacing my tyre in Pendleton?',

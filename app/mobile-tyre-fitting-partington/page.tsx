@@ -346,7 +346,7 @@ export default function PartingtonPage() {
             },
             {
               q: 'What areas around Partington do you cover?',
-              a: 'Yes. We cover Partington and the surrounding M31 postcode area, along with Central Road and the routes connecting to Carrington and Irlam.',
+              a: 'We cover Partington and the surrounding M31 postcode area, along with Central Road and the routes connecting to Carrington and Irlam.',
             },
             {
               q: 'Can you repair a puncture instead of replacing my tyre in Partington?',

@@ -346,7 +346,7 @@ export default function BredburyPage() {
             },
             {
               q: 'What areas around Bredbury do you cover?',
-              a: 'Yes. We cover Bredbury and the surrounding SK6 postcode area, along with Stockport Road, Bredbury Green and the routes connecting to Woodley and Romiley.',
+              a: 'We cover Bredbury and the surrounding SK6 postcode area, along with Stockport Road, Bredbury Green and the routes connecting to Woodley and Romiley.',
             },
             {
               q: 'Can you repair a puncture instead of replacing my tyre in Bredbury?',

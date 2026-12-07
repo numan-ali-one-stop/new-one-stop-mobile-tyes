@@ -346,7 +346,7 @@ export default function MossleyPage() {
             },
             {
               q: 'What areas around Mossley do you cover?',
-              a: 'Yes. We cover Mossley and the surrounding OL5 postcode area, along with Stamford Street, Micklehurst and the routes connecting to Stalybridge and Saddleworth.',
+              a: 'We cover Mossley and the surrounding OL5 postcode area, along with Stamford Street, Micklehurst and the routes connecting to Stalybridge and Saddleworth.',
             },
             {
               q: 'Can you repair a puncture instead of replacing my tyre in Mossley?',

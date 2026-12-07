@@ -346,7 +346,7 @@ export default function AstleyPage() {
             },
             {
               q: 'What areas around Astley do you cover?',
-              a: 'Yes. We cover Astley and the surrounding M29 postcode area, along with Higher Green, Leigh Road and the routes connecting to Tyldesley and Leigh.',
+              a: 'We cover Astley and the surrounding M29 postcode area, along with Higher Green, Leigh Road and the routes connecting to Tyldesley and Leigh.',
             },
             {
               q: 'Can you repair a puncture instead of replacing my tyre in Astley?',

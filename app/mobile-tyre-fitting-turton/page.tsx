@@ -346,7 +346,7 @@ export default function TurtonPage() {
             },
             {
               q: 'What areas around Turton do you cover?',
-              a: 'Yes. We cover Turton and the surrounding BL7 postcode area, along with Chapeltown Road, Edgworth and Entwistle, and the routes connecting to Bromley Cross and Egerton.',
+              a: 'We cover Turton and the surrounding BL7 postcode area, along with Chapeltown Road, Edgworth and Entwistle, and the routes connecting to Bromley Cross and Egerton.',
             },
             {
               q: 'Can you repair a puncture instead of replacing my tyre in Turton?',

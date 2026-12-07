@@ -346,7 +346,7 @@ export default function TongeMoorPage() {
             },
             {
               q: 'What areas around Tonge Moor do you cover?',
-              a: 'Yes. We cover Tonge Moor and the surrounding BL2 postcode area, along with Tonge Moor Road and the routes connecting to Bolton town centre and Breightmet.',
+              a: 'We cover Tonge Moor and the surrounding BL2 postcode area, along with Tonge Moor Road and the routes connecting to Bolton town centre and Breightmet.',
             },
             {
               q: 'Can you repair a puncture instead of replacing my tyre in Tonge Moor?',

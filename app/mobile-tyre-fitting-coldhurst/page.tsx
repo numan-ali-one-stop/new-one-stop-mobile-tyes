@@ -2,6 +2,7 @@ import Image from 'next/image'
 import BrandCarousel from '@/components/BrandCarousel'
 import WhyChooseUs from '@/components/WhyChooseUs'
 import CityFaq from '@/components/CityFaq'
+import CityServiceGuide from '@/components/CityServiceGuide'
 import NearbyAreas from '@/components/NearbyAreas'
 import ServiceAreasMap from '@/components/ServiceAreasMap'
 import ReviewsCarousel from '@/components/ReviewsCarousel'
@@ -21,7 +22,8 @@ const _serviceSchema = serviceSchema({
   slug: 'mobile-tyre-fitting-coldhurst',
   name: 'Mobile Tyre Fitting in Coldhurst',
   serviceType: 'Mobile Tyre Fitting',
-  areaServed: { '@type': 'City', name: 'Coldhurst' },
+  areaServed: { '@type': 'Place', name: 'Coldhurst', containedInPlace: { '@type': 'City', name: 'Oldham' } },
+  description: "Flat tyre or puncture in Coldhurst, Oldham? 24/7 mobile tyre fitting & repair at home, work or roadside — usually with you in 20–30 mins. Call 07759 708 646.",
 })
 
 export const metadata = buildMetadata({
@@ -130,7 +132,7 @@ export default function ColdhurstPage() {
                 24/7 Mobile Tyre Fitting &amp; Emergency Tyre Repair In Coldhurst
               </h2>
               <p className="text-slate-600 max-w-2xl mx-auto text-base">
-                Mobile tyre fitting, emergency tyre replacement and puncture repair across Coldhurst. We come to your home, workplace or roadside location 24/7 with fast response times and professional service.
+                Tyre fitting and puncture repair in Coldhurst, including at the Royal Oldham Hospital and on the streets off Rochdale Road.
               </p>
             </div>
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6">
@@ -273,10 +275,7 @@ export default function ColdhurstPage() {
                 Expert Mobile Tyre Fitting Service Across Coldhurst
               </h2>
               <p className="text-slate-600 mb-6 sm:mb-8 leading-relaxed text-base sm:text-lg">
-                One Stop Mobile Tyres 24/7 provides day-and-night mobile tyre fitting in Coldhurst, the inner Oldham district just north of the town centre around Rochdale Road and Honeywell Lane.
-                Our mobile tyre experts come directly to your home, workplace or roadside location anywhere in Coldhurst and neighbouring Westwood and Derker.
-                We supply and fit premium and budget tyres, carry out mobile puncture repairs where safe and suitable, and provide emergency tyre replacement services throughout Coldhurst.
-                If you&apos;re searching for mobile tyre fitting near me in Coldhurst, our fast response team is available day and night.
+                Coldhurst is home to the Royal Oldham Hospital, and many of our callouts here are to staff and visitors who come back to the car park to find a flat. Shift workers often need help at night, which is why we take calls 24 hours a day. We repair the tyre where it is safe to, or fit a replacement, right where the car is parked. On the residential streets off Rochdale Road and Honeywell Lane we work at the kerb or on a drive.
               </p>
               <ul className="space-y-4 sm:space-y-5 text-left">
                 <FeatureItem
@@ -299,6 +298,35 @@ export default function ColdhurstPage() {
           </div>
         </section>
 
+        {/* ── 4b. COLDHURST SERVICE GUIDE (unique local content) ─── */}
+        <CityServiceGuide
+          eyebrow="Coldhurst Mobile Tyre Services"
+          heading="Mobile Tyre Fitting in Coldhurst, North of Oldham Town Centre"
+          intro="Coldhurst sits just north of Oldham town centre, around Rochdale Road and Honeywell Lane, close to the Royal Oldham Hospital."
+          sections={[
+            {
+              title: "Royal Oldham Hospital car parks",
+              body: "If you come back to a flat after a hospital shift or appointment at the Royal Oldham, tell us which car park and roughly where the car is. We can repair or replace the tyre there, as long as there is safe room beside it.",
+              link: { href: "/emergency-mobile-tyre-fitting", label: "Emergency tyre fitting" },
+            },
+            {
+              title: "Rochdale Road and Honeywell Lane",
+              body: "The A671 Rochdale Road is too busy for roadside work. If you get a flat on it, turn into a side street off Honeywell Lane and call us from there.",
+              link: { href: "/home-tyre-fitting", label: "Home tyre fitting" },
+            },
+            {
+              title: "Night shifts and early starts",
+              body: "We take calls 24 hours a day, which helps hospital staff and shift workers who find a flat at 3am or before an early start. Our typical response across Oldham is 20–30 minutes.",
+              link: { href: "/mobile-tyre-fitting-oldham", label: "Mobile tyre fitting Oldham" },
+            },
+            {
+              title: "Lost the locking nut key?",
+              body: "If the locking wheel nut key is missing, we can remove the locking nuts and fit standard ones, so the tyre change can go ahead on the same visit.",
+              link: { href: "/locking-nut-removal", label: "Locking wheel nut removal" },
+            },
+          ]}
+        />
+
         {/* ── 5. WHY COLDHURST DRIVERS CHOOSE US ────────────── */}
         <WhyChooseUs city="Coldhurst" image="/images/tyres-fitting-anywhere.webp" />
 
@@ -317,6 +345,7 @@ export default function ColdhurstPage() {
         {/* ── 7. FAQ ────────────────────────────────────────── */}
         <CityFaq
           canonical="https://onestoptyres247.co.uk/mobile-tyre-fitting-coldhurst"
+          parentCrumb={{ name: 'Mobile Tyre Fitting Oldham', item: 'https://onestoptyres247.co.uk/mobile-tyre-fitting-oldham' }}
           city="Coldhurst"
           faqs={[
             {
@@ -325,7 +354,7 @@ export default function ColdhurstPage() {
             },
             {
               q: 'What areas around Coldhurst do you cover?',
-              a: 'Yes. We cover Coldhurst and the neighbouring Westwood and Derker areas, along with the Rochdale Road route into Oldham town centre.',
+              a: 'We cover Coldhurst and the neighbouring Westwood and Derker areas, along with the Rochdale Road route into Oldham town centre.',
             },
             {
               q: 'Can you repair a puncture instead of replacing my tyre in Coldhurst?',
@@ -334,6 +363,30 @@ export default function ColdhurstPage() {
             {
               q: 'Can you fit tyres on the streets around Honeywell Lane?',
               a: 'Yes. We regularly work on the residential streets off Rochdale Road and Honeywell Lane, away from the main road traffic.',
+            },
+            {
+              q: "Can you fit a tyre at the Royal Oldham Hospital?",
+              a: "Yes, as long as there is safe room beside the car. Tell us which car park you are in and roughly where.",
+            },
+            {
+              q: "Do you come out at night in Coldhurst?",
+              a: "Yes. We take calls 24 hours a day, so a flat after a late or night shift does not have to wait until the morning.",
+            },
+            {
+              q: "Do you cover Westwood, Derker and Royton?",
+              a: "Yes. Alongside Coldhurst we cover Westwood, Derker, Royton and Oldham town centre.",
+            },
+            {
+              q: "How quickly can you get to Coldhurst?",
+              a: "Coldhurst is close to our Oldham base, and our typical response across Oldham is 20–30 minutes. We will confirm your arrival time when you call.",
+            },
+            {
+              q: "Can you repair the tyre instead of replacing it?",
+              a: "Often, yes. If the damage is in the central part of the tread and the tyre has not been run flat, we can repair it to BS AU 159.",
+            },
+            {
+              q: "How long does mobile tyre fitting take in Coldhurst?",
+              a: "Once our fitter is with you, one tyre usually takes well under an hour, including balancing.",
             },
           ]}
         />

@@ -346,7 +346,7 @@ export default function StalyhillPage() {
             },
             {
               q: 'What areas around Stalyhill do you cover?',
-              a: 'Yes. We cover Stalyhill and the surrounding SK15 postcode area, along with Stalyhill Drive and the routes connecting to Stalybridge and Millbrook.',
+              a: 'We cover Stalyhill and the surrounding SK15 postcode area, along with Stalyhill Drive and the routes connecting to Stalybridge and Millbrook.',
             },
             {
               q: 'Can you repair a puncture instead of replacing my tyre in Stalyhill?',

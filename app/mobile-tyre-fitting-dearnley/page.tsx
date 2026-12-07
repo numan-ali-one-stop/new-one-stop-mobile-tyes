@@ -346,7 +346,7 @@ export default function DearnleyPage() {
             },
             {
               q: 'What areas around Dearnley do you cover?',
-              a: 'Yes. We cover Dearnley and the surrounding OL15 postcode area, along with Rochdale Road and the routes connecting to Littleborough and Summit.',
+              a: 'We cover Dearnley and the surrounding OL15 postcode area, along with Rochdale Road and the routes connecting to Littleborough and Summit.',
             },
             {
               q: 'Can you repair a puncture instead of replacing my tyre in Dearnley?',

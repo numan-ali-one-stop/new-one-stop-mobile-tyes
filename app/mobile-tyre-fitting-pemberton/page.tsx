@@ -346,7 +346,7 @@ export default function PembertonPage() {
             },
             {
               q: 'What areas around Pemberton do you cover?',
-              a: 'Yes. We cover Pemberton and the surrounding WN5 postcode area, along with Ormskirk Road and the routes connecting to Orrell and Winstanley.',
+              a: 'We cover Pemberton and the surrounding WN5 postcode area, along with Ormskirk Road and the routes connecting to Orrell and Winstanley.',
             },
             {
               q: 'Can you repair a puncture instead of replacing my tyre in Pemberton?',

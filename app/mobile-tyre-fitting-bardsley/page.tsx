@@ -2,6 +2,7 @@ import Image from 'next/image'
 import BrandCarousel from '@/components/BrandCarousel'
 import WhyChooseUs from '@/components/WhyChooseUs'
 import CityFaq from '@/components/CityFaq'
+import CityServiceGuide from '@/components/CityServiceGuide'
 import NearbyAreas from '@/components/NearbyAreas'
 import ServiceAreasMap from '@/components/ServiceAreasMap'
 import ReviewsCarousel from '@/components/ReviewsCarousel'
@@ -21,7 +22,8 @@ const _serviceSchema = serviceSchema({
   slug: 'mobile-tyre-fitting-bardsley',
   name: 'Mobile Tyre Fitting in Bardsley',
   serviceType: 'Mobile Tyre Fitting',
-  areaServed: { '@type': 'City', name: 'Bardsley' },
+  areaServed: { '@type': 'Place', name: 'Bardsley', containedInPlace: { '@type': 'City', name: 'Oldham' } },
+  description: "Flat tyre or puncture in Bardsley, Oldham? 24/7 mobile tyre fitting & repair at home, work or roadside — usually with you in 20–30 mins. Call 07759 708 646.",
 })
 
 export const metadata = buildMetadata({
@@ -130,7 +132,7 @@ export default function BardsleyPage() {
                 24/7 Mobile Tyre Fitting &amp; Emergency Tyre Repair In Bardsley
               </h2>
               <p className="text-slate-600 max-w-2xl mx-auto text-base">
-                Mobile tyre fitting, emergency tyre replacement and puncture repair across Bardsley. We come to your home, workplace or roadside location 24/7 with fast response times and professional service.
+                Tyre fitting and puncture repair in Bardsley and Bardsley Vale, on the A627 between Oldham and Ashton-under-Lyne.
               </p>
             </div>
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6">
@@ -273,10 +275,7 @@ export default function BardsleyPage() {
                 Expert Mobile Tyre Fitting Service Across Bardsley
               </h2>
               <p className="text-slate-600 mb-6 sm:mb-8 leading-relaxed text-base sm:text-lg">
-                One Stop Mobile Tyres 24/7 provides day-and-night mobile tyre fitting in Bardsley, the village on the eastern edge of Oldham towards Ashton-under-Lyne, around Ashton Road and Bardsley Vale.
-                Our mobile tyre experts come directly to your home, workplace or roadside location anywhere in Bardsley and neighbouring Hathershaw and Limeside.
-                We supply and fit premium and budget tyres, carry out mobile puncture repairs where safe and suitable, and provide emergency tyre replacement services throughout Bardsley.
-                If you&apos;re searching for mobile tyre fitting near me in Bardsley, our fast response team is available day and night.
+                Bardsley is the village on the southern edge of Oldham, on the road to Ashton-under-Lyne. We fit tyres at homes around Bardsley Vale and meet drivers from the A627 on the village side streets, never on the main road. We fit car, van, run-flat and electric car tyres, and our technicians can free seized wheel nuts on older cars. Because we also cover Ashton and the rest of Tameside, Bardsley sits right in the middle of our patch.
               </p>
               <ul className="space-y-4 sm:space-y-5 text-left">
                 <FeatureItem
@@ -299,6 +298,35 @@ export default function BardsleyPage() {
           </div>
         </section>
 
+        {/* ── 4b. BARDSLEY SERVICE GUIDE (unique local content) ─── */}
+        <CityServiceGuide
+          eyebrow="Bardsley Mobile Tyre Services"
+          heading="Mobile Tyre Fitting in Bardsley, Towards Ashton-under-Lyne"
+          intro="Bardsley is the village on the southern edge of Oldham, around Ashton Road and Bardsley Vale, on the way to Ashton-under-Lyne."
+          sections={[
+            {
+              title: "On the A627 towards Ashton",
+              body: "The A627 Ashton Road is too busy to work on. If you get a flat between Oldham and Ashton, turn into one of the village side streets in Bardsley and call us from there.",
+              link: { href: "/emergency-mobile-tyre-fitting", label: "Emergency tyre fitting" },
+            },
+            {
+              title: "At home in Bardsley Vale",
+              body: "Around Bardsley Vale there is usually room on a driveway or at the kerb. We fit and balance the tyre where the car is parked, so you do not need to go to a garage.",
+              link: { href: "/home-tyre-fitting", label: "Home tyre fitting" },
+            },
+            {
+              title: "Repair or replace",
+              body: "If the damage is in the central part of the tread and the tyre has not been driven flat, we can usually repair it to BS AU 159. If not, we bring a new tyre in your size.",
+              link: { href: "/mobile-tyre-repair", label: "Mobile tyre repair" },
+            },
+            {
+              title: "Covered from Oldham",
+              body: "Bardsley is a short drive from our Oldham base. Our typical response across Oldham is 20–30 minutes, and we also cover Ashton-under-Lyne and the rest of Tameside.",
+              link: { href: "/mobile-tyre-fitting-oldham", label: "Mobile tyre fitting Oldham" },
+            },
+          ]}
+        />
+
         {/* ── 5. WHY COLDHURST DRIVERS CHOOSE US ────────────── */}
         <WhyChooseUs city="Bardsley" image="/images/tyres-fitting-anywhere.webp" />
 
@@ -317,6 +345,7 @@ export default function BardsleyPage() {
         {/* ── 7. FAQ ────────────────────────────────────────── */}
         <CityFaq
           canonical="https://onestoptyres247.co.uk/mobile-tyre-fitting-bardsley"
+          parentCrumb={{ name: 'Mobile Tyre Fitting Oldham', item: 'https://onestoptyres247.co.uk/mobile-tyre-fitting-oldham' }}
           city="Bardsley"
           faqs={[
             {
@@ -325,7 +354,7 @@ export default function BardsleyPage() {
             },
             {
               q: 'What areas around Bardsley do you cover?',
-              a: 'Yes. We cover Bardsley and the neighbouring Hathershaw and Limeside areas, along with the Ashton Road route towards Ashton-under-Lyne.',
+              a: 'We cover Bardsley and the neighbouring Hathershaw and Limeside areas, along with the Ashton Road route towards Ashton-under-Lyne.',
             },
             {
               q: 'Can you repair a puncture instead of replacing my tyre in Bardsley?',
@@ -334,6 +363,30 @@ export default function BardsleyPage() {
             {
               q: 'Can you fit tyres on the village streets around Bardsley Vale?',
               a: 'Yes. We regularly work on the residential streets off Ashton Road and Bardsley Vale, away from the main road traffic.',
+            },
+            {
+              q: "How quickly can you reach Bardsley?",
+              a: "Bardsley is a short drive from our Oldham base, and our typical response across Oldham is 20–30 minutes. We will confirm your time when you call.",
+            },
+            {
+              q: "Do you cover Hathershaw, Fitton Hill and Ashton?",
+              a: "Yes. Alongside Bardsley we cover Hathershaw, Fitton Hill, Limeside and Ashton-under-Lyne.",
+            },
+            {
+              q: "Can you fit a tyre on Ashton Road?",
+              a: "Not on the main road itself. Turn into a side street in the village and we will come to you there.",
+            },
+            {
+              q: "Do you fit van tyres?",
+              a: "Yes. We fit van tyres as well as car, run-flat and electric car tyres. Tell us your tyre size so we bring the right one.",
+            },
+            {
+              q: "What if my wheel nuts are seized?",
+              a: "Our fitters carry the tools to free seized wheel nuts safely. It can add a little time to the job, and we will tell you if it does.",
+            },
+            {
+              q: "How long does mobile tyre fitting take in Bardsley?",
+              a: "Once our fitter arrives, one tyre usually takes well under an hour, balancing included.",
             },
           ]}
         />

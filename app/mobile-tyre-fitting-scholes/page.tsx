@@ -346,7 +346,7 @@ export default function ScholesPage() {
             },
             {
               q: 'What areas around Scholes do you cover?',
-              a: 'Yes. We cover Scholes and the surrounding WN1 postcode area, along with the routes connecting to Wigan town centre and Poolstock.',
+              a: 'We cover Scholes and the surrounding WN1 postcode area, along with the routes connecting to Wigan town centre and Poolstock.',
             },
             {
               q: 'Can you repair a puncture instead of replacing my tyre in Scholes?',

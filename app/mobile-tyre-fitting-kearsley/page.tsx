@@ -346,7 +346,7 @@ export default function KearsleyPage() {
             },
             {
               q: 'What areas around Kearsley do you cover?',
-              a: 'Yes. We cover Kearsley and the surrounding BL4 postcode area, along with Stoneclough Road, Market Street and the routes connecting to Farnworth and Little Lever.',
+              a: 'We cover Kearsley and the surrounding BL4 postcode area, along with Stoneclough Road, Market Street and the routes connecting to Farnworth and Little Lever.',
             },
             {
               q: 'Can you repair a puncture instead of replacing my tyre in Kearsley?',

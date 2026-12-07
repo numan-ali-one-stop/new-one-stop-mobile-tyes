@@ -346,7 +346,7 @@ export default function ReddishPage() {
             },
             {
               q: 'What areas around Reddish do you cover?',
-              a: 'Yes. We cover Reddish and the surrounding SK5 postcode area, along with Gorton Road, Reddish Vale and the routes connecting to Denton and South Reddish.',
+              a: 'We cover Reddish and the surrounding SK5 postcode area, along with Gorton Road, Reddish Vale and the routes connecting to Denton and South Reddish.',
             },
             {
               q: 'Can you repair a puncture instead of replacing my tyre in Reddish?',

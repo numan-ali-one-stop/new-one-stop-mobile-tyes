@@ -346,7 +346,7 @@ export default function HeatonMerseyPage() {
             },
             {
               q: 'What areas around Heaton Mersey do you cover?',
-              a: 'Yes. We cover Heaton Mersey and the surrounding SK4 postcode area, along with Didsbury Road, Vale Road and the routes connecting to Burnage and Cheadle Heath.',
+              a: 'We cover Heaton Mersey and the surrounding SK4 postcode area, along with Didsbury Road, Vale Road and the routes connecting to Burnage and Cheadle Heath.',
             },
             {
               q: 'Can you repair a puncture instead of replacing my tyre in Heaton Mersey?',

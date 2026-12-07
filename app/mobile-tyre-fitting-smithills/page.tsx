@@ -346,7 +346,7 @@ export default function SmithillsPage() {
             },
             {
               q: 'What areas around Smithills do you cover?',
-              a: 'Yes. We cover Smithills and the surrounding BL1 postcode area, along with Smithills Dean Road, Smithills Hall and the routes connecting to Halliwell and Astley Bridge.',
+              a: 'We cover Smithills and the surrounding BL1 postcode area, along with Smithills Dean Road, Smithills Hall and the routes connecting to Halliwell and Astley Bridge.',
             },
             {
               q: 'Can you repair a puncture instead of replacing my tyre in Smithills?',

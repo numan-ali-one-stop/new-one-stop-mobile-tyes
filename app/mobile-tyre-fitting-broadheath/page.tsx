@@ -346,7 +346,7 @@ export default function BroadheathPage() {
             },
             {
               q: 'What areas around Broadheath do you cover?',
-              a: 'Yes. We cover Broadheath and the surrounding WA14 postcode area, along with Atlantic Street and the routes connecting to Altrincham and Sale.',
+              a: 'We cover Broadheath and the surrounding WA14 postcode area, along with Atlantic Street and the routes connecting to Altrincham and Sale.',
             },
             {
               q: 'Can you repair a puncture instead of replacing my tyre in Broadheath?',

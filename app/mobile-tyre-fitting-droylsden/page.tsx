@@ -346,7 +346,7 @@ export default function DroylsdenPage() {
             },
             {
               q: 'What areas around Droylsden do you cover?',
-              a: 'Yes. We cover Droylsden and the surrounding M43 postcode area, along with Market Street, the Ashton Canal and the routes connecting to Audenshaw and Clayton.',
+              a: 'We cover Droylsden and the surrounding M43 postcode area, along with Market Street, the Ashton Canal and the routes connecting to Audenshaw and Clayton.',
             },
             {
               q: 'Can you repair a puncture instead of replacing my tyre in Droylsden?',

@@ -346,7 +346,7 @@ export default function BrinningtonPage() {
             },
             {
               q: 'What areas around Brinnington do you cover?',
-              a: 'Yes. We cover Brinnington and the surrounding SK5 postcode area, along with Brinnington Road and the routes connecting to Reddish and Stockport town centre.',
+              a: 'We cover Brinnington and the surrounding SK5 postcode area, along with Brinnington Road and the routes connecting to Reddish and Stockport town centre.',
             },
             {
               q: 'Can you repair a puncture instead of replacing my tyre in Brinnington?',

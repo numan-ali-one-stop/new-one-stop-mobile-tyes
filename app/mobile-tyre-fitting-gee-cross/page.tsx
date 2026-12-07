@@ -346,7 +346,7 @@ export default function GeeCrossPage() {
             },
             {
               q: 'What areas around Gee Cross do you cover?',
-              a: 'Yes. We cover Gee Cross and the surrounding SK14 postcode area, along with Werneth Low Road and the routes connecting to Hyde and Godley.',
+              a: 'We cover Gee Cross and the surrounding SK14 postcode area, along with Werneth Low Road and the routes connecting to Hyde and Godley.',
             },
             {
               q: 'Can you repair a puncture instead of replacing my tyre in Gee Cross?',

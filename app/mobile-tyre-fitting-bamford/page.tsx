@@ -346,7 +346,7 @@ export default function BamfordPage() {
             },
             {
               q: 'What areas around Bamford do you cover?',
-              a: 'Yes. We cover Bamford and the surrounding OL11 postcode area, along with Bury Road and the routes connecting to Norden and Rochdale town centre.',
+              a: 'We cover Bamford and the surrounding OL11 postcode area, along with Bury Road and the routes connecting to Norden and Rochdale town centre.',
             },
             {
               q: 'Can you repair a puncture instead of replacing my tyre in Bamford?',

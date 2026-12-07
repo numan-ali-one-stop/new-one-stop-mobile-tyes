@@ -346,7 +346,7 @@ export default function CarringtonPage() {
             },
             {
               q: 'What areas around Carrington do you cover?',
-              a: 'Yes. We cover Carrington and the surrounding M31 postcode area, along with Manchester Road and the routes connecting to Partington and Sale.',
+              a: 'We cover Carrington and the surrounding M31 postcode area, along with Manchester Road and the routes connecting to Partington and Sale.',
             },
             {
               q: 'Can you repair a puncture instead of replacing my tyre in Carrington?',

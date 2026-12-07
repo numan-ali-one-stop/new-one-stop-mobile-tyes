@@ -346,7 +346,7 @@ export default function EdgeleyPage() {
             },
             {
               q: 'What areas around Edgeley do you cover?',
-              a: 'Yes. We cover Edgeley and the surrounding SK3 postcode area, along with Castle Street and the routes connecting to Stockport town centre and Cheadle Heath.',
+              a: 'We cover Edgeley and the surrounding SK3 postcode area, along with Castle Street and the routes connecting to Stockport town centre and Cheadle Heath.',
             },
             {
               q: 'Can you repair a puncture instead of replacing my tyre in Edgeley?',

@@ -346,7 +346,7 @@ export default function LostockPage() {
             },
             {
               q: 'What areas around Lostock do you cover?',
-              a: 'Yes. We cover Lostock and the surrounding BL6 postcode area, along with Chorley New Road and the routes connecting to Horwich and Middlebrook.',
+              a: 'We cover Lostock and the surrounding BL6 postcode area, along with Chorley New Road and the routes connecting to Horwich and Middlebrook.',
             },
             {
               q: 'Can you repair a puncture instead of replacing my tyre in Lostock?',

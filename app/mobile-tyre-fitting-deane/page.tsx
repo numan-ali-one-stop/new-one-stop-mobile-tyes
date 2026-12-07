@@ -346,7 +346,7 @@ export default function DeanePage() {
             },
             {
               q: 'What areas around Deane do you cover?',
-              a: 'Yes. We cover Deane and the surrounding BL3 postcode area, along with Deane Road, Deane Church Lane and the routes connecting to Great Lever and Bolton town centre.',
+              a: 'We cover Deane and the surrounding BL3 postcode area, along with Deane Road, Deane Church Lane and the routes connecting to Great Lever and Bolton town centre.',
             },
             {
               q: 'Can you repair a puncture instead of replacing my tyre in Deane?',

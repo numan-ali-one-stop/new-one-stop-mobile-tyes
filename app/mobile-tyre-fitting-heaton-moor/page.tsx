@@ -346,7 +346,7 @@ export default function HeatonMoorPage() {
             },
             {
               q: 'What areas around Heaton Moor do you cover?',
-              a: 'Yes. We cover Heaton Moor and the surrounding SK4 postcode area, along with Heaton Moor Road, Green Lane and the routes connecting to Heaton Chapel and Didsbury.',
+              a: 'We cover Heaton Moor and the surrounding SK4 postcode area, along with Heaton Moor Road, Green Lane and the routes connecting to Heaton Chapel and Didsbury.',
             },
             {
               q: 'Can you repair a puncture instead of replacing my tyre in Heaton Moor?',

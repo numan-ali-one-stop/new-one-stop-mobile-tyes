@@ -346,7 +346,7 @@ export default function CadisheadPage() {
             },
             {
               q: 'What areas around Cadishead do you cover?',
-              a: 'Yes. We cover Cadishead and the surrounding M44 postcode area, along with Liverpool Road, Cadishead Way and the routes connecting to Irlam and Partington.',
+              a: 'We cover Cadishead and the surrounding M44 postcode area, along with Liverpool Road, Cadishead Way and the routes connecting to Irlam and Partington.',
             },
             {
               q: 'Can you repair a puncture instead of replacing my tyre in Cadishead?',

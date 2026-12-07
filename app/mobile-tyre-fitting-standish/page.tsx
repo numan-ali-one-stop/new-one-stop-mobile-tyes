@@ -346,7 +346,7 @@ export default function StandishPage() {
             },
             {
               q: 'What areas around Standish do you cover?',
-              a: 'Yes. We cover Standish and the surrounding WN1 and WN6 postcode areas, along with Market Place, Shevington and the routes connecting to Aspull and Coppull.',
+              a: 'We cover Standish and the surrounding WN1 and WN6 postcode areas, along with Market Place, Shevington and the routes connecting to Aspull and Coppull.',
             },
             {
               q: 'Can you repair a puncture instead of replacing my tyre in Standish?',

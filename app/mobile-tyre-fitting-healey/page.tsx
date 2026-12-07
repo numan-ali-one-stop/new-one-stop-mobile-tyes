@@ -346,7 +346,7 @@ export default function HealeyPage() {
             },
             {
               q: 'What areas around Healey do you cover?',
-              a: 'Yes. We cover Healey and the surrounding OL12 postcode area, along with Edenfield Road and the routes connecting to Shawclough and Rochdale town centre.',
+              a: 'We cover Healey and the surrounding OL12 postcode area, along with Edenfield Road and the routes connecting to Shawclough and Rochdale town centre.',
             },
             {
               q: 'Can you repair a puncture instead of replacing my tyre in Healey?',

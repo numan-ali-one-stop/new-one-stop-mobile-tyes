@@ -346,7 +346,7 @@ export default function BaguleyPage() {
             },
             {
               q: 'What areas around Baguley do you cover?',
-              a: 'Yes. We cover Baguley and the surrounding M23 postcode area, along with Brownley Road and the routes connecting to Wythenshawe and Sale.',
+              a: 'We cover Baguley and the surrounding M23 postcode area, along with Brownley Road and the routes connecting to Wythenshawe and Sale.',
             },
             {
               q: 'Can you repair a puncture instead of replacing my tyre in Baguley?',

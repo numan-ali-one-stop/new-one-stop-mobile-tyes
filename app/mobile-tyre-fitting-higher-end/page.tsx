@@ -346,7 +346,7 @@ export default function HigherEndPage() {
             },
             {
               q: 'What areas around Higher End do you cover?',
-              a: 'Yes. We cover Higher End and the surrounding WN5 postcode area, along with Up Holland Road and the routes connecting to Orrell and Up Holland.',
+              a: 'We cover Higher End and the surrounding WN5 postcode area, along with Up Holland Road and the routes connecting to Orrell and Up Holland.',
             },
             {
               q: 'Can you repair a puncture instead of replacing my tyre in Higher End?',

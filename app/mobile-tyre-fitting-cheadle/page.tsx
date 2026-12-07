@@ -346,7 +346,7 @@ export default function CheadlePage() {
             },
             {
               q: 'What areas around Cheadle do you cover?',
-              a: 'Yes. We cover Cheadle and the surrounding SK8 postcode area, along with Wilmslow Road, Cheadle Village and the routes connecting to Cheadle Hulme and Gatley.',
+              a: 'We cover Cheadle and the surrounding SK8 postcode area, along with Wilmslow Road, Cheadle Village and the routes connecting to Cheadle Hulme and Gatley.',
             },
             {
               q: 'Can you repair a puncture instead of replacing my tyre in Cheadle?',

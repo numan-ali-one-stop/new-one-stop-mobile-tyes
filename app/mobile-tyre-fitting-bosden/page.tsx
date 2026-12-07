@@ -346,7 +346,7 @@ export default function BosdenPage() {
             },
             {
               q: 'What areas around Bosden do you cover?',
-              a: 'Yes. We cover Bosden and the surrounding SK7 postcode area, along with Bosden Fold and the routes connecting to Hazel Grove and Bramhall.',
+              a: 'We cover Bosden and the surrounding SK7 postcode area, along with Bosden Fold and the routes connecting to Hazel Grove and Bramhall.',
             },
             {
               q: 'Can you repair a puncture instead of replacing my tyre in Bosden?',

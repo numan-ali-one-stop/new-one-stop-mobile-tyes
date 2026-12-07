@@ -346,7 +346,7 @@ export default function SouthTurtonPage() {
             },
             {
               q: 'What areas around South Turton do you cover?',
-              a: 'Yes. We cover South Turton and the surrounding BL7 postcode area, including Bromley Cross, Egerton and Dunscar, along with the routes connecting to Bolton town centre and Edgworth.',
+              a: 'We cover South Turton and the surrounding BL7 postcode area, including Bromley Cross, Egerton and Dunscar, along with the routes connecting to Bolton town centre and Edgworth.',
             },
             {
               q: 'Can you repair a puncture instead of replacing my tyre in South Turton?',

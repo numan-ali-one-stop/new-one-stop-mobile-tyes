@@ -2,6 +2,7 @@ import Image from 'next/image'
 import BrandCarousel from '@/components/BrandCarousel'
 import WhyChooseUs from '@/components/WhyChooseUs'
 import CityFaq from '@/components/CityFaq'
+import CityServiceGuide from '@/components/CityServiceGuide'
 import NearbyAreas from '@/components/NearbyAreas'
 import ServiceAreasMap from '@/components/ServiceAreasMap'
 import ReviewsCarousel from '@/components/ReviewsCarousel'
@@ -21,7 +22,8 @@ const _serviceSchema = serviceSchema({
   slug: 'mobile-tyre-fitting-failsworth-pole',
   name: 'Mobile Tyre Fitting in Failsworth Pole',
   serviceType: 'Mobile Tyre Fitting',
-  areaServed: { '@type': 'City', name: 'Failsworth Pole' },
+  areaServed: { '@type': 'Place', name: 'Failsworth Pole', containedInPlace: { '@type': 'City', name: 'Oldham' } },
+  description: "Flat tyre or puncture in Failsworth Pole? 24/7 mobile tyre fitting & repair at home, work or roadside — usually with you in 20–30 mins. Call 07759 708 646.",
 })
 
 export const metadata = buildMetadata({
@@ -151,7 +153,7 @@ export default function FailsworthPolePage() {
                 24/7 Mobile Tyre Fitting &amp; Emergency Tyre Repair In Failsworth Pole
               </h2>
               <p className="text-slate-600 max-w-2xl mx-auto text-base">
-                Mobile tyre fitting, emergency tyre replacement and puncture repair across Failsworth Pole. We come to your home, workplace or roadside location 24/7 with fast response times and professional service.
+                Tyre fitting and puncture repair for drivers, shoppers and residents around the Failsworth Pole clock tower on Oldham Road.
               </p>
             </div>
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6">
@@ -294,10 +296,7 @@ export default function FailsworthPolePage() {
                 Expert Mobile Tyre Fitting Service Across Failsworth Pole
               </h2>
               <p className="text-slate-600 mb-6 sm:mb-8 leading-relaxed text-base sm:text-lg">
-                One Stop Mobile Tyres 24/7 provides day-and-night mobile tyre fitting in Failsworth Pole, helping drivers get back on the road quickly when they experience a puncture, tyre blowout or damaged tyre.
-                Our mobile tyre experts come directly to your home, workplace or roadside location anywhere in Failsworth Pole and surrounding areas.
-                We supply and fit premium and budget tyres, carry out mobile puncture repairs where safe and suitable, and provide emergency tyre replacement services throughout Failsworth Pole.
-                If you&apos;re searching for mobile tyre fitting near me in Failsworth Pole, our fast response team is available day and night.
+                The stretch of the A62 around Failsworth Pole is one of the busiest in the area, and it is no place to change a tyre. We meet you in a side street, at home or in a nearby car park, fit the new tyre and balance it there. Because we are based just up the road in Oldham, we are usually with you quickly. Whether it is a nail picked up on Oldham Road or a tyre that has worn below the legal limit, we will tell you the price before we set off.
               </p>
               <ul className="space-y-4 sm:space-y-5 text-left">
                 <FeatureItem
@@ -320,6 +319,35 @@ export default function FailsworthPolePage() {
           </div>
         </section>
 
+        {/* ── 4b. FAILSWORTH POLE SERVICE GUIDE (unique local content) ─── */}
+        <CityServiceGuide
+          eyebrow="Failsworth Pole Mobile Tyre Services"
+          heading="Mobile Tyre Fitting Around Failsworth Pole"
+          intro="The Failsworth Pole clock tower stands on the busy A62 Oldham Road between Manchester and Oldham. Here is how we help drivers, shoppers and residents around it."
+          sections={[
+            {
+              title: "Stopped on Oldham Road?",
+              body: "Oldham Road is too busy for us to work on safely. If you get a flat near the Pole, turn into Pole Lane, Ashton Road West or another side street, or pull into a car park, and then call us. We will meet you there.",
+              link: { href: "/emergency-mobile-tyre-fitting", label: "Emergency tyre fitting" },
+            },
+            {
+              title: "Shoppers and the retail car parks",
+              body: "If you come back to a flat after shopping near the Pole, tell us which car park you are in and roughly where. As long as there is safe room beside the wheel, we can repair or replace the tyre without moving the car.",
+              link: { href: "/mobile-tyre-repair", label: "Mobile tyre repair" },
+            },
+            {
+              title: "Homes in M35",
+              body: "Across the M35 streets around the Pole, we fit tyres on driveways and at the kerbside. On busier terraced streets, a quick text to say where the car is parked helps the fitter find you.",
+              link: { href: "/home-tyre-fitting", label: "Home tyre fitting" },
+            },
+            {
+              title: "Close to our Oldham base",
+              body: "Failsworth Pole is a short drive down the A62 from our Oldham base. Our typical response across the area is 20–30 minutes, depending on traffic on Oldham Road.",
+              link: { href: "/mobile-tyre-fitting-oldham", label: "Mobile tyre fitting Oldham" },
+            },
+          ]}
+        />
+
         {/* ── 5. WHY FAILSWORTH POLE DRIVERS CHOOSE US ──────────────── */}
         <WhyChooseUs city="Failsworth Pole" image="/images/tyres-fitting-anywhere.webp" />
 
@@ -338,6 +366,7 @@ export default function FailsworthPolePage() {
         {/* ── 7. FAQ ────────────────────────────────────────── */}
         <CityFaq
           canonical="https://onestoptyres247.co.uk/mobile-tyre-fitting-failsworth-pole"
+          parentCrumb={{ name: 'Mobile Tyre Fitting Oldham', item: 'https://onestoptyres247.co.uk/mobile-tyre-fitting-oldham' }}
           city="Failsworth Pole"
           faqs={[
             {
@@ -346,7 +375,7 @@ export default function FailsworthPolePage() {
             },
             {
               q: 'What areas around Failsworth Pole do you cover?',
-              a: 'Yes. We cover the Failsworth Pole area and the surrounding M35 postcode area, along with Oldham Road and the routes connecting to Failsworth and Hollinwood.',
+              a: 'We cover the Failsworth Pole area and the surrounding M35 postcode area, along with Oldham Road and the routes connecting to Failsworth and Hollinwood.',
             },
             {
               q: 'Can you repair a puncture instead of replacing my tyre near Failsworth Pole?',
@@ -355,6 +384,30 @@ export default function FailsworthPolePage() {
             {
               q: 'Can you fit tyres at my workplace near the Failsworth Pole monument or Oldham Road?',
               a: 'Yes. We regularly attend offices and business premises around the Failsworth Pole monument and Oldham Road, fitting your tyres while you work.',
+            },
+            {
+              q: "Can you fit a tyre on Oldham Road near Failsworth Pole?",
+              a: "Not on the main road itself, because it is too busy to work safely. Turn into a side street or a car park nearby and we will come to you there.",
+            },
+            {
+              q: "Do you cover Newton Heath, Droylsden and Hollinwood?",
+              a: "Yes. Alongside Failsworth and Failsworth Pole we cover Newton Heath, Droylsden, Hollinwood and the routes into Manchester and Oldham.",
+            },
+            {
+              q: "Can you come to me at the Metrolink stop?",
+              a: "If you are parked near Failsworth tram stop, tell us exactly where the car is. We need safe room beside the wheel and permission to work if it is a private car park.",
+            },
+            {
+              q: "Do you fix punctures, or only sell new tyres?",
+              a: "We repair punctures whenever it is safe. If the damage is in the central part of the tread and the tyre has not been driven flat, we can usually repair it to BS AU 159.",
+            },
+            {
+              q: "My tyre warning light is on after the change. What do I do?",
+              a: "Many modern cars need the tyre pressure monitoring system (TPMS) reset after a tyre change. We can reset it after fitting so the warning light clears.",
+            },
+            {
+              q: "How long does a mobile tyre change take near Failsworth Pole?",
+              a: "Once our fitter is with you, one tyre usually takes well under an hour, balancing included. Missing locking wheel nut keys can add time.",
             },
           ]}
         />

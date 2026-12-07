@@ -2,6 +2,7 @@ import Image from 'next/image'
 import BrandCarousel from '@/components/BrandCarousel'
 import WhyChooseUs from '@/components/WhyChooseUs'
 import CityFaq from '@/components/CityFaq'
+import CityServiceGuide from '@/components/CityServiceGuide'
 import NearbyAreas from '@/components/NearbyAreas'
 import ServiceAreasMap from '@/components/ServiceAreasMap'
 import ReviewsCarousel from '@/components/ReviewsCarousel'
@@ -21,7 +22,8 @@ const _serviceSchema = serviceSchema({
   slug: 'mobile-tyre-fitting-lydgate',
   name: 'Mobile Tyre Fitting in Lydgate',
   serviceType: 'Mobile Tyre Fitting',
-  areaServed: { '@type': 'City', name: 'Lydgate' },
+  areaServed: { '@type': 'Place', name: 'Lydgate', containedInPlace: { '@type': 'City', name: 'Oldham' } },
+  description: "Flat tyre or puncture in Lydgate? 24/7 mobile tyre fitting & repair at home, work or roadside — usually with you in 20–30 mins. Call 07759 708 646.",
 })
 
 export const metadata = buildMetadata({
@@ -151,7 +153,7 @@ export default function LydgatePage() {
                 24/7 Mobile Tyre Fitting &amp; Emergency Tyre Repair In Lydgate
               </h2>
               <p className="text-slate-600 max-w-2xl mx-auto text-base">
-                Mobile tyre fitting, emergency tyre replacement and puncture repair across Lydgate. We come to your home, workplace or roadside location 24/7 with fast response times and professional service.
+                Tyres fitted on driveways in Lydgate and Grotton, and roadside help on the A669 into Saddleworth and Stockport Road towards Mossley.
               </p>
             </div>
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6">
@@ -294,10 +296,7 @@ export default function LydgatePage() {
                 Expert Mobile Tyre Fitting Service Across Lydgate
               </h2>
               <p className="text-slate-600 mb-6 sm:mb-8 leading-relaxed text-base sm:text-lg">
-                One Stop Mobile Tyres 24/7 provides day-and-night mobile tyre fitting in Lydgate, helping drivers get back on the road quickly when they experience a puncture, tyre blowout or damaged tyre.
-                Our mobile tyre experts come directly to your home, workplace or roadside location anywhere in Lydgate and surrounding areas.
-                We supply and fit premium and budget tyres, carry out mobile puncture repairs where safe and suitable, and provide emergency tyre replacement services throughout Lydgate.
-                If you&apos;re searching for mobile tyre fitting near me in Lydgate, our fast response team is available day and night.
+                Lydgate and Grotton sit on the edge of Saddleworth, with plenty of homes that have driveways, which is the ideal place for a mobile tyre fitter to work. We also help drivers on the A669 and Stockport Road, meeting them in a side road or lay-by rather than on the carriageway. Seized wheel nuts and missing locking nut keys are common on older cars, and our technicians carry the tools to deal with both.
               </p>
               <ul className="space-y-4 sm:space-y-5 text-left">
                 <FeatureItem
@@ -320,6 +319,35 @@ export default function LydgatePage() {
           </div>
         </section>
 
+        {/* ── 4b. LYDGATE SERVICE GUIDE (unique local content) ─── */}
+        <CityServiceGuide
+          eyebrow="Lydgate Mobile Tyre Services"
+          heading="Mobile Tyre Services in Lydgate and Grotton"
+          intro="Lydgate and Grotton sit on the A669 where Oldham meets Saddleworth. Here is how we look after drivers on the main road and at home."
+          sections={[
+            {
+              title: "The A669 into Saddleworth",
+              body: "The A669 Oldham Road through Grotton and Lydgate is the main route into Saddleworth. If a tyre fails here, turn into Burnedge Lane or another side road if you can do so safely, then call us.",
+              link: { href: "/emergency-mobile-tyre-fitting", label: "Emergency tyre fitting" },
+            },
+            {
+              title: "Driveways in Lydgate and Grotton",
+              body: "Many homes here have driveways, which is the ideal place for us to work. We fit and balance the tyre on the drive, so you are not left driving on a space-saver.",
+              link: { href: "/home-tyre-fitting", label: "Home tyre fitting" },
+            },
+            {
+              title: "Stockport Road towards Mossley",
+              body: "If you are on Stockport Road heading down towards Mossley and Tameside, pull into a side road or lay-by if you get a puncture. Tell us roughly where you are and we will find you.",
+              link: { href: "/mobile-tyre-repair", label: "Mobile tyre repair" },
+            },
+            {
+              title: "Seized or locking wheel nuts",
+              body: "Wheel nuts that have not been touched for years can seize, and a missing locking nut key can stop a tyre change. We carry the tools to remove both safely.",
+              link: { href: "/locking-nut-removal", label: "Locking wheel nut removal" },
+            },
+          ]}
+        />
+
         {/* ── 5. WHY LYDGATE DRIVERS CHOOSE US ──────────────── */}
         <WhyChooseUs city="Lydgate" image="/images/tyres-fitting-anywhere.webp" />
 
@@ -338,6 +366,7 @@ export default function LydgatePage() {
         {/* ── 7. FAQ ────────────────────────────────────────── */}
         <CityFaq
           canonical="https://onestoptyres247.co.uk/mobile-tyre-fitting-lydgate"
+          parentCrumb={{ name: 'Mobile Tyre Fitting Oldham', item: 'https://onestoptyres247.co.uk/mobile-tyre-fitting-oldham' }}
           city="Lydgate"
           faqs={[
             {
@@ -346,7 +375,7 @@ export default function LydgatePage() {
             },
             {
               q: 'What areas around Lydgate do you cover?',
-              a: 'Yes. We cover Lydgate and the surrounding OL4 postcode area, along with the routes connecting to Springhead and Grotton.',
+              a: 'We cover Lydgate and the surrounding OL4 postcode area, along with the routes connecting to Springhead and Grotton.',
             },
             {
               q: 'Can you repair a puncture instead of replacing my tyre in Lydgate?',
@@ -355,6 +384,30 @@ export default function LydgatePage() {
             {
               q: 'Can you fit tyres at my workplace near Lydgate or Springhead?',
               a: 'Yes. We regularly attend offices and business premises around Lydgate and Springhead, fitting your tyres while you work.',
+            },
+            {
+              q: "Do you cover Lydgate and Grotton?",
+              a: "Yes. We cover Lydgate, Grotton, Springhead, Grasscroft and Lees, and the A669 into Saddleworth.",
+            },
+            {
+              q: "How quickly can you get to Lydgate?",
+              a: "Our technicians are based in Oldham, and our typical response across the borough is 20–30 minutes. We will confirm your arrival time when you call.",
+            },
+            {
+              q: "I have a flat on the A669. Should I keep driving?",
+              a: "No. Driving on a flat tyre damages it beyond repair and can damage the wheel. Turn into a side road as soon as it is safe, stop and call us.",
+            },
+            {
+              q: "Can I wait indoors while you fit the tyre?",
+              a: "If the car is on your drive, yes. We will need the locking wheel nut key first if your car has one, and we will knock when the job is done.",
+            },
+            {
+              q: "Do you fit van and electric car tyres?",
+              a: "Yes. We fit van tyres, run-flat tyres and tyres for electric and hybrid cars.",
+            },
+            {
+              q: "How long does mobile tyre fitting take in Lydgate?",
+              a: "Once our fitter arrives, one tyre usually takes well under an hour, balancing included.",
             },
           ]}
         />

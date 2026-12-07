@@ -346,7 +346,7 @@ export default function GreatMoorPage() {
             },
             {
               q: 'What areas around Great Moor do you cover?',
-              a: 'Yes. We cover Great Moor and the surrounding SK2 postcode area, along with Buxton Road and the routes connecting to Hazel Grove and Davenport.',
+              a: 'We cover Great Moor and the surrounding SK2 postcode area, along with Buxton Road and the routes connecting to Hazel Grove and Davenport.',
             },
             {
               q: 'Can you repair a puncture instead of replacing my tyre in Great Moor?',

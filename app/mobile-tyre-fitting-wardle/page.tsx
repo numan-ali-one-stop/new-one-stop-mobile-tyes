@@ -346,7 +346,7 @@ export default function WardlePage() {
             },
             {
               q: 'What areas around Wardle do you cover?',
-              a: 'Yes. We cover Wardle and the surrounding OL12 postcode area, along with Birch Road, Smallbridge and the routes connecting to Littleborough and Rochdale town centre.',
+              a: 'We cover Wardle and the surrounding OL12 postcode area, along with Birch Road, Smallbridge and the routes connecting to Littleborough and Rochdale town centre.',
             },
             {
               q: 'Can you repair a puncture instead of replacing my tyre in Wardle?',

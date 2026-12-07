@@ -346,7 +346,7 @@ export default function StalybridgePage() {
             },
             {
               q: 'What areas around Stalybridge do you cover?',
-              a: 'Yes. We cover Stalybridge and the surrounding SK15 postcode area, along with Trinity Street, Stalybridge Country Park and the routes connecting to Dukinfield and Mossley.',
+              a: 'We cover Stalybridge and the surrounding SK15 postcode area, along with Trinity Street, Stalybridge Country Park and the routes connecting to Dukinfield and Mossley.',
             },
             {
               q: 'Can you repair a puncture instead of replacing my tyre in Stalybridge?',

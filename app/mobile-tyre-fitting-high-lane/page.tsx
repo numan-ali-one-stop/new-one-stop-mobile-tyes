@@ -346,7 +346,7 @@ export default function HighLanePage() {
             },
             {
               q: 'What areas around High Lane do you cover?',
-              a: 'Yes. We cover High Lane and the surrounding SK6 postcode area, along with Buxton Road and the routes connecting to Hazel Grove and Marple.',
+              a: 'We cover High Lane and the surrounding SK6 postcode area, along with Buxton Road and the routes connecting to Hazel Grove and Marple.',
             },
             {
               q: 'Can you repair a puncture instead of replacing my tyre in High Lane?',

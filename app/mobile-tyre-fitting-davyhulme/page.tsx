@@ -346,7 +346,7 @@ export default function DavyhulmePage() {
             },
             {
               q: 'What areas around Davyhulme do you cover?',
-              a: 'Yes. We cover Davyhulme and the surrounding M41 postcode area, along with Davyhulme Road and the routes connecting to Urmston and Flixton.',
+              a: 'We cover Davyhulme and the surrounding M41 postcode area, along with Davyhulme Road and the routes connecting to Urmston and Flixton.',
             },
             {
               q: 'Can you repair a puncture instead of replacing my tyre in Davyhulme?',

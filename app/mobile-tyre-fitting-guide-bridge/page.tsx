@@ -346,7 +346,7 @@ export default function GuideBridgePage() {
             },
             {
               q: 'What areas around Guide Bridge do you cover?',
-              a: 'Yes. We cover Guide Bridge and the surrounding OL7 postcode area, along with Audenshaw Road and the routes connecting to Audenshaw and Ashton-under-Lyne.',
+              a: 'We cover Guide Bridge and the surrounding OL7 postcode area, along with Audenshaw Road and the routes connecting to Audenshaw and Ashton-under-Lyne.',
             },
             {
               q: 'Can you repair a puncture instead of replacing my tyre in Guide Bridge?',

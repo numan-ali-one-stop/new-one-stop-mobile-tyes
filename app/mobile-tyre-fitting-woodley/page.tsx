@@ -346,7 +346,7 @@ export default function WoodleyPage() {
             },
             {
               q: 'What areas around Woodley do you cover?',
-              a: 'Yes. We cover Woodley and the surrounding SK6 postcode area, along with Stockport Road and the routes connecting to Bredbury and Romiley.',
+              a: 'We cover Woodley and the surrounding SK6 postcode area, along with Stockport Road and the routes connecting to Bredbury and Romiley.',
             },
             {
               q: 'Can you repair a puncture instead of replacing my tyre in Woodley?',

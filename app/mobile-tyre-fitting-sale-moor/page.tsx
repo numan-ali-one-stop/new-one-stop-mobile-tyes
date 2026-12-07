@@ -346,7 +346,7 @@ export default function SaleMoorPage() {
             },
             {
               q: 'What areas around Sale Moor do you cover?',
-              a: 'Yes. We cover Sale Moor and the surrounding M33 postcode area, along with Northenden Road and the routes connecting to Sale and Ashton upon Mersey.',
+              a: 'We cover Sale Moor and the surrounding M33 postcode area, along with Northenden Road and the routes connecting to Sale and Ashton upon Mersey.',
             },
             {
               q: 'Can you repair a puncture instead of replacing my tyre in Sale Moor?',

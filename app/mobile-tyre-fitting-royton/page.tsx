@@ -21,8 +21,9 @@ const _serviceSchema = pageServiceSchema({
   slug: 'mobile-tyre-fitting-royton',
   alternateName: '24/7 Mobile Tyre Fitting Royton',
   areaServed: 'Royton, Greater Manchester',
+  containedIn: 'Oldham',
   description:
-    'Need mobile tyre fitting in Royton? Get 24/7 tyre fitting, emergency tyre replacement and puncture repair at home, work or roadside.',
+    "Flat tyre in Royton (OL2)? 24/7 mobile tyre fitting & puncture repair at home, work or roadside — typically 20–30 mins from our Oldham base. Call 07759 708 646.",
 })
 
 const _organizationSchema = pageOrganizationSchema('mobile-tyre-fitting-royton')
@@ -34,9 +35,9 @@ const _automotiveBusinessSchema = automotiveBusinessSchema({
 })
 
 export const metadata = buildMetadata({
-  title: 'Mobile Tyre Fitting Royton | 24/7 Tyre Replacement',
+  title: "Mobile Tyre Fitting Royton, Oldham | 24/7 Puncture Repair",
   description:
-    'Need mobile tyre fitting in Royton? Get 24/7 tyre fitting, emergency tyre replacement and puncture repair at home, work or roadside.',
+    "Flat tyre in Royton (OL2)? 24/7 mobile tyre fitting & puncture repair at home, work or roadside — typically 20–30 mins from our Oldham base. Call 07759 708 646.",
   path: '/mobile-tyre-fitting-royton',
 })
 
@@ -433,6 +434,7 @@ export default function RoytonPage() {
         {/* ── 10. FAQ ───────────────────────────────────────── */}
         <CityFaq
           canonical="https://onestoptyres247.co.uk/mobile-tyre-fitting-royton"
+          parentCrumb={{ name: 'Mobile Tyre Fitting Oldham', item: 'https://onestoptyres247.co.uk/mobile-tyre-fitting-oldham' }}
           city="Royton"
           faqs={[
             {

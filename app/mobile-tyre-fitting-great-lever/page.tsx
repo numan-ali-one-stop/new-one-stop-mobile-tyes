@@ -346,7 +346,7 @@ export default function GreatLeverPage() {
             },
             {
               q: 'What areas around Great Lever do you cover?',
-              a: 'Yes. We cover Great Lever and the surrounding BL3 postcode area, along with Deane Road, Rishton Lane and the routes connecting to Deane and Bolton town centre.',
+              a: 'We cover Great Lever and the surrounding BL3 postcode area, along with Deane Road, Rishton Lane and the routes connecting to Deane and Bolton town centre.',
             },
             {
               q: 'Can you repair a puncture instead of replacing my tyre in Great Lever?',

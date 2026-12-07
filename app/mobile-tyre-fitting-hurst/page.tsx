@@ -346,7 +346,7 @@ export default function HurstPage() {
             },
             {
               q: 'What areas around Hurst do you cover?',
-              a: 'Yes. We cover Hurst and the surrounding OL6 postcode area, along with Hurst Cross and the routes connecting to Ashton-under-Lyne and Hartshead.',
+              a: 'We cover Hurst and the surrounding OL6 postcode area, along with Hurst Cross and the routes connecting to Ashton-under-Lyne and Hartshead.',
             },
             {
               q: 'Can you repair a puncture instead of replacing my tyre in Hurst?',

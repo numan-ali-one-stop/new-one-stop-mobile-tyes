@@ -346,7 +346,7 @@ export default function DunhamMasseyPage() {
             },
             {
               q: 'What areas around Dunham Massey do you cover?',
-              a: 'Yes. We cover Dunham Massey and the surrounding WA14 postcode area, along with the routes connecting to Altrincham and Bowdon.',
+              a: 'We cover Dunham Massey and the surrounding WA14 postcode area, along with the routes connecting to Altrincham and Bowdon.',
             },
             {
               q: 'Can you repair a puncture instead of replacing my tyre in Dunham Massey?',

@@ -346,7 +346,7 @@ export default function WhitworthPage() {
             },
             {
               q: 'What areas around Whitworth do you cover?',
-              a: 'Yes. We cover Whitworth and the surrounding OL12 postcode area, along with Market Street and the routes connecting to Facit and Bacup.',
+              a: 'We cover Whitworth and the surrounding OL12 postcode area, along with Market Street and the routes connecting to Facit and Bacup.',
             },
             {
               q: 'Can you repair a puncture instead of replacing my tyre in Whitworth?',

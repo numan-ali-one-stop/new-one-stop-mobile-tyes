@@ -346,7 +346,7 @@ export default function AstleyBridgePage() {
             },
             {
               q: 'What areas around Astley Bridge do you cover?',
-              a: 'Yes. We cover Astley Bridge and the surrounding BL1 postcode area, along with Bury Road, Sweetloves Lane and the routes connecting to Bolton town centre and Bradshaw.',
+              a: 'We cover Astley Bridge and the surrounding BL1 postcode area, along with Bury Road, Sweetloves Lane and the routes connecting to Bolton town centre and Bradshaw.',
             },
             {
               q: 'Can you repair a puncture instead of replacing my tyre in Astley Bridge?',

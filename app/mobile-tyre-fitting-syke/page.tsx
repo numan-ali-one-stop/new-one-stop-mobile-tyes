@@ -346,7 +346,7 @@ export default function SykePage() {
             },
             {
               q: 'What areas around Syke do you cover?',
-              a: 'Yes. We cover Syke and the surrounding OL12 postcode area, along with Spotland and the routes connecting to Rochdale town centre and Healey.',
+              a: 'We cover Syke and the surrounding OL12 postcode area, along with Spotland and the routes connecting to Rochdale town centre and Healey.',
             },
             {
               q: 'Can you repair a puncture instead of replacing my tyre in Syke?',

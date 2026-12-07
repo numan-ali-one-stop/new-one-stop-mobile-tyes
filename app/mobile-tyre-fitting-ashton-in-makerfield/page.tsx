@@ -346,7 +346,7 @@ export default function AshtonInMakerfieldPage() {
             },
             {
               q: 'What areas around Ashton-in-Makerfield do you cover?',
-              a: 'Yes. We cover Ashton-in-Makerfield and the surrounding WN4 postcode area, along with Gerard Street, Bryn Road and the routes connecting to Bryn and Golborne.',
+              a: 'We cover Ashton-in-Makerfield and the surrounding WN4 postcode area, along with Gerard Street, Bryn Road and the routes connecting to Bryn and Golborne.',
             },
             {
               q: 'Can you repair a puncture instead of replacing my tyre in Ashton-in-Makerfield?',

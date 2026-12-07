@@ -346,7 +346,7 @@ export default function MarpleBridgePage() {
             },
             {
               q: 'What areas around Marple Bridge do you cover?',
-              a: 'Yes. We cover Marple Bridge and the surrounding SK6 postcode area, along with Town Street, Hollins Lane and the routes connecting to Marple and Mellor.',
+              a: 'We cover Marple Bridge and the surrounding SK6 postcode area, along with Town Street, Hollins Lane and the routes connecting to Marple and Mellor.',
             },
             {
               q: 'Can you repair a puncture instead of replacing my tyre in Marple Bridge?',

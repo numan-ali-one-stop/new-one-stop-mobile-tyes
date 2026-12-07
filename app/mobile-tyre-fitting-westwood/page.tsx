@@ -2,6 +2,7 @@ import Image from 'next/image'
 import BrandCarousel from '@/components/BrandCarousel'
 import WhyChooseUs from '@/components/WhyChooseUs'
 import CityFaq from '@/components/CityFaq'
+import CityServiceGuide from '@/components/CityServiceGuide'
 import NearbyAreas from '@/components/NearbyAreas'
 import ServiceAreasMap from '@/components/ServiceAreasMap'
 import ReviewsCarousel from '@/components/ReviewsCarousel'
@@ -21,7 +22,8 @@ const _serviceSchema = serviceSchema({
   slug: 'mobile-tyre-fitting-westwood',
   name: 'Mobile Tyre Fitting in Westwood',
   serviceType: 'Mobile Tyre Fitting',
-  areaServed: { '@type': 'City', name: 'Westwood' },
+  areaServed: { '@type': 'Place', name: 'Westwood', containedInPlace: { '@type': 'City', name: 'Oldham' } },
+  description: "Flat tyre or puncture in Westwood, Oldham? 24/7 mobile tyre fitting & repair at home, work or roadside — usually with you in 20–30 mins. Call 07759 708 646.",
 })
 
 export const metadata = buildMetadata({
@@ -130,7 +132,7 @@ export default function WestwoodPage() {
                 24/7 Mobile Tyre Fitting &amp; Emergency Tyre Repair In Westwood
               </h2>
               <p className="text-slate-600 max-w-2xl mx-auto text-base">
-                Mobile tyre fitting, emergency tyre replacement and puncture repair across Westwood. We come to your home, workplace or roadside location 24/7 with fast response times and professional service.
+                Mobile tyre fitting around Westwood Park, the Westwood tram stop and Union Street West, between Oldham and Chadderton.
               </p>
             </div>
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6">
@@ -273,10 +275,7 @@ export default function WestwoodPage() {
                 Expert Mobile Tyre Fitting Service Across Westwood
               </h2>
               <p className="text-slate-600 mb-6 sm:mb-8 leading-relaxed text-base sm:text-lg">
-                One Stop Mobile Tyres 24/7 provides day-and-night mobile tyre fitting in Westwood, the estate between Oldham town centre and Chadderton built around Westwood Park and Union Street West.
-                Our mobile tyre experts come directly to your home, workplace or roadside location anywhere in Westwood and neighbouring Coldhurst and Derker.
-                We supply and fit premium and budget tyres, carry out mobile puncture repairs where safe and suitable, and provide emergency tyre replacement services throughout Westwood.
-                If you&apos;re searching for mobile tyre fitting near me in Westwood, our fast response team is available day and night.
+                Westwood sits on the main route between Oldham town centre and Chadderton, so we see a mix of commuters on Union Street West, tram users who park near Westwood stop, and residents around the park. Wherever the car is, we bring the tyre and the equipment to fit and balance it there. If the car has been sitting on a flat for a while and the battery has gone too, tell us. We can jump start it on the same visit.
               </p>
               <ul className="space-y-4 sm:space-y-5 text-left">
                 <FeatureItem
@@ -299,6 +298,35 @@ export default function WestwoodPage() {
           </div>
         </section>
 
+        {/* ── 4b. WESTWOOD SERVICE GUIDE (unique local content) ─── */}
+        <CityServiceGuide
+          eyebrow="Westwood Mobile Tyre Services"
+          heading="Mobile Tyre Services in Westwood, Between Oldham and Chadderton"
+          intro="Westwood sits between Oldham town centre and Chadderton, around Westwood Park and Union Street West."
+          sections={[
+            {
+              title: "Union Street West",
+              body: "Union Street West is the main route between Oldham and Chadderton through Westwood. If you get a flat on it, pull into a side street near Westwood Park and call us. We will meet you there.",
+              link: { href: "/emergency-mobile-tyre-fitting", label: "Emergency tyre fitting" },
+            },
+            {
+              title: "Residents around Westwood Park",
+              body: "Streets around the park and the estate usually have room to work at the kerb. We fit and balance the tyre where the car is parked.",
+              link: { href: "/home-tyre-fitting", label: "Home tyre fitting" },
+            },
+            {
+              title: "Parked by the Metrolink",
+              body: "If you park near Westwood tram stop and come back to a flat, tell us exactly where the car is. We can repair or replace the tyre there.",
+              link: { href: "/mobile-tyre-repair", label: "Mobile tyre repair" },
+            },
+            {
+              title: "Close to our base",
+              body: "Westwood is just a few minutes from Oldham town centre and our base. Our typical response across Oldham is 20–30 minutes, and we work 24 hours a day.",
+              link: { href: "/mobile-tyre-fitting-oldham", label: "Mobile tyre fitting Oldham" },
+            },
+          ]}
+        />
+
         {/* ── 5. WHY COLDHURST DRIVERS CHOOSE US ────────────── */}
         <WhyChooseUs city="Westwood" image="/images/tyres-fitting-anywhere.webp" />
 
@@ -317,6 +345,7 @@ export default function WestwoodPage() {
         {/* ── 7. FAQ ────────────────────────────────────────── */}
         <CityFaq
           canonical="https://onestoptyres247.co.uk/mobile-tyre-fitting-westwood"
+          parentCrumb={{ name: 'Mobile Tyre Fitting Oldham', item: 'https://onestoptyres247.co.uk/mobile-tyre-fitting-oldham' }}
           city="Westwood"
           faqs={[
             {
@@ -325,7 +354,7 @@ export default function WestwoodPage() {
             },
             {
               q: 'What areas around Westwood do you cover?',
-              a: 'Yes. We cover Westwood and the neighbouring Coldhurst and Derker areas, along with the route through to Chadderton.',
+              a: 'We cover Westwood and the neighbouring Coldhurst and Derker areas, along with the route through to Chadderton.',
             },
             {
               q: 'Can you repair a puncture instead of replacing my tyre in Westwood?',
@@ -334,6 +363,30 @@ export default function WestwoodPage() {
             {
               q: 'Can you fit tyres on the streets around Westwood Park?',
               a: 'Yes. We regularly work on the residential streets around the park and off Union Street West, away from the main road traffic.',
+            },
+            {
+              q: "How fast can you reach Westwood?",
+              a: "Westwood is close to our Oldham base, and our typical response across Oldham is 20–30 minutes. We will confirm your arrival time when you call.",
+            },
+            {
+              q: "Do you cover Chadderton and Coldhurst too?",
+              a: "Yes. Alongside Westwood we cover Chadderton, Coldhurst, Derker and Oldham town centre.",
+            },
+            {
+              q: "Can you fit a tyre near the tram stop?",
+              a: "Yes, if there is safe room beside the car. Tell us exactly where you are parked when you call.",
+            },
+            {
+              q: "Do you fit tyres on electric cars?",
+              a: "Yes. We fit tyres for electric and hybrid cars, as well as run-flat and van tyres.",
+            },
+            {
+              q: "My car has been on a flat for days. Will it start?",
+              a: "It may not, if the battery has gone flat too. Tell us when you call, because we also offer a mobile jump start service.",
+            },
+            {
+              q: "How long does mobile tyre fitting take in Westwood?",
+              a: "One tyre usually takes well under an hour once our fitter arrives, balancing included.",
             },
           ]}
         />

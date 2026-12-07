@@ -346,7 +346,7 @@ export default function NordenPage() {
             },
             {
               q: 'What areas around Norden do you cover?',
-              a: 'Yes. We cover Norden and the surrounding OL11 and OL12 postcode areas, along with Edenfield Road and the routes connecting to Bamford and Rochdale town centre.',
+              a: 'We cover Norden and the surrounding OL11 and OL12 postcode areas, along with Edenfield Road and the routes connecting to Bamford and Rochdale town centre.',
             },
             {
               q: 'Can you repair a puncture instead of replacing my tyre in Norden?',

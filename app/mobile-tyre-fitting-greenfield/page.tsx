@@ -2,6 +2,7 @@ import Image from 'next/image'
 import BrandCarousel from '@/components/BrandCarousel'
 import WhyChooseUs from '@/components/WhyChooseUs'
 import CityFaq from '@/components/CityFaq'
+import CityServiceGuide from '@/components/CityServiceGuide'
 import NearbyAreas from '@/components/NearbyAreas'
 import ServiceAreasMap from '@/components/ServiceAreasMap'
 import ReviewsCarousel from '@/components/ReviewsCarousel'
@@ -21,7 +22,8 @@ const _serviceSchema = serviceSchema({
   slug: 'mobile-tyre-fitting-greenfield',
   name: 'Mobile Tyre Fitting in Greenfield',
   serviceType: 'Mobile Tyre Fitting',
-  areaServed: { '@type': 'City', name: 'Greenfield' },
+  areaServed: { '@type': 'Place', name: 'Greenfield', containedInPlace: { '@type': 'City', name: 'Oldham' } },
+  description: "Flat tyre or puncture in Greenfield, Saddleworth? 24/7 mobile tyre fitting & repair at home, work or roadside — usually with you in 20–30 mins. Call 07759 708 646.",
 })
 
 export const metadata = buildMetadata({
@@ -130,7 +132,7 @@ export default function GreenfieldPage() {
                 24/7 Mobile Tyre Fitting &amp; Emergency Tyre Repair In Greenfield
               </h2>
               <p className="text-slate-600 max-w-2xl mx-auto text-base">
-                Mobile tyre fitting, emergency tyre replacement and puncture repair across Greenfield and Saddleworth. We come to your home, workplace or roadside location 24/7 with fast response times and professional service.
+                Mobile tyre fitting in Greenfield, Saddleworth: at home, at Greenfield station and in the car parks for Dovestone Reservoir.
               </p>
             </div>
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6">
@@ -273,10 +275,7 @@ export default function GreenfieldPage() {
                 Expert Mobile Tyre Fitting Service Across Greenfield
               </h2>
               <p className="text-slate-600 mb-6 sm:mb-8 leading-relaxed text-base sm:text-lg">
-                One Stop Mobile Tyres 24/7 provides day-and-night mobile tyre fitting in Greenfield, the Saddleworth village on the A669 Chew Valley Road, home to Greenfield railway station and the start of the climb up to Dovestone Reservoir.
-                Our mobile tyre experts come directly to your home, workplace or roadside location anywhere in Greenfield and the surrounding hillside lanes.
-                We supply and fit premium and budget tyres, carry out mobile puncture repairs where safe and suitable, and provide emergency tyre replacement services throughout Greenfield.
-                If you&apos;re searching for mobile tyre fitting near me in Greenfield, our fast response team is available day and night.
+                Greenfield gets a lot of visitors as well as residents, thanks to the station and the walks around Dovestone Reservoir. That means many of our callouts are to car parks: commuters back from Manchester or walkers back from the hills who find a flat tyre waiting. We come to the car park, check there is firm ground to jack the car, and fit and balance the tyre there. Residents on the lanes above the village are covered too.
               </p>
               <ul className="space-y-4 sm:space-y-5 text-left">
                 <FeatureItem
@@ -299,6 +298,35 @@ export default function GreenfieldPage() {
           </div>
         </section>
 
+        {/* ── 4b. GREENFIELD SERVICE GUIDE (unique local content) ─── */}
+        <CityServiceGuide
+          eyebrow="Greenfield Mobile Tyre Services"
+          heading="Mobile Tyre Fitting in Greenfield, Saddleworth"
+          intro="Greenfield is the Saddleworth village around Greenfield railway station and the A669 Chew Valley Road, on the way up to Dovestone Reservoir."
+          sections={[
+            {
+              title: "Visitors to Dovestone",
+              body: "Dovestone Reservoir is one of the busiest beauty spots in the area. If you return to the car park to find a flat, tell us which car park and where you are parked. We can come to you, as long as there is firm ground to jack the car.",
+              link: { href: "/emergency-mobile-tyre-fitting", label: "Emergency tyre fitting" },
+            },
+            {
+              title: "Commuters at Greenfield station",
+              body: "If you come back to a flat at Greenfield station after a day in Manchester or Huddersfield, call us with where in the car park you are. We will fit the tyre there so you can drive home.",
+              link: { href: "/mobile-tyre-repair", label: "Mobile tyre repair" },
+            },
+            {
+              title: "Village homes and hillside lanes",
+              body: "Around Shaw Hall Bank Road and the lanes above the village, a driveway or a quiet side road is ideal. We avoid working on the A669 itself.",
+              link: { href: "/home-tyre-fitting", label: "Home tyre fitting" },
+            },
+            {
+              title: "Our Saddleworth coverage",
+              body: "Greenfield is covered by our Oldham team, along with Uppermill, Dobcross and the other Saddleworth villages. Our typical response across the borough is 20–30 minutes, depending on traffic and weather.",
+              link: { href: "/mobile-tyre-fitting-saddleworth", label: "Mobile tyre fitting Saddleworth" },
+            },
+          ]}
+        />
+
         {/* ── 5. WHY GREENFIELD DRIVERS CHOOSE US ───────────── */}
         <WhyChooseUs city="Greenfield" image="/images/tyres-fitting-anywhere.webp" />
 
@@ -317,6 +345,7 @@ export default function GreenfieldPage() {
         {/* ── 7. FAQ ────────────────────────────────────────── */}
         <CityFaq
           canonical="https://onestoptyres247.co.uk/mobile-tyre-fitting-greenfield"
+          parentCrumb={{ name: 'Mobile Tyre Fitting Oldham', item: 'https://onestoptyres247.co.uk/mobile-tyre-fitting-oldham' }}
           city="Greenfield"
           faqs={[
             {
@@ -325,7 +354,7 @@ export default function GreenfieldPage() {
             },
             {
               q: 'What areas around Greenfield do you cover?',
-              a: 'Yes. We cover Greenfield and the rest of Saddleworth, including Uppermill, Grasscroft and Dobcross, along with the lanes up towards Dovestone Reservoir.',
+              a: 'We cover Greenfield and the rest of Saddleworth, including Uppermill, Grasscroft and Dobcross, along with the lanes up towards Dovestone Reservoir.',
             },
             {
               q: 'Can you repair a puncture instead of replacing my tyre in Greenfield?',
@@ -334,6 +363,30 @@ export default function GreenfieldPage() {
             {
               q: 'Can you fit tyres near Greenfield railway station or on the hillside lanes?',
               a: 'Yes. We regularly attend the station car park and homes on the steeper lanes off Shaw Hall Bank Road — just let us know when you call so we can plan safe access.',
+            },
+            {
+              q: "Can you come to the car park at Dovestone Reservoir?",
+              a: "Yes, as long as there is firm, level ground beside the car to jack it safely. Tell us which car park you are in and where.",
+            },
+            {
+              q: "Can you fit a tyre at Greenfield station?",
+              a: "Yes. Tell us where in the car park you are and we will come to the car.",
+            },
+            {
+              q: "Do you cover Uppermill, Grasscroft and Dobcross?",
+              a: "Yes. We cover all of Saddleworth, including Uppermill, Grasscroft, Dobcross, Diggle, Delph and Denshaw.",
+            },
+            {
+              q: "How quickly can you get to Greenfield?",
+              a: "Our technicians are based in Oldham, and our typical response across the borough is 20–30 minutes. We will confirm your arrival time when you call.",
+            },
+            {
+              q: "Can I drive to a garage on a space-saver spare?",
+              a: "You can for short distances, usually at no more than 50mph. It is often easier and safer to have us fit a proper tyre where you are.",
+            },
+            {
+              q: "How long does mobile tyre fitting take in Greenfield?",
+              a: "Once the fitter is with you, one tyre usually takes well under an hour, including balancing.",
             },
           ]}
         />

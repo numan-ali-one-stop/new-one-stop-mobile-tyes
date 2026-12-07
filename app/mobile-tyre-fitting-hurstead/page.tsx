@@ -346,7 +346,7 @@ export default function HursteadPage() {
             },
             {
               q: 'What areas around Hurstead do you cover?',
-              a: 'Yes. We cover Hurstead and the surrounding OL16 postcode area, along with Rochdale Road and the routes connecting to Wardle and Milnrow.',
+              a: 'We cover Hurstead and the surrounding OL16 postcode area, along with Rochdale Road and the routes connecting to Wardle and Milnrow.',
             },
             {
               q: 'Can you repair a puncture instead of replacing my tyre in Hurstead?',

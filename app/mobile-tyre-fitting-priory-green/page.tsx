@@ -346,7 +346,7 @@ export default function PrioryGreenPage() {
             },
             {
               q: 'What areas around Priory Green do you cover?',
-              a: 'Yes. We cover Priory Green and the surrounding WA15 postcode area, along with the routes connecting to Timperley and Altrincham.',
+              a: 'We cover Priory Green and the surrounding WA15 postcode area, along with the routes connecting to Timperley and Altrincham.',
             },
             {
               q: 'Can you repair a puncture instead of replacing my tyre in Priory Green?',

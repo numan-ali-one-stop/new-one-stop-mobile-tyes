@@ -346,7 +346,7 @@ export default function EagleyPage() {
             },
             {
               q: 'What areas around Eagley do you cover?',
-              a: 'Yes. We cover Eagley and the surrounding BL1 postcode area, along with Eagley Way, Eagley Mill and the routes connecting to Astley Bridge and Bromley Cross.',
+              a: 'We cover Eagley and the surrounding BL1 postcode area, along with Eagley Way, Eagley Mill and the routes connecting to Astley Bridge and Bromley Cross.',
             },
             {
               q: 'Can you repair a puncture instead of replacing my tyre in Eagley?',

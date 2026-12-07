@@ -346,7 +346,7 @@ export default function CastletonPage() {
             },
             {
               q: 'What areas around Castleton do you cover?',
-              a: 'Yes. We cover Castleton and the surrounding OL11 postcode area, along with Manchester Road and the routes connecting to Rochdale town centre and Middleton.',
+              a: 'We cover Castleton and the surrounding OL11 postcode area, along with Manchester Road and the routes connecting to Rochdale town centre and Middleton.',
             },
             {
               q: 'Can you repair a puncture instead of replacing my tyre in Castleton?',

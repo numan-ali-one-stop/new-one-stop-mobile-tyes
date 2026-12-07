@@ -346,7 +346,7 @@ export default function SwintonPage() {
             },
             {
               q: 'What areas around Swinton do you cover?',
-              a: 'Yes. We cover Swinton and the surrounding M27 postcode area, along with Chorley Road, the East Lancashire Road and the routes connecting to Pendlebury and Worsley.',
+              a: 'We cover Swinton and the surrounding M27 postcode area, along with Chorley Road, the East Lancashire Road and the routes connecting to Pendlebury and Worsley.',
             },
             {
               q: 'Can you repair a puncture instead of replacing my tyre in Swinton?',

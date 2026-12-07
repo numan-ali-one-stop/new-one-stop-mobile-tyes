@@ -346,7 +346,7 @@ export default function AshtonUponMerseyPage() {
             },
             {
               q: 'What areas around Ashton upon Mersey do you cover?',
-              a: 'Yes. We cover Ashton upon Mersey and the surrounding M33 postcode area, along with Church Lane and the routes connecting to Sale and Sale Moor.',
+              a: 'We cover Ashton upon Mersey and the surrounding M33 postcode area, along with Church Lane and the routes connecting to Sale and Sale Moor.',
             },
             {
               q: 'Can you repair a puncture instead of replacing my tyre in Ashton upon Mersey?',

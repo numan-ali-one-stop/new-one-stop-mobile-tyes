@@ -346,7 +346,7 @@ export default function DentonPage() {
             },
             {
               q: 'What areas around Denton do you cover?',
-              a: 'Yes. We cover Denton and the surrounding M34 postcode area, along with Manchester Road, Hyde Road and the routes connecting to Audenshaw and Haughton Green.',
+              a: 'We cover Denton and the surrounding M34 postcode area, along with Manchester Road, Hyde Road and the routes connecting to Audenshaw and Haughton Green.',
             },
             {
               q: 'Can you repair a puncture instead of replacing my tyre in Denton?',

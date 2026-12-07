@@ -346,7 +346,7 @@ export default function GolbornePage() {
             },
             {
               q: 'What areas around Golborne do you cover?',
-              a: 'Yes. We cover Golborne and the surrounding WA3 postcode area, along with High Street, Lowton and the routes connecting to Ashton-in-Makerfield and Newton-le-Willows.',
+              a: 'We cover Golborne and the surrounding WA3 postcode area, along with High Street, Lowton and the routes connecting to Ashton-in-Makerfield and Newton-le-Willows.',
             },
             {
               q: 'Can you repair a puncture instead of replacing my tyre in Golborne?',

@@ -346,7 +346,7 @@ export default function HeatonNorrisPage() {
             },
             {
               q: 'What areas around Heaton Norris do you cover?',
-              a: 'Yes. We cover Heaton Norris and the surrounding SK4 postcode area, along with Wellington Road, Greek Street and the routes connecting to Stockport town centre and Portwood.',
+              a: 'We cover Heaton Norris and the surrounding SK4 postcode area, along with Wellington Road, Greek Street and the routes connecting to Stockport town centre and Portwood.',
             },
             {
               q: 'Can you repair a puncture instead of replacing my tyre in Heaton Norris?',

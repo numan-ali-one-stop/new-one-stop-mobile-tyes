@@ -346,7 +346,7 @@ export default function WintonPage() {
             },
             {
               q: 'What areas around Winton do you cover?',
-              a: 'Yes. We cover Winton and the surrounding M30 postcode area, along with Liverpool Road and the routes connecting to Eccles and Patricroft.',
+              a: 'We cover Winton and the surrounding M30 postcode area, along with Liverpool Road and the routes connecting to Eccles and Patricroft.',
             },
             {
               q: 'Can you repair a puncture instead of replacing my tyre in Winton?',

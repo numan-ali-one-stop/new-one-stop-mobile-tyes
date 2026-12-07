@@ -346,7 +346,7 @@ export default function LittleLeverPage() {
             },
             {
               q: 'What areas around Little Lever do you cover?',
-              a: 'Yes. We cover Little Lever and the surrounding BL3 postcode area, along with Market Street, Radcliffe Road and the routes connecting to Kearsley and Radcliffe.',
+              a: 'We cover Little Lever and the surrounding BL3 postcode area, along with Market Street, Radcliffe Road and the routes connecting to Kearsley and Radcliffe.',
             },
             {
               q: 'Can you repair a puncture instead of replacing my tyre in Little Lever?',

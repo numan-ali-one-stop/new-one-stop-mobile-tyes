@@ -346,7 +346,7 @@ export default function HartsheadPage() {
             },
             {
               q: 'What areas around Hartshead do you cover?',
-              a: 'Yes. We cover Hartshead and the surrounding OL6 postcode area, along with Mossley Road and the routes connecting to Ashton-under-Lyne and Mossley.',
+              a: 'We cover Hartshead and the surrounding OL6 postcode area, along with Mossley Road and the routes connecting to Ashton-under-Lyne and Mossley.',
             },
             {
               q: 'Can you repair a puncture instead of replacing my tyre in Hartshead?',

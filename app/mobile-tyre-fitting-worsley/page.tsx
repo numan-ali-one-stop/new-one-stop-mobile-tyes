@@ -346,7 +346,7 @@ export default function WorsleyPage() {
             },
             {
               q: 'What areas around Worsley do you cover?',
-              a: 'Yes. We cover Worsley and the surrounding M28 postcode area, along with Barton Road, the Bridgewater Canal and the routes connecting to Walkden and Boothstown.',
+              a: 'We cover Worsley and the surrounding M28 postcode area, along with Barton Road, the Bridgewater Canal and the routes connecting to Walkden and Boothstown.',
             },
             {
               q: 'Can you repair a puncture instead of replacing my tyre in Worsley?',

@@ -346,7 +346,7 @@ export default function FlixtonPage() {
             },
             {
               q: 'What areas around Flixton do you cover?',
-              a: 'Yes. We cover Flixton and the surrounding M41 postcode area, along with Church Road and the routes connecting to Urmston and Davyhulme.',
+              a: 'We cover Flixton and the surrounding M41 postcode area, along with Church Road and the routes connecting to Urmston and Davyhulme.',
             },
             {
               q: 'Can you repair a puncture instead of replacing my tyre in Flixton?',

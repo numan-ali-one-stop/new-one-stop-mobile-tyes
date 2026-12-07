@@ -346,7 +346,7 @@ export default function NewtonPage() {
             },
             {
               q: 'What areas around Newton do you cover?',
-              a: 'Yes. We cover Newton and the surrounding SK16 postcode area, along with Newton Street and the routes connecting to Hyde and Godley.',
+              a: 'We cover Newton and the surrounding SK16 postcode area, along with Newton Street and the routes connecting to Hyde and Godley.',
             },
             {
               q: 'Can you repair a puncture instead of replacing my tyre in Newton?',

@@ -346,7 +346,7 @@ export default function AgecroftPage() {
             },
             {
               q: 'What areas around Agecroft do you cover?',
-              a: 'Yes. We cover Agecroft and the surrounding M27 postcode area, along with Agecroft Road and the routes connecting to Pendlebury and Swinton.',
+              a: 'We cover Agecroft and the surrounding M27 postcode area, along with Agecroft Road and the routes connecting to Pendlebury and Swinton.',
             },
             {
               q: 'Can you repair a puncture instead of replacing my tyre in Agecroft?',

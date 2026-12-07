@@ -346,7 +346,7 @@ export default function HeapBridgePage() {
             },
             {
               q: 'What areas around Heap Bridge do you cover?',
-              a: 'Yes. We cover Heap Bridge and the surrounding BL9 postcode area, along with Heywood Road and the routes connecting to Bury town centre and Birtle.',
+              a: 'We cover Heap Bridge and the surrounding BL9 postcode area, along with Heywood Road and the routes connecting to Bury town centre and Birtle.',
             },
             {
               q: 'Can you repair a puncture instead of replacing my tyre in Heap Bridge?',

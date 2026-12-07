@@ -2,6 +2,7 @@ import Image from 'next/image'
 import BrandCarousel from '@/components/BrandCarousel'
 import WhyChooseUs from '@/components/WhyChooseUs'
 import CityFaq from '@/components/CityFaq'
+import CityServiceGuide from '@/components/CityServiceGuide'
 import NearbyAreas from '@/components/NearbyAreas'
 import ServiceAreasMap from '@/components/ServiceAreasMap'
 import ReviewsCarousel from '@/components/ReviewsCarousel'
@@ -21,7 +22,8 @@ const _serviceSchema = serviceSchema({
   slug: 'mobile-tyre-fitting-dobcross',
   name: 'Mobile Tyre Fitting in Dobcross',
   serviceType: 'Mobile Tyre Fitting',
-  areaServed: { '@type': 'City', name: 'Dobcross' },
+  areaServed: { '@type': 'Place', name: 'Dobcross', containedInPlace: { '@type': 'City', name: 'Oldham' } },
+  description: "Flat tyre or puncture in Dobcross? 24/7 mobile tyre fitting & repair at home, work or roadside — usually with you in 20–30 mins. Call 07759 708 646.",
 })
 
 export const metadata = buildMetadata({
@@ -151,7 +153,7 @@ export default function DobcrossPage() {
                 24/7 Mobile Tyre Fitting &amp; Emergency Tyre Repair In Dobcross
               </h2>
               <p className="text-slate-600 max-w-2xl mx-auto text-base">
-                Mobile tyre fitting, emergency tyre replacement and puncture repair across Dobcross. We come to your home, workplace or roadside location 24/7 with fast response times and professional service.
+                Mobile tyre fitting and puncture repair on Dobcross’s cobbled streets and the lanes around the village square, at any hour.
               </p>
             </div>
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6">
@@ -294,10 +296,7 @@ export default function DobcrossPage() {
                 Expert Mobile Tyre Fitting Service Across Dobcross
               </h2>
               <p className="text-slate-600 mb-6 sm:mb-8 leading-relaxed text-base sm:text-lg">
-                One Stop Mobile Tyres 24/7 provides day-and-night mobile tyre fitting in Dobcross, helping drivers get back on the road quickly when they experience a puncture, tyre blowout or damaged tyre.
-                Our mobile tyre experts come directly to your home, workplace or roadside location anywhere in Dobcross and surrounding areas.
-                We supply and fit premium and budget tyres, carry out mobile puncture repairs where safe and suitable, and provide emergency tyre replacement services throughout Dobcross.
-                If you&apos;re searching for mobile tyre fitting near me in Dobcross, our fast response team is available day and night.
+                Dobcross is one of the prettiest villages in Saddleworth, but its steep cobbles are not where anyone wants to change a wheel on the roadside. Our technicians do it properly: wheels chocked, the car lifted on a stable base, and the new tyre fitted and balanced on the spot. We can supply a like-for-like tyre or a cheaper alternative, and we will always tell you if your puncture can be repaired instead. Call or WhatsApp us with your street and registration and we will confirm the price and arrival time.
               </p>
               <ul className="space-y-4 sm:space-y-5 text-left">
                 <FeatureItem
@@ -320,6 +319,35 @@ export default function DobcrossPage() {
           </div>
         </section>
 
+        {/* ── 4b. DOBCROSS SERVICE GUIDE (unique local content) ─── */}
+        <CityServiceGuide
+          eyebrow="Dobcross Mobile Tyre Services"
+          heading="Mobile Tyre Services Across Dobcross Village"
+          intro="Dobcross is a conservation village of steep, cobbled streets between Delph and Uppermill. These are the jobs we are called out for most often, and how we handle them."
+          sections={[
+            {
+              title: "Cobbles and steep streets",
+              body: "Changing a tyre on a slope or on cobbles needs care. We chock the wheels, use a jack base suited to uneven ground and, if your car is somewhere unsafe to lift, we help you choose the flattest safe spot nearby before we start.",
+              link: { href: "/home-tyre-fitting", label: "Home tyre fitting" },
+            },
+            {
+              title: "Driveways and village parking",
+              body: "Many callouts in Dobcross are to cars parked at home, on a drive or outside the house on Woods Lane, Platt Lane and the streets around the square. We fit and balance the tyre there, so you do not have to drive anywhere on a damaged one.",
+              link: { href: "/mobile-tyre-repair", label: "Mobile tyre repair" },
+            },
+            {
+              title: "Delph New Road and the A62",
+              body: "Delph New Road links Dobcross with Delph and the A62 Huddersfield Road. If a tyre fails on one of these roads, turn into a side road or a wide entrance if you can do so safely, then call us with your location.",
+              link: { href: "/emergency-mobile-tyre-fitting", label: "Emergency tyre fitting" },
+            },
+            {
+              title: "Lost the locking nut key?",
+              body: "A missing locking wheel nut key is one of the most common reasons a simple tyre change gets complicated. We can remove locking nuts without the key and fit standard nuts in the same visit.",
+              link: { href: "/locking-nut-removal", label: "Locking wheel nut removal" },
+            },
+          ]}
+        />
+
         {/* ── 5. WHY DOBCROSS DRIVERS CHOOSE US ──────────────── */}
         <WhyChooseUs city="Dobcross" image="/images/tyres-fitting-anywhere.webp" />
 
@@ -338,6 +366,7 @@ export default function DobcrossPage() {
         {/* ── 7. FAQ ────────────────────────────────────────── */}
         <CityFaq
           canonical="https://onestoptyres247.co.uk/mobile-tyre-fitting-dobcross"
+          parentCrumb={{ name: 'Mobile Tyre Fitting Oldham', item: 'https://onestoptyres247.co.uk/mobile-tyre-fitting-oldham' }}
           city="Dobcross"
           faqs={[
             {
@@ -355,6 +384,30 @@ export default function DobcrossPage() {
             {
               q: 'Can you fit tyres at my workplace near Platt Lane or the village centre?',
               a: 'Yes. We regularly attend offices and business premises around Platt Lane and the Dobcross village centre, fitting your tyres while you work.',
+            },
+            {
+              q: "Can you change a tyre on the cobbled streets in Dobcross?",
+              a: "Usually, yes. We chock the wheels and use a jack base that grips uneven ground. If the slope is too steep to lift the car safely, we will ask you to move it a short distance first, if the tyre allows.",
+            },
+            {
+              q: "How quickly can you get to Dobcross?",
+              a: "Our technicians are based in Oldham, and our typical response across the borough is 20–30 minutes. In Saddleworth this depends on the traffic and the weather, and we will confirm your arrival time when you call.",
+            },
+            {
+              q: "Do you cover Uppermill, Delph and Diggle as well?",
+              a: "Yes. We cover all of Saddleworth, including Uppermill, Delph, Diggle, Denshaw, Greenfield and Grasscroft.",
+            },
+            {
+              q: "Can you fit run-flat or electric car tyres in Dobcross?",
+              a: "Yes. We fit run-flat tyres, van tyres and tyres for electric and hybrid cars. Tell us your tyre size, which is printed on the tyre sidewall, so we bring the right one.",
+            },
+            {
+              q: "Will you give me a price before you come out?",
+              a: "Yes. Send us your registration or tyre size and we will tell you the price before the fitter sets off, so there are no surprises.",
+            },
+            {
+              q: "How long does mobile tyre fitting take in Dobcross?",
+              a: "One tyre normally takes well under an hour once the fitter is with you, including balancing. Seized or locking wheel nuts can add time.",
             },
           ]}
         />

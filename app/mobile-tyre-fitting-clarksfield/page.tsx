@@ -2,6 +2,7 @@ import Image from 'next/image'
 import BrandCarousel from '@/components/BrandCarousel'
 import WhyChooseUs from '@/components/WhyChooseUs'
 import CityFaq from '@/components/CityFaq'
+import CityServiceGuide from '@/components/CityServiceGuide'
 import NearbyAreas from '@/components/NearbyAreas'
 import ServiceAreasMap from '@/components/ServiceAreasMap'
 import ReviewsCarousel from '@/components/ReviewsCarousel'
@@ -21,7 +22,8 @@ const _serviceSchema = serviceSchema({
   slug: 'mobile-tyre-fitting-clarksfield',
   name: 'Mobile Tyre Fitting in Clarksfield',
   serviceType: 'Mobile Tyre Fitting',
-  areaServed: { '@type': 'City', name: 'Clarksfield' },
+  areaServed: { '@type': 'Place', name: 'Clarksfield', containedInPlace: { '@type': 'City', name: 'Oldham' } },
+  description: "Flat tyre or puncture in Clarksfield, Oldham? 24/7 mobile tyre fitting & repair at home, work or roadside — usually with you in 20–30 mins. Call 07759 708 646.",
 })
 
 export const metadata = buildMetadata({
@@ -130,7 +132,7 @@ export default function ClarksfieldPage() {
                 24/7 Mobile Tyre Fitting &amp; Emergency Tyre Repair In Clarksfield
               </h2>
               <p className="text-slate-600 max-w-2xl mx-auto text-base">
-                Mobile tyre fitting, emergency tyre replacement and puncture repair across Clarksfield. We come to your home, workplace or roadside location 24/7 with fast response times and professional service.
+                Kerbside tyre fitting and puncture repair on Clarksfield’s terraced streets, just east of Oldham town centre.
               </p>
             </div>
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6">
@@ -273,10 +275,7 @@ export default function ClarksfieldPage() {
                 Expert Mobile Tyre Fitting Service Across Clarksfield
               </h2>
               <p className="text-slate-600 mb-6 sm:mb-8 leading-relaxed text-base sm:text-lg">
-                One Stop Mobile Tyres 24/7 provides day-and-night mobile tyre fitting in Clarksfield, the terraced streets off Ashton Road and Waterloo Street just east of Oldham town centre.
-                Our mobile tyre experts come directly to your home, workplace or roadside location anywhere in Clarksfield and neighbouring Glodwick and Waterhead.
-                We supply and fit premium and budget tyres, carry out mobile puncture repairs where safe and suitable, and provide emergency tyre replacement services throughout Clarksfield.
-                If you&apos;re searching for mobile tyre fitting near me in Clarksfield, our fast response team is available day and night.
+                Clarksfield is a short drive from our Oldham base, between Ashton Road and Waterloo Street. Most cars here are parked on the street, so we work at the kerb, on the pavement side of the car where possible, and keep the job short. If you get a flat on Ashton Road itself, turn into one of the side streets first. With your registration we can check your tyre size and bring the right tyre on the first visit.
               </p>
               <ul className="space-y-4 sm:space-y-5 text-left">
                 <FeatureItem
@@ -299,6 +298,35 @@ export default function ClarksfieldPage() {
           </div>
         </section>
 
+        {/* ── 4b. CLARKSFIELD SERVICE GUIDE (unique local content) ─── */}
+        <CityServiceGuide
+          eyebrow="Clarksfield Mobile Tyre Services"
+          heading="Mobile Tyre Services in Clarksfield, East Oldham"
+          intro="Clarksfield is a terraced-street area just east of Oldham town centre, off Ashton Road and Waterloo Street."
+          sections={[
+            {
+              title: "Kerbside fitting on tight streets",
+              body: "Most cars in Clarksfield are parked on the street. We fit tyres at the kerbside, working on the pavement side of the car where possible, as long as there is safe room beside the wheel.",
+              link: { href: "/home-tyre-fitting", label: "Home tyre fitting" },
+            },
+            {
+              title: "Off Ashton Road and Waterloo Street",
+              body: "If you get a flat on the A627 Ashton Road or Waterloo Street, turn into one of the residential side streets before stopping. We will meet you there.",
+              link: { href: "/emergency-mobile-tyre-fitting", label: "Emergency tyre fitting" },
+            },
+            {
+              title: "Close to the town centre",
+              body: "Clarksfield is right next to Oldham town centre and close to our base, so it is one of our quicker areas to reach. Our typical response across Oldham is 20–30 minutes.",
+              link: { href: "/mobile-tyre-fitting-oldham", label: "Mobile tyre fitting Oldham" },
+            },
+            {
+              title: "Puncture repair to British Standard",
+              body: "Not every puncture means a new tyre. If the damage is in the central part of the tread and the tyre has not been driven flat, we repair it to BS AU 159.",
+              link: { href: "/mobile-tyre-repair", label: "Mobile tyre repair" },
+            },
+          ]}
+        />
+
         {/* ── 5. WHY CLARKSFIELD DRIVERS CHOOSE US ──────────── */}
         <WhyChooseUs city="Clarksfield" image="/images/tyres-fitting-anywhere.webp" />
 
@@ -317,6 +345,7 @@ export default function ClarksfieldPage() {
         {/* ── 7. FAQ ────────────────────────────────────────── */}
         <CityFaq
           canonical="https://onestoptyres247.co.uk/mobile-tyre-fitting-clarksfield"
+          parentCrumb={{ name: 'Mobile Tyre Fitting Oldham', item: 'https://onestoptyres247.co.uk/mobile-tyre-fitting-oldham' }}
           city="Clarksfield"
           faqs={[
             {
@@ -325,7 +354,7 @@ export default function ClarksfieldPage() {
             },
             {
               q: 'What areas around Clarksfield do you cover?',
-              a: 'Yes. We cover Clarksfield and the neighbouring Glodwick, Waterhead and Fitton Hill areas, along with the Ashton Road route into Oldham town centre.',
+              a: 'We cover Clarksfield and the neighbouring Glodwick, Waterhead and Fitton Hill areas, along with the Ashton Road route into Oldham town centre.',
             },
             {
               q: 'Can you repair a puncture instead of replacing my tyre in Clarksfield?',
@@ -334,6 +363,30 @@ export default function ClarksfieldPage() {
             {
               q: 'Can you fit tyres on the terraced streets around Clarksfield?',
               a: 'Yes. We regularly work on the residential side streets off Ashton Road and Waterloo Street, away from the main road traffic.',
+            },
+            {
+              q: "How quickly can you reach Clarksfield?",
+              a: "Clarksfield is close to our Oldham base, and our typical response across Oldham is 20–30 minutes. We will confirm your time when you call.",
+            },
+            {
+              q: "Can you work on the street outside my house?",
+              a: "Yes. We fit tyres at the kerbside on Clarksfield’s terraced streets, as long as there is safe room to work beside the wheel.",
+            },
+            {
+              q: "Do you cover Glodwick and Waterhead as well?",
+              a: "Yes. Alongside Clarksfield we cover Glodwick, Waterhead, Fitton Hill and Oldham town centre.",
+            },
+            {
+              q: "Can you come out on a Sunday?",
+              a: "Yes. We work 7 days a week, 24 hours a day, including Sundays and bank holidays.",
+            },
+            {
+              q: "Do you need my registration?",
+              a: "It helps. With your registration we can check your tyre size and bring the right tyre on the first visit.",
+            },
+            {
+              q: "How long does mobile tyre fitting take in Clarksfield?",
+              a: "One tyre normally takes well under an hour from when the fitter arrives, balancing included.",
             },
           ]}
         />

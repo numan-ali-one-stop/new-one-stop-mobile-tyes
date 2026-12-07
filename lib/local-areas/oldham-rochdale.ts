@@ -112,7 +112,7 @@ export const OLDHAM_ROCHDALE: Record<string, LocalArea> = {
   },
   grasscroft: {
     pc: ['OL4'],
-    roads: ['Oldham Road (A669)', 'Chew Valley Road (A635)', 'Ladhill Lane'],
+    roads: ['Oldham Road (A669)', 'Holmfirth Road (A635)', 'Ladhill Lane'],
     near: ['Springhead', 'Lees', 'Uppermill', 'Dobcross', 'Lydgate'],
     note: "We cover Grasscroft and Greenfield, between the A669 and the A635, including homes on the hillside lanes towards Saddleworth.",
   },
@@ -166,7 +166,7 @@ export const OLDHAM_ROCHDALE: Record<string, LocalArea> = {
   },
   coldhurst: {
     pc: ['OL1'],
-    roads: ['Rochdale Road (A663)', 'Honeywell Lane'],
+    roads: ['Rochdale Road (A671)', 'Honeywell Lane'],
     near: ['Oldham', 'Westwood', 'Derker', 'Sholver'],
     note: "Coldhurst is the inner Oldham district just north of the town centre, around Rochdale Road and Honeywell Lane. We cover it along with neighbouring Westwood and Derker.",
   },
@@ -180,7 +180,7 @@ export const OLDHAM_ROCHDALE: Record<string, LocalArea> = {
     pc: ['OL8'],
     roads: ['Ashton Road (A627)', 'Bardsley Vale'],
     near: ['Hathershaw', 'Werneth', 'Limeside', 'Oldham'],
-    note: "Bardsley is the village on the eastern edge of Oldham towards Ashton-under-Lyne, around Ashton Road and Bardsley Vale. We cover it along with neighbouring Hathershaw.",
+    note: "Bardsley is the village on the southern edge of Oldham towards Ashton-under-Lyne, around Ashton Road and Bardsley Vale. We cover it along with neighbouring Hathershaw.",
   },
 
   // ── Rochdale ────────────────────────────────────────────────────────

@@ -346,7 +346,7 @@ export default function HindleyPage() {
             },
             {
               q: 'What areas around Hindley do you cover?',
-              a: 'Yes. We cover Hindley and the surrounding WN2 postcode area, along with Market Street, Hindley Green and the routes connecting to Abram and Aspull.',
+              a: 'We cover Hindley and the surrounding WN2 postcode area, along with Market Street, Hindley Green and the routes connecting to Abram and Aspull.',
             },
             {
               q: 'Can you repair a puncture instead of replacing my tyre in Hindley?',

@@ -346,7 +346,7 @@ export default function OrrellPage() {
             },
             {
               q: 'What areas around Orrell do you cover?',
-              a: 'Yes. We cover Orrell and the surrounding WN5 postcode area, along with Orrell Road, Winstanley and the routes connecting to Up Holland and Billinge.',
+              a: 'We cover Orrell and the surrounding WN5 postcode area, along with Orrell Road, Winstanley and the routes connecting to Up Holland and Billinge.',
             },
             {
               q: 'Can you repair a puncture instead of replacing my tyre in Orrell?',

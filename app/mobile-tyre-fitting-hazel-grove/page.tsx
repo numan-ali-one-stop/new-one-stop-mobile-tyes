@@ -346,7 +346,7 @@ export default function HazelGrovePage() {
             },
             {
               q: 'What areas around Hazel Grove do you cover?',
-              a: 'Yes. We cover Hazel Grove and the surrounding SK7 postcode area, along with London Road, Torkington and the routes connecting to Bramhall and Poynton.',
+              a: 'We cover Hazel Grove and the surrounding SK7 postcode area, along with London Road, Torkington and the routes connecting to Bramhall and Poynton.',
             },
             {
               q: 'Can you repair a puncture instead of replacing my tyre in Hazel Grove?',

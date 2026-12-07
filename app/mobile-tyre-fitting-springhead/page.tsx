@@ -2,6 +2,7 @@ import Image from 'next/image'
 import BrandCarousel from '@/components/BrandCarousel'
 import WhyChooseUs from '@/components/WhyChooseUs'
 import CityFaq from '@/components/CityFaq'
+import CityServiceGuide from '@/components/CityServiceGuide'
 import NearbyAreas from '@/components/NearbyAreas'
 import ServiceAreasMap from '@/components/ServiceAreasMap'
 import ReviewsCarousel from '@/components/ReviewsCarousel'
@@ -21,7 +22,8 @@ const _serviceSchema = serviceSchema({
   slug: 'mobile-tyre-fitting-springhead',
   name: 'Mobile Tyre Fitting in Springhead',
   serviceType: 'Mobile Tyre Fitting',
-  areaServed: { '@type': 'City', name: 'Springhead' },
+  areaServed: { '@type': 'Place', name: 'Springhead', containedInPlace: { '@type': 'City', name: 'Oldham' } },
+  description: "Flat tyre or puncture in Springhead? 24/7 mobile tyre fitting & repair at home, work or roadside — usually with you in 20–30 mins. Call 07759 708 646.",
 })
 
 export const metadata = buildMetadata({
@@ -151,7 +153,7 @@ export default function SpringheadPage() {
                 24/7 Mobile Tyre Fitting &amp; Emergency Tyre Repair In Springhead
               </h2>
               <p className="text-slate-600 max-w-2xl mx-auto text-base">
-                Mobile tyre fitting, emergency tyre replacement and puncture repair across Springhead. We come to your home, workplace or roadside location 24/7 with fast response times and professional service.
+                Mobile tyre fitting at home in Springhead, plus emergency help for drivers on the A669 between Lees and Grasscroft.
               </p>
             </div>
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6">
@@ -294,10 +296,7 @@ export default function SpringheadPage() {
                 Expert Mobile Tyre Fitting Service Across Springhead
               </h2>
               <p className="text-slate-600 mb-6 sm:mb-8 leading-relaxed text-base sm:text-lg">
-                One Stop Mobile Tyres 24/7 provides day-and-night mobile tyre fitting in Springhead, helping drivers get back on the road quickly when they experience a puncture, tyre blowout or damaged tyre.
-                Our mobile tyre experts come directly to your home, workplace or roadside location anywhere in Springhead and surrounding areas.
-                We supply and fit premium and budget tyres, carry out mobile puncture repairs where safe and suitable, and provide emergency tyre replacement services throughout Springhead.
-                If you&apos;re searching for mobile tyre fitting near me in Springhead, our fast response team is available day and night.
+                Springhead is a short drive from our Oldham base, so it is usually one of our quicker callouts. Most jobs here are at home: a flat on the drive or at the kerb, or a tyre pressure warning that turns out to be a slow puncture. We check the tyre, repair it to BS AU 159 if the damage is in the repairable area, and reset the tyre pressure monitoring system afterwards so you leave with no warning lights.
               </p>
               <ul className="space-y-4 sm:space-y-5 text-left">
                 <FeatureItem
@@ -320,6 +319,35 @@ export default function SpringheadPage() {
           </div>
         </section>
 
+        {/* ── 4b. SPRINGHEAD SERVICE GUIDE (unique local content) ─── */}
+        <CityServiceGuide
+          eyebrow="Springhead Mobile Tyre Services"
+          heading="Mobile Tyre Services in Springhead, Between Lees and Grasscroft"
+          intro="Springhead is a residential village on the A669 between Lees and Grasscroft, a short drive from our Oldham base. Most of our work here is at home."
+          sections={[
+            {
+              title: "Quick to reach from Oldham",
+              body: "Springhead is only a short drive from our Oldham base along the A669, so it is usually one of our quicker callouts. Our typical response across Oldham is 20–30 minutes.",
+              link: { href: "/mobile-tyre-fitting-oldham", label: "Mobile tyre fitting Oldham" },
+            },
+            {
+              title: "Drives and kerbside parking",
+              body: "Streets around Cooper Street and Ashes Lane have a mix of driveways and kerbside parking. Either is fine, as long as there is safe room beside the wheel for the fitter to work.",
+              link: { href: "/home-tyre-fitting", label: "Home tyre fitting" },
+            },
+            {
+              title: "Punctures on the A669",
+              body: "If you get a flat on the A669 Oldham Road through Springhead, turn into a side road as soon as it is safe. Driving on a flat tyre ruins it, so stop and call us rather than carrying on.",
+              link: { href: "/emergency-mobile-tyre-fitting", label: "Emergency tyre fitting" },
+            },
+            {
+              title: "Tyre warning lights",
+              body: "A tyre pressure warning on the dashboard can mean a slow puncture. We can check the tyre, repair it if it is safe to, and reset the tyre pressure monitoring system afterwards.",
+              link: { href: "/tpms-reset", label: "TPMS reset" },
+            },
+          ]}
+        />
+
         {/* ── 5. WHY SPRINGHEAD DRIVERS CHOOSE US ──────────────── */}
         <WhyChooseUs city="Springhead" image="/images/tyres-fitting-anywhere.webp" />
 
@@ -338,6 +366,7 @@ export default function SpringheadPage() {
         {/* ── 7. FAQ ────────────────────────────────────────── */}
         <CityFaq
           canonical="https://onestoptyres247.co.uk/mobile-tyre-fitting-springhead"
+          parentCrumb={{ name: 'Mobile Tyre Fitting Oldham', item: 'https://onestoptyres247.co.uk/mobile-tyre-fitting-oldham' }}
           city="Springhead"
           faqs={[
             {
@@ -346,7 +375,7 @@ export default function SpringheadPage() {
             },
             {
               q: 'What areas around Springhead do you cover?',
-              a: 'Yes. We cover Springhead and the surrounding OL4 postcode area, along with Huddersfield Road and the routes connecting to Lees and Waterhead.',
+              a: 'We cover Springhead and the surrounding OL4 postcode area, along with Huddersfield Road and the routes connecting to Lees and Waterhead.',
             },
             {
               q: 'Can you repair a puncture instead of replacing my tyre in Springhead?',
@@ -355,6 +384,30 @@ export default function SpringheadPage() {
             {
               q: 'Can you fit tyres at my workplace near Huddersfield Road or Waterhead?',
               a: 'Yes. We regularly attend offices and business premises around Huddersfield Road and Waterhead, fitting your tyres while you work.',
+            },
+            {
+              q: "How quickly can you reach Springhead?",
+              a: "Springhead is a short drive from our Oldham base, and our typical response across Oldham is 20–30 minutes. We will confirm your arrival time when you call.",
+            },
+            {
+              q: "Do you cover Lees, Grasscroft and Lydgate?",
+              a: "Yes. Alongside Springhead we cover Lees, Grasscroft, Lydgate, Austerlands and Oldham town centre.",
+            },
+            {
+              q: "My tyre pressure light is on. Do I have a puncture?",
+              a: "It may be a slow puncture. Check the tyres for damage and call us. We can check the tyre, repair it if it is safe to, and reset the warning light.",
+            },
+            {
+              q: "Can you fit two tyres at once?",
+              a: "Yes. Tell us how many tyres you need and your tyre size when you call, so we bring them all in one visit.",
+            },
+            {
+              q: "Can I pay on the day?",
+              a: "We will confirm the price and how you can pay when you call, before the fitter sets off.",
+            },
+            {
+              q: "How long does mobile tyre fitting take in Springhead?",
+              a: "Once our fitter arrives, one tyre usually takes well under an hour, balancing included.",
             },
           ]}
         />

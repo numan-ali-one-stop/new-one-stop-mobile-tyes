@@ -346,7 +346,7 @@ export default function HalePage() {
             },
             {
               q: 'What areas around Hale do you cover?',
-              a: 'Yes. We cover Hale and the surrounding WA15 postcode area, along with Ashley Road, Hale Barns and the routes connecting to Altrincham and Timperley.',
+              a: 'We cover Hale and the surrounding WA15 postcode area, along with Ashley Road, Hale Barns and the routes connecting to Altrincham and Timperley.',
             },
             {
               q: 'Can you repair a puncture instead of replacing my tyre in Hale?',

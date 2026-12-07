@@ -1,6 +1,6 @@
 /* ─── City-specific FAQ section ────────────────────────────── */
 
-import { breadcrumbSchema, faqSchema, SITE_URL } from '@/lib/schema'
+import { breadcrumbSchema, faqSchema, SITE_URL, type BreadcrumbItem } from '@/lib/schema'
 import JsonLd from '@/components/JsonLd'
 
 export interface FaqEntry {
@@ -29,15 +29,18 @@ interface CityFaqProps {
   canonical?: string
   /** Human-readable breadcrumb label; defaults to "Mobile Tyre Fitting {city}" */
   breadcrumbName?: string
+  /** Parent borough hub for area pages, e.g. { name: 'Mobile Tyre Fitting Oldham', item: '…/mobile-tyre-fitting-oldham' } */
+  parentCrumb?: BreadcrumbItem
 }
 
-export default function CityFaq({ city, faqs, canonical, breadcrumbName }: CityFaqProps) {
+export default function CityFaq({ city, faqs, canonical, breadcrumbName, parentCrumb }: CityFaqProps) {
   const _faqSchema = faqSchema(faqs)
 
   const _breadcrumbSchema = canonical
     ? breadcrumbSchema([
         { name: 'Home', item: SITE_URL },
         { name: 'Service Area', item: `${SITE_URL}/service-area` },
+        ...(parentCrumb ? [parentCrumb] : []),
         { name: breadcrumbName ?? `Mobile Tyre Fitting ${city}`, item: canonical },
       ])
     : null

@@ -21,8 +21,9 @@ const _serviceSchema = pageServiceSchema({
   slug: 'mobile-tyre-fitting-uppermill',
   alternateName: '24/7 Mobile Tyre Fitting Uppermill',
   areaServed: 'Uppermill, Greater Manchester',
+  containedIn: 'Oldham',
   description:
-    'Need mobile tyre fitting in Uppermill? Get 24/7 tyre fitting, emergency tyre replacement and puncture repair at home, work or roadside.',
+    "Flat tyre in Uppermill (OL3)? 24/7 mobile tyre fitting & puncture repair at home, work or roadside — typically 20–30 mins from our Oldham base. Call 07759 708 646.",
 })
 
 const _organizationSchema = pageOrganizationSchema('mobile-tyre-fitting-uppermill')
@@ -34,9 +35,9 @@ const _automotiveBusinessSchema = automotiveBusinessSchema({
 })
 
 export const metadata = buildMetadata({
-  title: 'Mobile Tyre Fitting Uppermill | 24/7 Tyre Replacement',
+  title: "Mobile Tyre Fitting Uppermill, Oldham | 24/7 Puncture Repair",
   description:
-    'Need mobile tyre fitting in Uppermill? Get 24/7 tyre fitting, emergency tyre replacement and puncture repair at home, work or roadside.',
+    "Flat tyre in Uppermill (OL3)? 24/7 mobile tyre fitting & puncture repair at home, work or roadside — typically 20–30 mins from our Oldham base. Call 07759 708 646.",
   path: '/mobile-tyre-fitting-uppermill',
 })
 
@@ -435,6 +436,7 @@ export default function UppermillPage() {
         {/* ── 10. FAQ ───────────────────────────────────────── */}
         <CityFaq
           canonical="https://onestoptyres247.co.uk/mobile-tyre-fitting-uppermill"
+          parentCrumb={{ name: 'Mobile Tyre Fitting Oldham', item: 'https://onestoptyres247.co.uk/mobile-tyre-fitting-oldham' }}
           city="Uppermill"
           faqs={[
             {

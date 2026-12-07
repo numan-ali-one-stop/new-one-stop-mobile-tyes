@@ -346,7 +346,7 @@ export default function AudenshawPage() {
             },
             {
               q: 'What areas around Audenshaw do you cover?',
-              a: 'Yes. We cover Audenshaw and the surrounding M34 postcode area, along with Audenshaw Road, the Audenshaw Reservoirs and the routes connecting to Denton and Droylsden.',
+              a: 'We cover Audenshaw and the surrounding M34 postcode area, along with Audenshaw Road, the Audenshaw Reservoirs and the routes connecting to Denton and Droylsden.',
             },
             {
               q: 'Can you repair a puncture instead of replacing my tyre in Audenshaw?',

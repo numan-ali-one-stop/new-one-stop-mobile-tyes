@@ -346,7 +346,7 @@ export default function OldTraffordPage() {
             },
             {
               q: 'What areas around Old Trafford do you cover?',
-              a: 'Yes. We cover Old Trafford and the surrounding M16 postcode area, along with Warwick Road, Trafford Park and the routes connecting to Stretford and Manchester city centre.',
+              a: 'We cover Old Trafford and the surrounding M16 postcode area, along with Warwick Road, Trafford Park and the routes connecting to Stretford and Manchester city centre.',
             },
             {
               q: 'Can you repair a puncture instead of replacing my tyre in Old Trafford?',

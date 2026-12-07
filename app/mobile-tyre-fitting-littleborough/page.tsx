@@ -346,7 +346,7 @@ export default function LittleboroughPage() {
             },
             {
               q: 'What areas around Littleborough do you cover?',
-              a: 'Yes. We cover Littleborough and the surrounding OL15 postcode area, along with Church Street, Hollingworth Lake and the routes connecting to Wardle and Summit.',
+              a: 'We cover Littleborough and the surrounding OL15 postcode area, along with Church Street, Hollingworth Lake and the routes connecting to Wardle and Summit.',
             },
             {
               q: 'Can you repair a puncture instead of replacing my tyre in Littleborough?',

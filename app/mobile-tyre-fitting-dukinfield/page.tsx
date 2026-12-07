@@ -346,7 +346,7 @@ export default function DukinfieldPage() {
             },
             {
               q: 'What areas around Dukinfield do you cover?',
-              a: 'Yes. We cover Dukinfield and the surrounding SK16 postcode area, along with Astley Street, King Street and the routes connecting to Stalybridge and Hyde.',
+              a: 'We cover Dukinfield and the surrounding SK16 postcode area, along with Astley Street, King Street and the routes connecting to Stalybridge and Hyde.',
             },
             {
               q: 'Can you repair a puncture instead of replacing my tyre in Dukinfield?',

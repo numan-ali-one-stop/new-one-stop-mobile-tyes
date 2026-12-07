@@ -346,7 +346,7 @@ export default function MilnrowPage() {
             },
             {
               q: 'What areas around Milnrow do you cover?',
-              a: 'Yes. We cover Milnrow and the surrounding OL16 postcode area, along with Newhey Road, Rochdale Road and the routes connecting to Newhey and Shaw.',
+              a: 'We cover Milnrow and the surrounding OL16 postcode area, along with Newhey Road, Rochdale Road and the routes connecting to Newhey and Shaw.',
             },
             {
               q: 'Can you repair a puncture instead of replacing my tyre in Milnrow?',

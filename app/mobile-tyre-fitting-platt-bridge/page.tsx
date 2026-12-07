@@ -346,7 +346,7 @@ export default function PlattBridgePage() {
             },
             {
               q: 'What areas around Platt Bridge do you cover?',
-              a: 'Yes. We cover Platt Bridge and the surrounding WN2 postcode area, along with Warrington Road and the routes connecting to Ince-in-Makerfield and Abram.',
+              a: 'We cover Platt Bridge and the surrounding WN2 postcode area, along with Warrington Road and the routes connecting to Ince-in-Makerfield and Abram.',
             },
             {
               q: 'Can you repair a puncture instead of replacing my tyre in Platt Bridge?',

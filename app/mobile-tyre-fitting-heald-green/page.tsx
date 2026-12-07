@@ -346,7 +346,7 @@ export default function HealdGreenPage() {
             },
             {
               q: 'What areas around Heald Green do you cover?',
-              a: 'Yes. We cover Heald Green and the surrounding SK8 postcode area, along with Finney Lane, Outwood Road and the routes connecting to Gatley and Manchester Airport.',
+              a: 'We cover Heald Green and the surrounding SK8 postcode area, along with Finney Lane, Outwood Road and the routes connecting to Gatley and Manchester Airport.',
             },
             {
               q: 'Can you repair a puncture instead of replacing my tyre in Heald Green?',

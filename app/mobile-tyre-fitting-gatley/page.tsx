@@ -346,7 +346,7 @@ export default function GatleyPage() {
             },
             {
               q: 'What areas around Gatley do you cover?',
-              a: 'Yes. We cover Gatley and the surrounding SK8 postcode area, along with Church Road, Styal Road and the routes connecting to Cheadle and Heald Green.',
+              a: 'We cover Gatley and the surrounding SK8 postcode area, along with Church Road, Styal Road and the routes connecting to Cheadle and Heald Green.',
             },
             {
               q: 'Can you repair a puncture instead of replacing my tyre in Gatley?',
