@@ -222,7 +222,7 @@ export default function ServicesPage() {
               <img
                 className="relative rounded-2xl shadow-xl w-full h-[300px] sm:h-[400px] lg:h-[500px] object-cover"
                 src="/images/professional-mobile-tyre-fitting.webp"
-                alt="Professional tyre technician from One Stop Mobile Tyres 24/7"
+                alt="One Stop Mobile Tyres 24/7 van with its fitting bay open beside a black SUV with its front wheel removed"
                 width={800}
                 height={500}
                 loading="lazy"

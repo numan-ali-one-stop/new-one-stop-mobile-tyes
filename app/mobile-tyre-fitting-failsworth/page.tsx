@@ -264,8 +264,8 @@ export default function FailsworthPage() {
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
                 className="relative z-10 rounded-2xl sm:rounded-3xl shadow-2xl border-4 sm:border-8 border-slate-50 w-full object-cover"
-                src="/images/tyre-fitting-in-emergency.webp"
-                alt="Mobile tyre fitting technician"
+                src="/images/seat-ibiza-roadside-tyre-change.jpg"
+                alt="Red SEAT Ibiza jacked up on a verge for a roadside tyre change, the One Stop Mobile Tyres van behind, mobile tyre fitting in Failsworth"
                 width={800}
                 height={600}
                 loading="lazy"

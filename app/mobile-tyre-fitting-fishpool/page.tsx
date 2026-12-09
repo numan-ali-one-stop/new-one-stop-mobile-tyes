@@ -263,7 +263,7 @@ export default function FishpoolPage() {
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
                 className="relative z-10 rounded-2xl sm:rounded-3xl shadow-2xl border-4 sm:border-8 border-slate-50 w-full object-cover"
-                src="/images/247%20Mobile%20Tyre%20Fitting%20Fishpool.jpg"
+                src="/images/mobile-tyre-fitting-fishpool.jpg"
                 alt="White Mini on a trolley jack in a car park for mobile tyre fitting in Fishpool, Bury"
                 width={800}
                 height={600}

@@ -196,7 +196,7 @@ export default function LockingNutRemovalPage() {
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
               src="/images/professional-locking-wheel-nut-removal-carried-out-at-your-location.jpg"
-              alt="Professional locking wheel nut removal carried out at your location"
+              alt="Black Audi A3 Sportback with its front wheel removed on a residential street for locking wheel nut removal"
               className="w-full rounded-2xl sm:rounded-3xl shadow-2xl object-cover"
               width={800}
               height={600}
@@ -292,7 +292,7 @@ export default function LockingNutRemovalPage() {
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
               src="/images/fast-assistance-for-lost-or-damaged-locking-wheel-nut-keys-at-your-location.jpg"
-              alt="Fast assistance for lost or damaged locking wheel nut keys at your location"
+              alt="Blue Audi RS6 Avant raised on a trolley jack in a yard for locking wheel nut removal"
               className="w-full rounded-2xl sm:rounded-3xl shadow-2xl object-cover"
               width={800}
               height={600}

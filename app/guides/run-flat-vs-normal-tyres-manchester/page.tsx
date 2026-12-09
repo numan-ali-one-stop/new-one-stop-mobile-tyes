@@ -79,7 +79,7 @@ export default function RunFlatVsNormalGuide() {
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img
           src="/images/mobile-tyre-fitting-service.webp"
-          alt="Mobile tyre fitting technician replacing a tyre in Manchester"
+          alt="One Stop Mobile Tyres 24/7 van with its side door open on a call-out to replace run-flat and standard tyres in Manchester"
           className="absolute inset-0 w-full h-full object-cover object-center"
           width={1600}
           height={900}

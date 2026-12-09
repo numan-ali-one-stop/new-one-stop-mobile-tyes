@@ -263,7 +263,7 @@ export default function BirtlePage() {
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
                 className="relative z-10 rounded-2xl sm:rounded-3xl shadow-2xl border-4 sm:border-8 border-slate-50 w-full object-cover"
-                src="/images/247%20Mobile%20Tyre%20Fitting%20Birtle.jpg"
+                src="/images/mobile-tyre-fitting-birtle.jpg"
                 alt="White Porsche Cayenne raised on a jack for mobile tyre fitting on a gravel driveway in Birtle"
                 width={800}
                 height={600}

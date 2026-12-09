@@ -80,7 +80,7 @@ export default function MetOfficeAugustWeatherGuide() {
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img
           src="/images/mobile-tyre-fitting-manchester.webp"
-          alt="Mobile tyre fitting technician checking a tyre in Greater Manchester"
+          alt="Grey Vauxhall Astra on a trolley jack with the One Stop Mobile Tyres van behind, mobile tyre fitting across Greater Manchester"
           className="absolute inset-0 w-full h-full object-cover object-center"
           width={1600}
           height={900}

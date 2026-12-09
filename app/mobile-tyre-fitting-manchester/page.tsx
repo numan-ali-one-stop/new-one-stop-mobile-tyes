@@ -312,7 +312,7 @@ export default function ManchesterPage() {
               <img
                 className="relative z-10 rounded-2xl sm:rounded-3xl shadow-2xl border-4 sm:border-8 border-slate-50 w-full object-cover"
                 src="/images/tyres-fitting-anywhere.webp"
-                alt="Mobile tyre fitting technician"
+                alt="One Stop Mobile Tyres 24/7 van beside a black SUV with its front wheel removed, mobile tyre fitting in Manchester"
                 width={800}
                 height={600}
                 loading="lazy"

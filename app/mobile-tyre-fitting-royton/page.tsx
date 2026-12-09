@@ -264,8 +264,8 @@ export default function RoytonPage() {
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
                 className="relative z-10 rounded-2xl sm:rounded-3xl shadow-2xl border-4 sm:border-8 border-slate-50 w-full object-cover"
-                src="/images/tyre-fitting-in-emergency.webp"
-                alt="Mobile tyre fitting technician"
+                src="/images/land-rover-discovery-sport-call-out.jpg"
+                alt="Red Land Rover Discovery Sport with the One Stop Mobile Tyres van parked alongside on a call-out, mobile tyre fitting in Royton"
                 width={800}
                 height={600}
                 loading="lazy"

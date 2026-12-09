@@ -89,7 +89,7 @@ export default function TyreSafetyAugustWeatherGuide() {
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img
           src="/images/tyre-fitting-in-emergency.webp"
-          alt="Mobile tyre fitting technician changing a tyre beside a car on a Greater Manchester roadside"
+          alt="One Stop Mobile Tyres 24/7 van with its side door open on a summer tyre call-out across Greater Manchester"
           className="absolute inset-0 w-full h-full object-cover object-center"
           width={1600}
           height={900}

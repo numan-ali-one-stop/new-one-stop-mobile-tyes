@@ -184,7 +184,7 @@ export default function TpmsResetPage() {
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
               src="/images/professional-tpms-reset-and-sensor-services-carried-out-at-your-location.jpg"
-              alt="Professional TPMS reset and sensor services carried out at your location"
+              alt="Grey Mazda 3 on a jack beside the One Stop Mobile Tyres van outside a tyre warehouse for a TPMS reset"
               className="w-full rounded-2xl sm:rounded-3xl shadow-2xl object-cover"
               width={800}
               height={600}
@@ -280,7 +280,7 @@ export default function TpmsResetPage() {
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
               src="/images/home-tyre-fitting.webp"
-              alt="Mobile TPMS reset at a customer's location"
+              alt="One Stop Mobile Tyres 24/7 van replacing a tyre on a touring caravan outside a house"
               className="w-full rounded-2xl sm:rounded-3xl shadow-2xl object-cover"
               width={800}
               height={600}

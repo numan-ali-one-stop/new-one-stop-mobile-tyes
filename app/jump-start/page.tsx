@@ -219,7 +219,7 @@ export default function JumpStartPage() {
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
               src="/images/professional-car-battery-jump-start-service-at-your-location.jpg"
-              alt="Professional car battery jump start service at your location"
+              alt="DPD delivery van jacked up on a residential road, with the One Stop Mobile Tyres van parked nearby on a call-out"
               className="w-full rounded-2xl sm:rounded-3xl shadow-2xl object-cover"
               width={800}
               height={600}
@@ -385,7 +385,7 @@ export default function JumpStartPage() {
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
               src="/images/reliable-car-battery-jump-starter-assistance-when-your-vehicle-will-not-start.jpg"
-              alt="Reliable car battery jump starter assistance when your vehicle will not start"
+              alt="Iveco recovery truck carrying two cars, stopped at the roadside at night during a call-out"
               className="w-full rounded-2xl sm:rounded-3xl shadow-2xl object-cover"
               width={800}
               height={600}

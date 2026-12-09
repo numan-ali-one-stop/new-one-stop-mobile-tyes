@@ -1,0 +1,249 @@
+{
+  "_readme": "Customer number plates to blur, as fractions of the image [x0, y0, x1, y1]. Applied by scripts/blur-plates.py. The company's own van plates are deliberately not blurred.",
+  "boxes": {
+    "images/convenient-home-tyre-replacement-for-cars-carried-out-by-professional-mobile-tyre-fitters.jpg": [
+      [
+        0,
+        0.7,
+        0.13,
+        0.79
+      ]
+    ],
+    "images/home-tyre-fitting-driveway-preparation.webp": [
+      [
+        0,
+        0.7,
+        0.13,
+        0.79
+      ]
+    ],
+    "images/tyre-repair-or-replacement.webp": [
+      [
+        0.06,
+        0.41,
+        0.18,
+        0.53
+      ]
+    ],
+    "images/mobile-tyre-puncture-repair-that-comes-directly-to-you-when-you-need-help.jpg": [
+      [
+        0.72,
+        0.65,
+        0.87,
+        0.77
+      ]
+    ],
+    "images/land-rover-discovery-sport-call-out.jpg": [
+      [
+        0.14,
+        0.5,
+        0.3,
+        0.58
+      ]
+    ],
+    "images/fast-assistance-for-lost-or-damaged-locking-wheel-nut-keys-at-your-location.jpg": [
+      [
+        0.22,
+        0.45,
+        0.38,
+        0.54
+      ]
+    ],
+    "images/emergency-roadside-assistance-when-you-need-fast-help-on-the-road.jpg": [
+      [
+        0.07,
+        0.46,
+        0.165,
+        0.51
+      ]
+    ],
+    "images/tesla-model-x-night-tyre-change.jpg": [
+      [
+        0.09,
+        0.68,
+        0.2,
+        0.79
+      ]
+    ],
+    "images/meet-the-team-providing-reliable-mobile-tyre-services-across-greater-manchester.jpg": [
+      [
+        0.06,
+        0.495,
+        0.12,
+        0.545
+      ]
+    ],
+    "images/professional-home-tyre-fitting-that-comes-directly-to-your-location.jpg": [
+      [
+        0.885,
+        0.62,
+        0.935,
+        0.685
+      ]
+    ],
+    "images/professional-locking-wheel-nut-removal-carried-out-at-your-location.jpg": [
+      [
+        0.77,
+        0.555,
+        0.925,
+        0.655
+      ]
+    ],
+    "images/professional-car-battery-jump-start-service-at-your-location.jpg": [
+      [
+        0.505,
+        0.58,
+        0.555,
+        0.625
+      ]
+    ],
+    "images/reliable-car-battery-jump-starter-assistance-when-your-vehicle-will-not-start.jpg": [
+      [
+        0.81,
+        0.73,
+        0.92,
+        0.81
+      ]
+    ],
+    "images/safe-and-professional-car-tyre-puncture-repair-at-your-location.jpg": [
+      [
+        0.19,
+        0.54,
+        0.36,
+        0.625
+      ]
+    ],
+    "images/mobile-tyre-fitting-manchester.webp": [
+      [
+        0.115,
+        0.715,
+        0.29,
+        0.795
+      ]
+    ],
+    "images/mobile-tyre-fitting-one-stop-tyres-24-7.webp": [
+      [
+        0.32,
+        0.505,
+        0.37,
+        0.545
+      ]
+    ],
+    "images/mobile-tyre-fitting-ainsworth.jpg": [
+      [
+        0.9,
+        0.555,
+        0.965,
+        0.61
+      ]
+    ],
+    "images/mobile-tyre-fitting-birtle.jpg": [
+      [
+        0,
+        0.61,
+        0.085,
+        0.69
+      ]
+    ],
+    "images/mobile-tyre-fitting-bury.jpg": [
+      [
+        0.905,
+        0.58,
+        0.965,
+        0.625
+      ]
+    ],
+    "images/mobile-tyre-fitting-edenfield.jpg": [
+      [
+        0.745,
+        0.53,
+        0.825,
+        0.58
+      ]
+    ],
+    "images/mobile-tyre-fitting-fishpool.jpg": [
+      [
+        0.055,
+        0.535,
+        0.15,
+        0.64
+      ],
+      [
+        0.02,
+        0.4,
+        0.12,
+        0.47
+      ]
+    ],
+    "images/mobile-tyre-fitting-heap-bridge.jpg": [
+      [
+        0.92,
+        0.82,
+        1.0,
+        0.91
+      ],
+      [
+        0.02,
+        0.265,
+        0.09,
+        0.315
+      ]
+    ],
+    "images/mobile-tyre-fitting-holcombe.jpg": [
+      [
+        0.11,
+        0.55,
+        0.32,
+        0.61
+      ]
+    ],
+    "images/mobile-tyre-fitting-prestwich.jpg": [
+      [
+        0.62,
+        0.69,
+        0.775,
+        0.77
+      ]
+    ],
+    "images/mobile-tyre-fitting-radcliffe.jpg": [
+      [
+        0.58,
+        0.68,
+        0.8,
+        0.815
+      ]
+    ],
+    "images/mobile-tyre-fitting-simister.jpg": [
+      [
+        0.14,
+        0.745,
+        0.355,
+        0.845
+      ]
+    ],
+    "images/mobile-tyre-fitting-summerseat.jpg": [
+      [
+        0.635,
+        0.41,
+        0.775,
+        0.5
+      ]
+    ],
+    "images/mobile-tyre-fitting-tottington.jpg": [
+      [
+        0.58,
+        0.625,
+        0.76,
+        0.705
+      ]
+    ],
+    "images/mobile-tyre-fitting-whitefield.jpg": [
+      [
+        0.945,
+        0.585,
+        1.0,
+        0.68
+      ]
+    ]
+  }
+}

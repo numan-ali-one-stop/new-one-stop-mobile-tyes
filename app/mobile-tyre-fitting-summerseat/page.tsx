@@ -263,7 +263,7 @@ export default function SummerseatPage() {
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
                 className="relative z-10 rounded-2xl sm:rounded-3xl shadow-2xl border-4 sm:border-8 border-slate-50 w-full object-cover"
-                src="/images/247%20Mobile%20Tyre%20Fitting%20Summerseat.jpg"
+                src="/images/mobile-tyre-fitting-summerseat.jpg"
                 alt="Black Audi saloon with its rear wheel off during a driveway tyre replacement in Summerseat"
                 width={800}
                 height={600}

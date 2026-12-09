@@ -2,16 +2,16 @@ import Image from 'next/image'
 
 /** Genuine call-out photos from completed jobs (not stock imagery), shown as proof of real work. */
 const JOBS: { src: string; alt: string }[] = [
-  { src: '/images/tyre-change-home-driveway.jpg', alt: 'Mobile tyre fitting completed on a customer’s driveway' },
-  { src: '/images/front-wheel-removed-driveway.jpg', alt: 'Front wheel removed for a tyre change on a home driveway' },
-  { src: '/images/night-tyre-change-car-park.jpg', alt: 'Night-time tyre change in a car park' },
-  { src: '/images/suv-tyre-change-driveway.jpg', alt: 'SUV tyre change carried out on a driveway' },
-  { src: '/images/wheel-change-car-park.jpg', alt: 'Wheel change completed in a car park' },
-  { src: '/images/tyre-fitting-house-driveway.jpg', alt: 'Tyre fitting completed outside a customer’s house' },
-  { src: '/images/rear-wheel-removed-street.jpg', alt: 'Rear wheel removed for a roadside tyre repair' },
-  { src: '/images/front-wheel-removed-street.jpg', alt: 'Front wheel removed for a street-side tyre change' },
-  { src: '/images/night-callout-driveway.jpg', alt: 'Night-time call-out tyre fitting on a driveway' },
-  { src: '/images/tyre-fitting-home-patio.jpg', alt: 'Mobile tyre fitting carried out at a customer’s home' },
+  { src: '/images/tyre-change-home-driveway.jpg', alt: 'Green Audi S3 with its rear wheel off for a tyre change on a customer’s block-paved driveway' },
+  { src: '/images/front-wheel-removed-driveway.jpg', alt: 'Black electric saloon with its front wheel removed for a tyre change on a home driveway' },
+  { src: '/images/night-tyre-change-car-park.jpg', alt: 'Yellow Mercedes-AMG hatchback with its front wheel off during a night-time tyre change in a car park' },
+  { src: '/images/suv-tyre-change-driveway.jpg', alt: 'Grey BMW SUV raised on a trolley jack on a driveway for a tyre change' },
+  { src: '/images/wheel-change-car-park.jpg', alt: 'Blue Audi RS6 Avant raised on a trolley jack for a wheel change in a yard' },
+  { src: '/images/bmw-ix-tyre-change-driveway.jpg', alt: 'Black BMW iX on a trolley jack on a driveway with the One Stop Mobile Tyres van parked behind' },
+  { src: '/images/rear-wheel-removed-street.jpg', alt: 'Grey Audi S1 with its rear wheel removed at the kerb for a roadside tyre repair' },
+  { src: '/images/front-wheel-removed-street.jpg', alt: 'Black Audi A3 with its front wheel removed for a street-side tyre change' },
+  { src: '/images/night-callout-driveway.jpg', alt: 'Car raised on a jack on a driveway during a night-time tyre call-out' },
+  { src: '/images/tyre-fitting-home-patio.jpg', alt: 'Black Mini Clubman jacked up on a garden patio for a tyre fitting at home' },
 ]
 
 export default function RealJobsGallery() {

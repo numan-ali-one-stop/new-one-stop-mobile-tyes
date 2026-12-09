@@ -311,7 +311,7 @@ export default function MobileTyreFittingPage() {
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
               src="/images/mobile-tyre-fitting-for-cars-suvs-and-vans-at-your-location.jpg"
-              alt="Mobile tyre fitting for cars, SUVs and vans at your location"
+              alt="Grey Mercedes C-Class coupe jacked up on an industrial estate while a new wheel waits by the One Stop Mobile Tyres van"
               className="w-full rounded-2xl sm:rounded-3xl shadow-2xl object-cover"
               width={800}
               height={600}

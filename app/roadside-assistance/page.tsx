@@ -208,7 +208,7 @@ export default function RoadsideAssistancePage() {
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
               src="/images/professional-roadside-assistance-wherever-you-need-help-across-greater-manchester.jpg"
-              alt="Professional roadside assistance wherever you need help across the UK"
+              alt="White Ford Fiesta ST with its front wheel removed on a wet driveway, the One Stop Mobile Tyres van parked behind"
               className="w-full rounded-2xl sm:rounded-3xl shadow-2xl object-cover"
               width={800}
               height={600}
@@ -311,7 +311,7 @@ export default function RoadsideAssistancePage() {
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
               src="/images/emergency-roadside-assistance-when-you-need-fast-help-on-the-road.jpg"
-              alt="Emergency roadside assistance when you need fast help on the road"
+              alt="One Stop Mobile Tyres 24/7 van with its side door open beside a blue Audi RS6 Avant on an emergency call-out"
               className="w-full rounded-2xl sm:rounded-3xl shadow-2xl object-cover"
               width={800}
               height={600}

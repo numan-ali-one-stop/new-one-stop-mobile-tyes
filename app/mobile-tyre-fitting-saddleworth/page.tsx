@@ -264,8 +264,8 @@ export default function SaddleworthPage() {
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
                 className="relative z-10 rounded-2xl sm:rounded-3xl shadow-2xl border-4 sm:border-8 border-slate-50 w-full object-cover"
-                src="/images/tyre-fitting-in-emergency.webp"
-                alt="Mobile tyre fitting technician"
+                src="/images/mobile-tyre-van-motorhome-call-out.jpg"
+                alt="One Stop Mobile Tyres 24/7 van with its side door open beside a motorhome on a call-out, mobile tyre fitting in Saddleworth"
                 width={800}
                 height={600}
                 loading="lazy"

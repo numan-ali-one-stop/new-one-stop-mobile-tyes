@@ -1,0 +1,541 @@
+{
+  "_readme": "Read by scripts/geotag-images.py. Paths are relative to public/. gps: keep = phone's recorded fix, base = Alliance Mill Oldham, null = graphic (no GPS). Keep each description in step with the image's alt text in the code.",
+  "images": [
+    {
+      "file": "images/24-7-professional-roadside-assistance-across-greater-manchester.jpg",
+      "rename": "images/seat-ibiza-roadside-tyre-change.jpg",
+      "gps": "keep",
+      "city": "Oldham",
+      "description": "Red SEAT Ibiza jacked up on a leaf-covered verge for a roadside tyre change, with the One Stop Mobile Tyres van parked behind"
+    },
+    {
+      "file": "images/convenient-home-tyre-replacement-for-cars-carried-out-by-professional-mobile-tyre-fitters.jpg",
+      "gps": "keep",
+      "city": "Oldham",
+      "description": "Red Smart #1 on a trolley jack outside new-build homes during a home tyre replacement by the One Stop Mobile Tyres van"
+    },
+    {
+      "file": "images/emergency-roadside-assistance-when-you-need-fast-help-on-the-road.jpg",
+      "gps": "keep",
+      "city": "Oldham",
+      "description": "One Stop Mobile Tyres 24/7 van with its side door open beside a blue Audi RS6 Avant on an emergency call-out"
+    },
+    {
+      "file": "images/fast-and-reliable-mobile-car-battery-jump-start-assistance-across-greater-manchester.jpg",
+      "rename": "images/land-rover-discovery-sport-call-out.jpg",
+      "gps": "keep",
+      "city": "Oldham",
+      "description": "Red Land Rover Discovery Sport on a new-build estate with the One Stop Mobile Tyres van parked alongside on a call-out"
+    },
+    {
+      "file": "images/fast-assistance-for-lost-or-damaged-locking-wheel-nut-keys-at-your-location.jpg",
+      "gps": "keep",
+      "city": "Oldham",
+      "description": "Blue Audi RS6 Avant raised on a trolley jack in a yard for locking wheel nut removal"
+    },
+    {
+      "file": "images/get-in-touch-for-fast-and-reliable-mobile-tyre-assistance-across-greater-manchester.jpg",
+      "rename": "images/tesla-model-x-night-tyre-change.jpg",
+      "gps": "keep",
+      "city": "Oldham",
+      "description": "Black Tesla Model X on a jack under floodlights at night, with the One Stop Mobile Tyres van open behind it"
+    },
+    {
+      "file": "images/meet-the-team-providing-reliable-mobile-tyre-services-across-greater-manchester.jpg",
+      "gps": "keep",
+      "city": "Oldham",
+      "description": "Rear of the One Stop Mobile Tyres 24/7 van with red and yellow chevrons, parked beside a red Land Rover Discovery Sport"
+    },
+    {
+      "file": "images/mobile-tyre-fitting-for-cars-suvs-and-vans-at-your-location.jpg",
+      "gps": "keep",
+      "city": "Oldham",
+      "description": "Grey Mercedes C-Class coupe jacked up on an industrial estate while a new wheel waits by the One Stop Mobile Tyres van"
+    },
+    {
+      "file": "images/mobile-tyre-puncture-repair-that-comes-directly-to-you-when-you-need-help.jpg",
+      "gps": "keep",
+      "city": "Oldham",
+      "description": "Green Audi S3 on a trolley jack in a residential car park with the One Stop Mobile Tyres van parked behind"
+    },
+    {
+      "file": "images/professional-car-battery-jump-start-service-at-your-location.jpg",
+      "gps": "keep",
+      "city": "Oldham",
+      "description": "DPD delivery van jacked up on a residential road, with the One Stop Mobile Tyres van parked nearby on a call-out"
+    },
+    {
+      "file": "images/professional-home-tyre-fitting-that-comes-directly-to-your-location.jpg",
+      "gps": "keep",
+      "city": "Oldham",
+      "description": "White Range Rover Velar on a jack outside a house while the One Stop Mobile Tyres van carries out a home tyre fitting"
+    },
+    {
+      "file": "images/professional-locking-wheel-nut-removal-carried-out-at-your-location.jpg",
+      "gps": "keep",
+      "city": "Oldham",
+      "description": "Black Audi A3 Sportback with its front wheel removed on a residential street for locking wheel nut removal"
+    },
+    {
+      "file": "images/professional-mobile-tpms-reset-and-sensor-services-at-your-location.jpg",
+      "rename": "images/tesla-model-3-driveway-tyre-change.jpg",
+      "gps": "keep",
+      "city": "Oldham",
+      "description": "Grey Tesla Model 3 with its front wheel removed on a block-paved driveway beside the One Stop Mobile Tyres van"
+    },
+    {
+      "file": "images/professional-mobile-tyre-services-you-can-rely-on-across-greater-manchester.jpg",
+      "rename": "images/mobile-tyre-van-motorhome-call-out.jpg",
+      "gps": "keep",
+      "city": "Oldham",
+      "description": "One Stop Mobile Tyres 24/7 van with its side door open next to a motorhome on a sunny residential street"
+    },
+    {
+      "file": "images/professional-roadside-assistance-wherever-you-need-help-across-greater-manchester.jpg",
+      "gps": "keep",
+      "city": "Oldham",
+      "description": "White Ford Fiesta ST with its front wheel removed on a wet driveway, the One Stop Mobile Tyres van parked behind"
+    },
+    {
+      "file": "images/professional-tpms-reset-and-sensor-services-carried-out-at-your-location.jpg",
+      "gps": "keep",
+      "city": "Oldham",
+      "description": "Grey Mazda 3 on a jack beside the One Stop Mobile Tyres van outside a tyre warehouse for a TPMS reset"
+    },
+    {
+      "file": "images/professional-tyre-services-and-replacement-across-greater-manchester.jpg",
+      "gps": "keep",
+      "city": "Oldham",
+      "description": "One Stop Mobile Tyres 24/7 van with its fitting bay open on a residential street, a car jacked up behind it for a tyre replacement"
+    },
+    {
+      "file": "images/reliable-car-battery-jump-starter-assistance-when-your-vehicle-will-not-start.jpg",
+      "gps": "keep",
+      "city": "Oldham",
+      "description": "Iveco recovery truck carrying two cars, stopped at the roadside at night during a call-out"
+    },
+    {
+      "file": "images/safe-and-professional-car-tyre-puncture-repair-at-your-location.jpg",
+      "gps": "keep",
+      "city": "Oldham",
+      "description": "Silver Ford Kuga on a jack on a block-paved driveway outside a detached house for a puncture repair"
+    },
+    {
+      "file": "images/IMG_2098.jpeg",
+      "rename": "images/mobile-tyre-fitting-van-golborne.jpg",
+      "gps": "keep",
+      "city": "Golborne",
+      "keywords": [
+        "mobile tyre fitting",
+        "Golborne",
+        "Wigan",
+        "Greater Manchester"
+      ],
+      "description": "One Stop Mobile Tyres 24/7 van with its side door open on a call-out to a grey SUV near Golborne"
+    },
+    {
+      "file": "images/IMG_2100.jpeg",
+      "rename": "images/bmw-ix-tyre-change-driveway.jpg",
+      "gps": "base",
+      "city": "Oldham",
+      "description": "Black BMW iX on a trolley jack on a driveway with the One Stop Mobile Tyres van parked behind"
+    },
+    {
+      "file": "images/247 Mobile Tyre Fitting Ainsworth.jpg",
+      "rename": "images/mobile-tyre-fitting-ainsworth.jpg",
+      "gps": "keep",
+      "city": "Ainsworth",
+      "keywords": [
+        "mobile tyre fitting",
+        "Ainsworth",
+        "Bury",
+        "Greater Manchester"
+      ],
+      "description": "Mobile tyre fitting van beside a dark SUV with its wheel removed for a new tyre in Ainsworth"
+    },
+    {
+      "file": "images/247 Mobile Tyre Fitting Birtle.jpg",
+      "rename": "images/mobile-tyre-fitting-birtle.jpg",
+      "gps": "keep",
+      "city": "Birtle",
+      "keywords": [
+        "mobile tyre fitting",
+        "Birtle",
+        "Bury",
+        "Greater Manchester"
+      ],
+      "description": "White Porsche Cayenne raised on a jack for mobile tyre fitting on a gravel driveway in Birtle"
+    },
+    {
+      "file": "images/247 Mobile Tyre Fitting Bury.jpg",
+      "rename": "images/mobile-tyre-fitting-bury.jpg",
+      "gps": "keep",
+      "city": "Bury",
+      "keywords": [
+        "mobile tyre fitting",
+        "Bury",
+        "Greater Manchester"
+      ],
+      "description": "One Stop Mobile Tyres 24/7 van parked beside a white SUV during a mobile tyre fitting in Bury"
+    },
+    {
+      "file": "images/247 Mobile Tyre Fitting Edenfield.jpg",
+      "rename": "images/mobile-tyre-fitting-edenfield.jpg",
+      "gps": "keep",
+      "city": "Edenfield",
+      "keywords": [
+        "mobile tyre fitting",
+        "Edenfield",
+        "Rossendale",
+        "Bury"
+      ],
+      "description": "One Stop Mobile Tyres van attending a white SUV for tyre replacement in Edenfield"
+    },
+    {
+      "file": "images/247 Mobile Tyre Fitting Fishpool.jpg",
+      "rename": "images/mobile-tyre-fitting-fishpool.jpg",
+      "gps": "keep",
+      "city": "Fishpool",
+      "keywords": [
+        "mobile tyre fitting",
+        "Fishpool",
+        "Bury",
+        "Greater Manchester"
+      ],
+      "description": "White Mini on a trolley jack in a car park for mobile tyre fitting in Fishpool, Bury"
+    },
+    {
+      "file": "images/247 Mobile Tyre Fitting Greenmount.jpg",
+      "rename": "images/mobile-tyre-fitting-greenmount.jpg",
+      "gps": "keep",
+      "city": "Greenmount",
+      "keywords": [
+        "mobile tyre fitting",
+        "Greenmount",
+        "Bury",
+        "Greater Manchester"
+      ],
+      "description": "White hatchback lifted on a jack outside a home for a mobile tyre change in Greenmount"
+    },
+    {
+      "file": "images/247 Mobile Tyre Fitting Heap Bridge.jpg",
+      "rename": "images/mobile-tyre-fitting-heap-bridge.jpg",
+      "gps": "keep",
+      "city": "Heap Bridge",
+      "keywords": [
+        "mobile tyre fitting",
+        "Heap Bridge",
+        "Bury",
+        "Greater Manchester"
+      ],
+      "description": "White Ford Transit Custom van having a tyre replaced on site in Heap Bridge, Bury"
+    },
+    {
+      "file": "images/247 Mobile Tyre Fitting Holcombe.jpg",
+      "rename": "images/mobile-tyre-fitting-holcombe.jpg",
+      "gps": "keep",
+      "city": "Holcombe",
+      "keywords": [
+        "mobile tyre fitting",
+        "Holcombe",
+        "Bury",
+        "Greater Manchester"
+      ],
+      "description": "Blue Tesla with its wheel removed for mobile tyre fitting outside a stone house in Holcombe"
+    },
+    {
+      "file": "images/247 Mobile Tyre Fitting Prestwich.jpg",
+      "rename": "images/mobile-tyre-fitting-prestwich.jpg",
+      "gps": "keep",
+      "city": "Prestwich",
+      "keywords": [
+        "mobile tyre fitting",
+        "Prestwich",
+        "Bury",
+        "Greater Manchester"
+      ],
+      "description": "Mobile tyre technician replacing a tyre on a grey Ford van at the roadside in Prestwich"
+    },
+    {
+      "file": "images/247 Mobile Tyre Fitting Radcliffe.jpg",
+      "rename": "images/mobile-tyre-fitting-radcliffe.jpg",
+      "gps": "keep",
+      "city": "Radcliffe",
+      "keywords": [
+        "mobile tyre fitting",
+        "Radcliffe",
+        "Bury",
+        "Greater Manchester"
+      ],
+      "description": "Mobile tyre fitting van and trolley jack lifting a black Hyundai in a Radcliffe car park"
+    },
+    {
+      "file": "images/247 Mobile Tyre Fitting Ramsbottom.jpg",
+      "rename": "images/mobile-tyre-fitting-ramsbottom.jpg",
+      "gps": "keep",
+      "city": "Ramsbottom",
+      "keywords": [
+        "mobile tyre fitting",
+        "Ramsbottom",
+        "Bury",
+        "Greater Manchester"
+      ],
+      "description": "Grey SUV jacked up on a grass verge for emergency mobile tyre replacement in Ramsbottom"
+    },
+    {
+      "file": "images/247 Mobile Tyre Fitting Simister.jpg",
+      "rename": "images/mobile-tyre-fitting-simister.jpg",
+      "gps": "keep",
+      "city": "Simister",
+      "keywords": [
+        "mobile tyre fitting",
+        "Simister",
+        "Bury",
+        "Greater Manchester"
+      ],
+      "description": "Black Audi jacked up on a petrol station forecourt for mobile tyre replacement in Simister"
+    },
+    {
+      "file": "images/247 Mobile Tyre Fitting Summerseat.jpg",
+      "rename": "images/mobile-tyre-fitting-summerseat.jpg",
+      "gps": "keep",
+      "city": "Summerseat",
+      "keywords": [
+        "mobile tyre fitting",
+        "Summerseat",
+        "Bury",
+        "Greater Manchester"
+      ],
+      "description": "Black Audi saloon with its rear wheel off during a driveway tyre replacement in Summerseat"
+    },
+    {
+      "file": "images/247 Mobile Tyre Fitting Tottington.jpg",
+      "rename": "images/mobile-tyre-fitting-tottington.jpg",
+      "gps": "keep",
+      "city": "Tottington",
+      "keywords": [
+        "mobile tyre fitting",
+        "Tottington",
+        "Bury",
+        "Greater Manchester"
+      ],
+      "description": "Blue Suzuki Swift on a residential road during a mobile tyre change in Tottington"
+    },
+    {
+      "file": "images/247 Mobile Tyre Fitting Unsworth.jpg",
+      "rename": "images/mobile-tyre-fitting-unsworth.jpg",
+      "gps": "keep",
+      "city": "Unsworth",
+      "keywords": [
+        "mobile tyre fitting",
+        "Unsworth",
+        "Bury",
+        "Greater Manchester"
+      ],
+      "description": "One Stop Mobile Tyres 24/7 branded van parked on a residential street in Unsworth"
+    },
+    {
+      "file": "images/247 Mobile Tyre Fitting Whitefield.jpg",
+      "rename": "images/mobile-tyre-fitting-whitefield.jpg",
+      "gps": "keep",
+      "city": "Whitefield",
+      "keywords": [
+        "mobile tyre fitting",
+        "Whitefield",
+        "Bury",
+        "Greater Manchester"
+      ],
+      "description": "Red Ferrari having a tyre fitted on a home driveway by One Stop Mobile Tyres in Whitefield"
+    },
+    {
+      "file": "images/tyres-fitting-anywhere.webp",
+      "gps": "base",
+      "city": "Oldham",
+      "description": "One Stop Mobile Tyres 24/7 van with its fitting bay open beside a black SUV with its front wheel removed"
+    },
+    {
+      "file": "images/professional-mobile-tyre-fitting.webp",
+      "gps": "base",
+      "city": "Oldham",
+      "description": "One Stop Mobile Tyres 24/7 van with its fitting bay open beside a black SUV with its front wheel removed"
+    },
+    {
+      "file": "images/tyre-fitting-in-emergency.webp",
+      "gps": "base",
+      "city": "Oldham",
+      "description": "One Stop Mobile Tyres 24/7 van with its side door open in a block-paved courtyard during a tyre call-out"
+    },
+    {
+      "file": "images/mobile-tyre-fitting-service.webp",
+      "gps": "base",
+      "city": "Oldham",
+      "description": "One Stop Mobile Tyres 24/7 van with its side door open in a block-paved courtyard during a tyre call-out"
+    },
+    {
+      "file": "images/tyre-fitting-at-home.webp",
+      "gps": "base",
+      "city": "Oldham",
+      "description": "One Stop Mobile Tyres 24/7 van replacing a tyre on a touring caravan outside a house"
+    },
+    {
+      "file": "images/home-tyre-fitting.webp",
+      "gps": "base",
+      "city": "Oldham",
+      "description": "One Stop Mobile Tyres 24/7 van replacing a tyre on a touring caravan outside a house"
+    },
+    {
+      "file": "images/mobile-tyre-fitting-manchester.webp",
+      "gps": "base",
+      "city": "Oldham",
+      "description": "Grey Vauxhall Astra on a trolley jack in a car park, with the One Stop Mobile Tyres van parked behind"
+    },
+    {
+      "file": "images/mobile-tyre-fitting-one-stop-tyres-24-7.webp",
+      "gps": "base",
+      "city": "Oldham",
+      "description": "One Stop Mobile Tyres 24/7 van with a new tyre at its side door and a grey saloon jacked up across the car park"
+    },
+    {
+      "file": "images/home-tyre-fitting-driveway-preparation.webp",
+      "gps": "base",
+      "city": "Oldham",
+      "description": "Red Smart #1 on a trolley jack on a residential street with the One Stop Mobile Tyres van parked behind"
+    },
+    {
+      "file": "images/tyre-repair-or-replacement.webp",
+      "gps": "base",
+      "city": "Oldham",
+      "description": "Green Audi S3 with its rear wheel removed on a block-paved driveway, ready for a tyre repair or replacement"
+    },
+    {
+      "file": "images/tyre-tread-depth-check.webp",
+      "gps": "base",
+      "city": "Oldham",
+      "description": "Grey Mercedes coupe jacked up on an industrial estate, seen past the open side door of the One Stop Mobile Tyres van"
+    },
+    {
+      "file": "images/tyre-change-home-driveway.jpg",
+      "gps": "base",
+      "city": "Oldham",
+      "description": "Green Audi S3 with its rear wheel off for a tyre change on a customer's block-paved driveway"
+    },
+    {
+      "file": "images/front-wheel-removed-driveway.jpg",
+      "gps": "base",
+      "city": "Oldham",
+      "description": "Black electric saloon with its front wheel removed for a tyre change on a home driveway"
+    },
+    {
+      "file": "images/night-tyre-change-car-park.jpg",
+      "gps": "base",
+      "city": "Oldham",
+      "description": "Yellow Mercedes-AMG hatchback with its front wheel off during a night-time tyre change in a car park"
+    },
+    {
+      "file": "images/suv-tyre-change-driveway.jpg",
+      "gps": "base",
+      "city": "Oldham",
+      "description": "Grey BMW SUV raised on a trolley jack on a driveway for a tyre change"
+    },
+    {
+      "file": "images/wheel-change-car-park.jpg",
+      "gps": "base",
+      "city": "Oldham",
+      "description": "Blue Audi RS6 Avant raised on a trolley jack for a wheel change in a yard"
+    },
+    {
+      "file": "images/rear-wheel-removed-street.jpg",
+      "gps": "base",
+      "city": "Oldham",
+      "description": "Grey Audi S1 with its rear wheel removed at the kerb for a roadside tyre repair"
+    },
+    {
+      "file": "images/front-wheel-removed-street.jpg",
+      "gps": "base",
+      "city": "Oldham",
+      "description": "Black Audi A3 with its front wheel removed for a street-side tyre change"
+    },
+    {
+      "file": "images/night-callout-driveway.jpg",
+      "gps": "base",
+      "city": "Oldham",
+      "description": "Car raised on a jack on a driveway during a night-time tyre call-out"
+    },
+    {
+      "file": "images/tyre-fitting-home-patio.jpg",
+      "gps": "base",
+      "city": "Oldham",
+      "description": "Black Mini Clubman jacked up on a garden patio for a tyre fitting at home"
+    },
+    {
+      "file": "images/hero-tyre-fitting.webp",
+      "gps": null,
+      "description": "White One Stop Mobile Tyres 24/7 Ford Transit van with its headlights on"
+    },
+    {
+      "file": "og-image.webp",
+      "gps": null,
+      "city": "Manchester",
+      "description": "One Stop Mobile Tyres 24/7: 24/7 mobile tyre fitting across Manchester and Greater Manchester"
+    },
+    {
+      "file": "images/car-wont-start-cold-weather.webp",
+      "gps": null,
+      "keywords": [
+        "car won't start",
+        "cold weather",
+        "jump start"
+      ],
+      "description": "Car won't start in cold weather: 7 causes and fixes, with jump leads on a battery in the snow"
+    },
+    {
+      "file": "images/pothole-tyre-damage-claim.webp",
+      "gps": null,
+      "city": "Manchester",
+      "keywords": [
+        "pothole tyre damage",
+        "pothole claim",
+        "Greater Manchester"
+      ],
+      "description": "Pothole tyre damage: signs, checks and how to claim, with a car wheel beside a pothole"
+    },
+    {
+      "file": "images/tyre-pressure-cold-weather.webp",
+      "gps": null,
+      "keywords": [
+        "tyre pressure",
+        "cold weather",
+        "winter"
+      ],
+      "description": "Tyre pressure gauge held against a car tyre on a snowy road, showing why tyre pressure drops in cold weather"
+    },
+    {
+      "file": "images/winter-tyres-vs-all-season-tyres-uk.webp",
+      "gps": null,
+      "keywords": [
+        "winter tyres",
+        "all-season tyres",
+        "UK"
+      ],
+      "description": "Winter tyre on a snowy road next to an all-season tyre on a wet road, comparing winter and all-season tyres in the UK"
+    },
+    {
+      "file": "images/greater-manchester-mobile-tyre-service-area-map.webp",
+      "gps": null,
+      "city": "Manchester",
+      "description": "Map of the Greater Manchester areas covered by One Stop Mobile Tyres 24/7"
+    },
+    {
+      "file": "images/greater-manchester-mobile-tyre-service-area-map-mobile.webp",
+      "gps": null,
+      "city": "Manchester",
+      "description": "Map of the Greater Manchester areas covered by One Stop Mobile Tyres 24/7"
+    },
+    {
+      "file": "images/greater-manchester-mobile-tyre-service-area-map.jpeg",
+      "gps": null,
+      "city": "Manchester",
+      "description": "Map of the Greater Manchester areas covered by One Stop Mobile Tyres 24/7"
+    }
+  ]
+}

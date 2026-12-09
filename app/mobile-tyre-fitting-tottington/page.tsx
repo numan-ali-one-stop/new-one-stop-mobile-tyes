@@ -263,7 +263,7 @@ export default function TottingtonPage() {
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
                 className="relative z-10 rounded-2xl sm:rounded-3xl shadow-2xl border-4 sm:border-8 border-slate-50 w-full object-cover"
-                src="/images/247%20Mobile%20Tyre%20Fitting%20Tottington.jpg"
+                src="/images/mobile-tyre-fitting-tottington.jpg"
                 alt="Blue Suzuki Swift on a residential road during a mobile tyre change in Tottington"
                 width={800}
                 height={600}

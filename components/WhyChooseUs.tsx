@@ -26,6 +26,13 @@ function FeatureItem({
   )
 }
 
+/** What each photo passed to this section actually shows. Keep in step with scripts/image-metadata.json. */
+const IMAGE_DESCRIPTIONS: Record<string, string> = {
+  '/images/tyres-fitting-anywhere.webp': 'One Stop Mobile Tyres 24/7 van with its fitting bay open beside an SUV with its front wheel removed',
+  '/images/tyre-fitting-in-emergency.webp': 'One Stop Mobile Tyres 24/7 van parked with its side door open, ready to fit a tyre',
+  '/images/mobile-tyre-fitting-service.webp': 'One Stop Mobile Tyres 24/7 van parked with its side door open, ready to fit a tyre',
+}
+
 interface WhyChooseUsProps {
   city: string
   image?: string
@@ -66,7 +73,7 @@ export default function WhyChooseUs({
           <img
             className="rounded-2xl shadow-xl w-full object-cover h-[250px] sm:h-[350px] lg:h-auto"
             src={imgSrc}
-            alt="Mobile tyre fitting service"
+            alt={`${IMAGE_DESCRIPTIONS[imgSrc] ?? 'One Stop Mobile Tyres 24/7 van on a call-out'}, for drivers ${locationType === 'road' ? 'on the' : 'in'} ${city}`}
             width={800}
             height={600}
             loading="lazy"

@@ -205,7 +205,7 @@ export default function MobileTyreRepairPage() {
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
               src="/images/mobile-tyre-puncture-repair-that-comes-directly-to-you-when-you-need-help.jpg"
-              alt="Mobile tyre puncture repair that comes directly to you when you need help"
+              alt="Green Audi S3 on a trolley jack in a residential car park with the One Stop Mobile Tyres van parked behind"
               className="w-full rounded-2xl sm:rounded-3xl shadow-2xl object-cover"
               width={800}
               height={600}
@@ -314,7 +314,7 @@ export default function MobileTyreRepairPage() {
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
               src="/images/safe-and-professional-car-tyre-puncture-repair-at-your-location.jpg"
-              alt="Safe and professional car tyre puncture repair at your location"
+              alt="Silver Ford Kuga on a jack on a block-paved driveway outside a detached house for a puncture repair"
               className="w-full rounded-2xl sm:rounded-3xl shadow-2xl object-cover"
               width={800}
               height={600}

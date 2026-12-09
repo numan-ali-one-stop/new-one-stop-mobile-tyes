@@ -2,6 +2,7 @@ import type { MetadataRoute } from 'next'
 import { SITE_URL } from '@/lib/schema'
 import { areaSitemapPriority } from '@/lib/area-audit'
 import { getGuides } from '@/lib/guides'
+import { PAGE_IMAGES } from '@/lib/page-images'
 
 // Rebuild hourly so scheduled guides are listed on their day.
 export const revalidate = 3600
@@ -205,5 +206,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
     })),
   ]
 
-  return entries
+  // Image sitemap: list each page's own geotagged photos (original files, metadata intact).
+  return entries.map((entry) => {
+    const path = entry.url === SITE_URL ? '/' : entry.url.slice(SITE_URL.length)
+    const images = PAGE_IMAGES[path]
+    return images ? { ...entry, images: images.map((src) => `${SITE_URL}${src}`) } : entry
+  })
 }

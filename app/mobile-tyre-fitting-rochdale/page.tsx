@@ -287,7 +287,7 @@ export default function RochdalePage() {
               <img
                 className="relative z-10 rounded-2xl sm:rounded-3xl shadow-2xl border-4 sm:border-8 border-slate-50 w-full object-cover"
                 src="/images/mobile-tyre-fitting-manchester.webp"
-                alt="Mobile tyre fitting technician"
+                alt="Grey Vauxhall Astra on a trolley jack with the One Stop Mobile Tyres van behind, mobile tyre fitting in Rochdale"
                 width={800}
                 height={600}
                 loading="lazy"

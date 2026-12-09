@@ -263,7 +263,7 @@ export default function UnsworthPage() {
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
                 className="relative z-10 rounded-2xl sm:rounded-3xl shadow-2xl border-4 sm:border-8 border-slate-50 w-full object-cover"
-                src="/images/247%20Mobile%20Tyre%20Fitting%20Unsworth.jpg"
+                src="/images/mobile-tyre-fitting-unsworth.jpg"
                 alt="One Stop Mobile Tyres 24/7 branded van parked on a residential street in Unsworth"
                 width={800}
                 height={600}

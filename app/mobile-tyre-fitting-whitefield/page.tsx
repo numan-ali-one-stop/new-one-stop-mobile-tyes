@@ -263,7 +263,7 @@ export default function WhitefieldPage() {
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
                 className="relative z-10 rounded-2xl sm:rounded-3xl shadow-2xl border-4 sm:border-8 border-slate-50 w-full object-cover"
-                src="/images/247%20Mobile%20Tyre%20Fitting%20Whitefield.jpg"
+                src="/images/mobile-tyre-fitting-whitefield.jpg"
                 alt="Red Ferrari having a tyre fitted on a home driveway by One Stop Mobile Tyres in Whitefield"
                 width={800}
                 height={600}

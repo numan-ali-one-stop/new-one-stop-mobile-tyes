@@ -287,7 +287,7 @@ export default function HomeTyreFittingPage() {
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
               src="/images/professional-home-tyre-fitting-that-comes-directly-to-your-location.jpg"
-              alt="Professional home tyre fitting that comes directly to your location"
+              alt="White Range Rover Velar on a jack outside a house while the One Stop Mobile Tyres van carries out a home tyre fitting"
               className="w-full rounded-2xl sm:rounded-3xl shadow-2xl object-cover"
               width={800}
               height={600}
@@ -396,7 +396,7 @@ export default function HomeTyreFittingPage() {
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
               src="/images/convenient-home-tyre-replacement-for-cars-carried-out-by-professional-mobile-tyre-fitters.jpg"
-              alt="Convenient home tyre replacement for cars, carried out by professional mobile tyre fitters"
+              alt="Red Smart #1 on a trolley jack outside new-build homes during a home tyre replacement by the One Stop Mobile Tyres van"
               className="w-full rounded-2xl sm:rounded-3xl shadow-2xl object-cover"
               width={800}
               height={600}

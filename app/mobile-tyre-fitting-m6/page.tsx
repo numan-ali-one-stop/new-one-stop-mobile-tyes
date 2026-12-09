@@ -270,7 +270,7 @@ export default function M6Page() {
               <img
                 className="relative z-10 rounded-2xl sm:rounded-3xl shadow-2xl border-4 sm:border-8 border-slate-50 w-full object-cover"
                 src="/images/tyre-fitting-at-home.webp"
-                alt="Mobile tyre fitting technician on the M6"
+                alt="One Stop Mobile Tyres 24/7 van replacing a tyre on a touring caravan, mobile tyre fitting on the M6"
                 width={800}
                 height={600}
                 loading="lazy"

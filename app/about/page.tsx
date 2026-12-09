@@ -63,7 +63,7 @@ export default function AboutPage() {
               <img
                 className="relative z-10 rounded-2xl sm:rounded-3xl shadow-2xl border-4 sm:border-8 border-slate-50 w-full object-cover"
                 src="/images/meet-the-team-providing-reliable-mobile-tyre-services-across-greater-manchester.jpg"
-                alt="Meet the team providing reliable mobile tyre services across Greater Manchester"
+                alt="Rear of the One Stop Mobile Tyres 24/7 van with red and yellow chevrons, parked beside a red Land Rover Discovery Sport"
                 width={800}
                 height={600}
                 loading="lazy"

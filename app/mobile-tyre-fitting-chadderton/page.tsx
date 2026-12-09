@@ -264,8 +264,8 @@ export default function ChaddertonPage() {
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
                 className="relative z-10 rounded-2xl sm:rounded-3xl shadow-2xl border-4 sm:border-8 border-slate-50 w-full object-cover"
-                src="/images/tyre-fitting-in-emergency.webp"
-                alt="Mobile tyre fitting technician"
+                src="/images/tesla-model-x-night-tyre-change.jpg"
+                alt="Black Tesla Model X on a jack under floodlights at night, the One Stop Mobile Tyres van open behind it, mobile tyre fitting in Chadderton"
                 width={800}
                 height={600}
                 loading="lazy"

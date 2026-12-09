@@ -386,7 +386,7 @@ export default function Home() {
             <img
               className="relative z-10 rounded-2xl sm:rounded-3xl shadow-2xl border-4 sm:border-8 border-slate-50 w-full object-cover"
               src="/images/professional-tyre-services-and-replacement-across-greater-manchester.jpg"
-              alt="Professional tyre services and replacement across Greater Manchester"
+              alt="One Stop Mobile Tyres 24/7 van with its fitting bay open on a residential street, a car jacked up behind it for a tyre replacement"
               width={800}
               height={600}
               loading="lazy"

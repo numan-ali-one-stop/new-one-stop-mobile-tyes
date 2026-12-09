@@ -278,8 +278,8 @@ export default function ShawAndCromptonPage() {
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
                 className="relative z-10 rounded-2xl sm:rounded-3xl shadow-2xl border-4 sm:border-8 border-slate-50 w-full object-cover"
-                src="/images/tyre-fitting-in-emergency.webp"
-                alt="Mobile tyre fitting technician"
+                src="/images/tesla-model-3-driveway-tyre-change.jpg"
+                alt="Grey Tesla Model 3 with its front wheel removed on a driveway beside the One Stop Mobile Tyres van, mobile tyre fitting in Shaw and Crompton"
                 width={800}
                 height={600}
                 loading="lazy"
