@@ -5,7 +5,7 @@
  * everywhere else references it by @id plus a lightweight NAP block.
  */
 
-import { BUSINESS_NAME } from '@/lib/constants'
+import { BUSINESS_NAME, SOCIAL_LINKS } from '@/lib/constants'
 
 export const SITE_URL = 'https://onestoptyres247.co.uk'
 export const BUSINESS_ID = `${SITE_URL}/#business`
@@ -170,10 +170,8 @@ export const AREA_SERVED = [
 /** Official profiles for the business — the same list as the homepage Organization's sameAs. */
 export const SAME_AS = [
   'https://maps.app.goo.gl/tqGMogzsNNn8EXjH8',
-  'https://www.facebook.com/onestoptyres247',
-  'https://www.instagram.com/onestoptyres247/',
-  'https://www.tiktok.com/@onestoptyres247',
-] as const
+  ...SOCIAL_LINKS.map((s) => s.href),
+]
 
 /** Full LocalBusiness entity (a service-area business based in Oldham) — injected once, site-wide, via the root layout. */
 export function localBusinessSchema() {

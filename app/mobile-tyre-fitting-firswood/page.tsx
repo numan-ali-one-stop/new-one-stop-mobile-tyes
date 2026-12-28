@@ -35,7 +35,7 @@ const _automotiveBusinessSchema = automotiveBusinessSchema({
 export const metadata = buildMetadata({
   title: 'Mobile Tyre Fitting Firswood | 24/7 Emergency & Puncture Repair',
   description:
-    'Flat tyre or puncture in Firswood (M16)? 24/7 mobile tyre fitting and puncture repair on Seymour Grove, near Old Trafford and the Metrolink stop. Call 07759 708 646.',
+    'Flat tyre or puncture in Firswood (M16)? Call 07759 708 646. 24/7 mobile tyre fitting and puncture repair on Seymour Grove, near Old Trafford and the Metrolink stop.',
   path: '/mobile-tyre-fitting-firswood',
 })
 

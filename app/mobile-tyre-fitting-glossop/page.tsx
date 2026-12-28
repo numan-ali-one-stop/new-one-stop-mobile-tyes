@@ -25,7 +25,7 @@ const _serviceSchema = serviceSchema({
 export const metadata = buildMetadata({
   title: 'Mobile Tyre Fitting Glossop | 24/7 Emergency & Puncture Repair',
   description:
-    'Flat tyre or puncture in Glossop? 24/7 mobile tyre fitting & puncture repair at your home, work or roadside. Call 07759 708 646 for a fast quote.',
+    'Flat tyre or puncture in Glossop? Call 07759 708 646. 24/7 mobile tyre fitting & puncture repair at your home, work or roadside.',
   path: '/mobile-tyre-fitting-glossop',
 })
 

@@ -36,7 +36,7 @@ const _automotiveBusinessSchema = automotiveBusinessSchema({
 export const metadata = buildMetadata({
   title: 'Mobile Tyre Fitting Trafford | 24/7 Tyre Replacement',
   description:
-    'Need mobile tyre fitting in Trafford? Get 24/7 tyre replacement, puncture repair and roadside assistance at home, work or roadside.',
+    'Need mobile tyre fitting in Trafford? Call 07759 708 646. Get 24/7 tyre replacement, puncture repair and roadside assistance at home, work or roadside.',
   path: '/mobile-tyre-fitting-trafford',
 })
 

@@ -35,7 +35,7 @@ const _automotiveBusinessSchema = automotiveBusinessSchema({
 export const metadata = buildMetadata({
   title: 'Mobile Tyre Fitting Conisbrough | 24/7 Tyre Replacement',
   description:
-    'Need mobile tyre fitting in Conisbrough? Get 24/7 tyre fitting, emergency tyre replacement and puncture repair at home, work or roadside, dispatched the same day.',
+    'Need mobile tyre fitting in Conisbrough? Call 07759 708 646. Get 24/7 tyre fitting, emergency tyre replacement and puncture repair at home, work or roadside, dispatched the same day.',
   path: '/mobile-tyre-fitting-conisbrough',
 })
 

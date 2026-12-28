@@ -25,7 +25,7 @@ const _serviceSchema = serviceSchema({
 export const metadata = buildMetadata({
   title: 'Mobile Tyre Fitting Basingstoke | 24/7 Puncture Repair',
   description:
-    'Same-day mobile tyre fitting in Basingstoke — fast replacement & puncture repair, RG21–RG24. At home, work or roadside — call 07759 708 646.',
+    'Same-day mobile tyre fitting in Basingstoke — fast replacement & puncture repair, RG21–RG24. Call 07759 708 646. At home, work or roadside.',
   path: '/mobile-tyre-fitting-basingstoke',
 })
 

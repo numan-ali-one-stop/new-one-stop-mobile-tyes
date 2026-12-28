@@ -36,7 +36,7 @@ const _automotiveBusinessSchema = automotiveBusinessSchema({
 export const metadata = buildMetadata({
   title: 'Mobile Tyre Fitting Holcombe | 24/7 Tyre Replacement',
   description:
-    'Need mobile tyre fitting in Holcombe? Get 24/7 tyre fitting, emergency tyre replacement and puncture repair at home, work or roadside.',
+    'Need mobile tyre fitting in Holcombe? Call 07759 708 646. Get 24/7 tyre fitting, emergency tyre replacement and puncture repair at home, work or roadside.',
   path: '/mobile-tyre-fitting-holcombe',
 })
 

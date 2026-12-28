@@ -35,7 +35,7 @@ const _automotiveBusinessSchema = automotiveBusinessSchema({
 export const metadata = buildMetadata({
   title: 'Mobile Tyre Fitting Harpurhey | 24/7 Emergency & Puncture Repair',
   description:
-    'Flat tyre or puncture in Harpurhey (M9)? 24/7 mobile tyre fitting and puncture repair on Rochdale Road, near the market and Moston Lane. Call 07759 708 646.',
+    'Flat tyre or puncture in Harpurhey (M9)? Call 07759 708 646. 24/7 mobile tyre fitting and puncture repair on Rochdale Road, near the market and Moston Lane.',
   path: '/mobile-tyre-fitting-harpurhey',
 })
 

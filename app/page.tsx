@@ -4,7 +4,7 @@ import { localBusinessSchema } from '@/lib/schema'
 export const metadata = buildMetadata({
   title: '24/7 Emergency Mobile Tyre Repair Service Greater Manchester',
   description:
-    'Need a tyre service in Greater Manchester? Get 24/7 mobile tyre fitting, tyre repair and emergency tyre replacement across Manchester and surrounding areas.',
+    'Need a tyre service in Greater Manchester? Call 07759 708 646. Get 24/7 mobile tyre fitting, tyre repair and emergency tyre replacement across Manchester and surrounding areas.',
   path: '/',
 })
 

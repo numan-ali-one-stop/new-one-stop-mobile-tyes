@@ -34,7 +34,7 @@ const _automotiveBusinessSchema = automotiveBusinessSchema({
 export const metadata = buildMetadata({
   title: 'Mobile Tyre Fitting Wilmslow Road | 24/7 Puncture Repair',
   description:
-    'Need mobile tyre fitting on Wilmslow Road? Get 24/7 tyre replacement, puncture repair and roadside assistance across Rusholme, Fallowfield and Didsbury.',
+    'Need mobile tyre fitting on Wilmslow Road? Call 07759 708 646. Get 24/7 tyre replacement, puncture repair and roadside assistance across Rusholme, Fallowfield and Didsbury.',
   path: '/mobile-tyre-fitting-wilmslow-road',
 })
 

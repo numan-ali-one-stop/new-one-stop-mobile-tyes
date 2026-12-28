@@ -35,7 +35,7 @@ const _automotiveBusinessSchema = automotiveBusinessSchema({
 export const metadata = buildMetadata({
   title: 'Mobile Tyre Fitting Chorlton-cum-Hardy | 24/7 Puncture Repair',
   description:
-    'Flat tyre or puncture in Chorlton-cum-Hardy (M21)? 24/7 mobile tyre fitting and puncture repair on Barlow Moor Road and Wilbraham Road. Call 07759 708 646.',
+    'Flat tyre or puncture in Chorlton-cum-Hardy (M21)? Call 07759 708 646. 24/7 mobile tyre fitting and puncture repair on Barlow Moor Road and Wilbraham Road.',
   path: '/mobile-tyre-fitting-chorlton-cum-hardy',
 })
 

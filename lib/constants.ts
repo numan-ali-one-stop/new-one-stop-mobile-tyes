@@ -21,3 +21,10 @@ export const MOTORWAY_TYRE_REPLACEMENT_PATH = '/motorway-tyre-replacement'
 /** Google Ads / SEO landing pages (components/AdsLandingPage.tsx): they bring their own header and
  *  footer, so the site's Header and Footer hide on these paths. */
 export const ADS_LANDING_PATHS = [ADS_LANDING_PATH, MOBILE_TYRE_REPLACEMENT_PATH, MOTORWAY_TYRE_REPLACEMENT_PATH]
+
+/** Official social media profiles — shown in the footer and listed in the schema sameAs. */
+export const SOCIAL_LINKS = [
+  { id: 'facebook', label: 'Facebook', href: 'https://www.facebook.com/onestoptyres247/' },
+  { id: 'instagram', label: 'Instagram', href: 'https://www.instagram.com/onestoptyres247/' },
+  { id: 'tiktok', label: 'TikTok', href: 'https://www.tiktok.com/@onestoptyres247' },
+] as const

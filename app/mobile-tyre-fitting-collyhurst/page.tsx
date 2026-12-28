@@ -35,7 +35,7 @@ const _automotiveBusinessSchema = automotiveBusinessSchema({
 export const metadata = buildMetadata({
   title: 'Mobile Tyre Fitting Collyhurst | 24/7 Emergency & Puncture Repair',
   description:
-    'Flat tyre in Collyhurst (M40)? 24/7 mobile tyre fitting and puncture repair on Rochdale Road and Collyhurst Road, minutes from the city. Call 07759 708 646.',
+    'Flat tyre in Collyhurst (M40)? Call 07759 708 646. 24/7 mobile tyre fitting and puncture repair on Rochdale Road and Collyhurst Road, minutes from the city.',
   path: '/mobile-tyre-fitting-collyhurst',
 })
 

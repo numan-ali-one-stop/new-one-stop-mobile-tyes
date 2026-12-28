@@ -1,6 +1,7 @@
 'use client'
 
 import { usePathname } from 'next/navigation'
+import SocialLinks from '@/components/SocialLinks'
 import { ADDRESS, BUSINESS_NAME, ADS_LANDING_PATH, MAPS_URL, MOBILE_TYRE_REPLACEMENT_PATH, MOTORWAY_TYRE_REPLACEMENT_PATH, PHONE, PHONE_TEL, PHONE_2, PHONE_2_TEL } from '@/lib/constants'
 
 export default function Footer() {
@@ -62,6 +63,7 @@ export default function Footer() {
               </a>
             </li>
           </ul>
+          <SocialLinks className="justify-center sm:justify-start" />
         </div>
 
         {/* Services */}

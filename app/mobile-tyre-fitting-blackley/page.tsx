@@ -35,7 +35,7 @@ const _automotiveBusinessSchema = automotiveBusinessSchema({
 export const metadata = buildMetadata({
   title: 'Mobile Tyre Fitting Blackley | 24/7 Emergency & Puncture Repair',
   description:
-    'Flat tyre or puncture in Blackley (M9)? 24/7 mobile tyre fitting and puncture repair on Rochdale Road, Victoria Avenue and near the M60. Call 07759 708 646.',
+    'Flat tyre or puncture in Blackley (M9)? Call 07759 708 646. 24/7 mobile tyre fitting and puncture repair on Rochdale Road, Victoria Avenue and near the M60.',
   path: '/mobile-tyre-fitting-blackley',
 })
 

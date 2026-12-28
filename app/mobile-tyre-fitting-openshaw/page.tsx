@@ -35,7 +35,7 @@ const _automotiveBusinessSchema = automotiveBusinessSchema({
 export const metadata = buildMetadata({
   title: 'Mobile Tyre Fitting Openshaw | 24/7 Emergency & Puncture Repair',
   description:
-    'Flat tyre or puncture in Openshaw (M11)? 24/7 mobile tyre fitting and puncture repair on Ashton Old Road and the routes into Tameside. Call 07759 708 646.',
+    'Flat tyre or puncture in Openshaw (M11)? Call 07759 708 646. 24/7 mobile tyre fitting and puncture repair on Ashton Old Road and the routes into Tameside.',
   path: '/mobile-tyre-fitting-openshaw',
 })
 

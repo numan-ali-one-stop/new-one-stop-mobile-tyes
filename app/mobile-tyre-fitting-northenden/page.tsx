@@ -35,7 +35,7 @@ const _automotiveBusinessSchema = automotiveBusinessSchema({
 export const metadata = buildMetadata({
   title: 'Mobile Tyre Fitting Northenden | 24/7 Emergency & Puncture Repair',
   description:
-    'Flat tyre in Northenden (M22)? 24/7 mobile tyre fitting and puncture repair on Palatine Road, Princess Parkway and near the M60 and M56. Call 07759 708 646.',
+    'Flat tyre in Northenden (M22)? Call 07759 708 646. 24/7 mobile tyre fitting and puncture repair on Palatine Road, Princess Parkway and near the M60 and M56.',
   path: '/mobile-tyre-fitting-northenden',
 })
 

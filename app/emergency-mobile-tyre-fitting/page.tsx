@@ -7,7 +7,7 @@ import { buildMetadata } from '@/lib/seo'
 export const metadata = buildMetadata({
   title: '24 Hour Emergency Tyres Near You | Mobile Tyre Fitters',
   description:
-    'Flat tyre or blowout? 24 hour emergency tyres fitted at your location, day or night. Mobile fitters dispatched in 20–30 minutes with upfront quotes. Call now.',
+    'Flat tyre or blowout? Call 07759 708 646. 24 hour emergency tyres fitted at your location, day or night. Mobile fitters dispatched in 20–30 minutes with upfront quotes. Call now.',
   path: ADS_LANDING_PATH,
 })
 

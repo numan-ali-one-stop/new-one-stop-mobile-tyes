@@ -14,7 +14,7 @@ import ServiceLocationLinks from '@/components/ServiceLocationLinks'
 export const metadata = buildMetadata({
   title: 'Locking Wheel Nut Removal Near You | 24/7 Mobile Service',
   description:
-    'Specialist mobile locking wheel nut removal near you for lost keys, rounded heads and seized fittings. Damage-free, 24/7.',
+    'Call 07759 708 646 for specialist mobile locking wheel nut removal near you for lost keys, rounded heads and seized fittings. Damage-free, 24/7.',
   path: '/locking-nut-removal',
 })
 

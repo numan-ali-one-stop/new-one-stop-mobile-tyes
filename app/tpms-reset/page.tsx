@@ -14,7 +14,7 @@ import ServiceLocationLinks from '@/components/ServiceLocationLinks'
 export const metadata = buildMetadata({
   title: 'TPMS Reset Near You | Mobile Sensor Diagnostics 24/7',
   description:
-    'Professional mobile TPMS reset, diagnostics, sensor programming and replacement services near you, at your home, work or the roadside.',
+    'Call 07759 708 646 for professional mobile TPMS reset, diagnostics, sensor programming and replacement services near you, at your home, work or the roadside.',
   path: '/tpms-reset',
 })
 

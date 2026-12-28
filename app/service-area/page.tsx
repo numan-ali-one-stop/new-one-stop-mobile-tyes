@@ -13,7 +13,7 @@ import ServiceAreaRegions, { type ServiceAreaRegion } from '@/components/Service
 export const metadata = buildMetadata({
   title: 'Service Area | Mobile Tyre Fitting Coverage',
   description:
-    'Full coverage map: all 10 Greater Manchester boroughs and 11 motorways and major roads, plus same-day dispatch in West Yorkshire, South Yorkshire and Merseyside too.',
+    'Call 07759 708 646. Full coverage map: all 10 Greater Manchester boroughs and 11 motorways and major roads, plus same-day dispatch in West Yorkshire, South Yorkshire and Merseyside too.',
   path: '/service-area',
 })
 

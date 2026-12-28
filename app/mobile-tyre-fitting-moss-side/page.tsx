@@ -35,7 +35,7 @@ const _automotiveBusinessSchema = automotiveBusinessSchema({
 export const metadata = buildMetadata({
   title: 'Mobile Tyre Fitting Moss Side | 24/7 Emergency & Puncture Repair',
   description:
-    'Flat tyre or puncture in Moss Side (M14/M16)? 24/7 mobile tyre fitting and puncture repair on Princess Road and around Alexandra Park. Call 07759 708 646.',
+    'Flat tyre or puncture in Moss Side (M14/M16)? Call 07759 708 646. 24/7 mobile tyre fitting and puncture repair on Princess Road and around Alexandra Park.',
   path: '/mobile-tyre-fitting-moss-side',
 })
 

@@ -35,7 +35,7 @@ const _automotiveBusinessSchema = automotiveBusinessSchema({
 export const metadata = buildMetadata({
   title: 'Mobile Tyre Fitting Moston | 24/7 Emergency & Puncture Repair',
   description:
-    'Flat tyre or puncture in Moston (M40)? 24/7 mobile tyre fitting and puncture repair on Moston Lane, Lightbowne Road and nearby streets. Call 07759 708 646.',
+    'Flat tyre or puncture in Moston (M40)? Call 07759 708 646. 24/7 mobile tyre fitting and puncture repair on Moston Lane, Lightbowne Road and nearby streets.',
   path: '/mobile-tyre-fitting-moston',
 })
 

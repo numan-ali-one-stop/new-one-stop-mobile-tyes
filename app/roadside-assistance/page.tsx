@@ -13,7 +13,7 @@ import HeroBadge from '@/components/HeroBadge'
 export const metadata = buildMetadata({
   title: '24/7 Emergency Roadside Assistance Near You',
   description:
-    'Need roadside assistance near you? Get 24/7 emergency roadside support for tyre and vehicle problems at the roadside, at home or at work, across the UK.',
+    'Need roadside assistance near you? Call 07759 708 646. Get 24/7 emergency roadside support for tyre and vehicle problems at the roadside, at home or at work, across the UK.',
   path: '/roadside-assistance',
 })
 

@@ -15,7 +15,7 @@ import ServiceLocationLinks from '@/components/ServiceLocationLinks'
 export const metadata = buildMetadata({
   title: 'Home Tyre Fitting Near You | 24/7 Tyre Replacement at Home',
   description:
-    'Book home tyre fitting near you, 24/7. Tyre replacement on your driveway, professional fitting and no garage visit, at a time that suits you.',
+    'Book home tyre fitting near you, 24/7. Call 07759 708 646. Tyre replacement on your driveway, professional fitting and no garage visit, at a time that suits you.',
   path: '/home-tyre-fitting',
 })
 

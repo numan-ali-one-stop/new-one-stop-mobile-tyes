@@ -23,7 +23,7 @@ const _serviceSchema = serviceSchema({
 export const metadata = buildMetadata({
   title: 'Mobile Tyre Fitting M602 | 24/7 Emergency & Puncture Repair',
   description:
-    'Flat tyre on the M602? 24/7 emergency mobile tyre fitting & replacement at the roadside or nearest safe stop. Call 07759 708 646 now.',
+    'Flat tyre on the M602? Call 07759 708 646. 24/7 emergency mobile tyre fitting & replacement at the roadside or nearest safe stop.',
   path: '/mobile-tyre-fitting-m602',
 })
 

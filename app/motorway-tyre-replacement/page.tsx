@@ -9,7 +9,7 @@ import { buildMetadata } from '@/lib/seo'
 export const metadata = buildMetadata({
   title: 'Motorway Tyre Service Near You | 24/7 Tyre Replacement',
   description:
-    'Tyre blowout on the motorway? 24/7 motorway tyre replacement once you are safely off the carriageway — services, junctions or recovery points. Call now.',
+    'Tyre blowout on the motorway? Call 07759 708 646. 24/7 motorway tyre replacement once you are safely off the carriageway — services, junctions or recovery points. Call now.',
   path: MOTORWAY_TYRE_REPLACEMENT_PATH,
 })
 

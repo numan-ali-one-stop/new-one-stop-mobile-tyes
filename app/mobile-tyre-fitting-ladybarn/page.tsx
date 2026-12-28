@@ -35,7 +35,7 @@ const _automotiveBusinessSchema = automotiveBusinessSchema({
 export const metadata = buildMetadata({
   title: 'Mobile Tyre Fitting Ladybarn | 24/7 Emergency & Puncture Repair',
   description:
-    'Flat tyre or puncture in Ladybarn (M14/M20)? 24/7 mobile tyre fitting and puncture repair on Mauldeth Road, Wilmslow Road and Ladybarn Lane. Call 07759 708 646.',
+    'Flat tyre or puncture in Ladybarn (M14/M20)? Call 07759 708 646. 24/7 mobile tyre fitting and puncture repair on Mauldeth Road, Wilmslow Road and Ladybarn Lane.',
   path: '/mobile-tyre-fitting-ladybarn',
 })
 

@@ -35,7 +35,7 @@ const _automotiveBusinessSchema = automotiveBusinessSchema({
 export const metadata = buildMetadata({
   title: 'Mobile Tyre Fitting Longsight | 24/7 Emergency & Puncture Repair',
   description:
-    'Flat tyre or puncture in Longsight (M12/M13)? 24/7 mobile tyre fitting and puncture repair on Stockport Road, Plymouth Grove and nearby. Call 07759 708 646.',
+    'Flat tyre or puncture in Longsight (M12/M13)? Call 07759 708 646. 24/7 mobile tyre fitting and puncture repair on Stockport Road, Plymouth Grove and nearby.',
   path: '/mobile-tyre-fitting-longsight',
 })
 

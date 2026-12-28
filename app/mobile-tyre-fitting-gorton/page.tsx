@@ -35,7 +35,7 @@ const _automotiveBusinessSchema = automotiveBusinessSchema({
 export const metadata = buildMetadata({
   title: 'Mobile Tyre Fitting Gorton | 24/7 Emergency & Puncture Repair',
   description:
-    'Flat tyre or puncture in Gorton (M18)? 24/7 mobile tyre fitting and puncture repair on Hyde Road, near Belle Vue and Gorton Monastery. Call 07759 708 646.',
+    'Flat tyre or puncture in Gorton (M18)? Call 07759 708 646. 24/7 mobile tyre fitting and puncture repair on Hyde Road, near Belle Vue and Gorton Monastery.',
   path: '/mobile-tyre-fitting-gorton',
 })
 

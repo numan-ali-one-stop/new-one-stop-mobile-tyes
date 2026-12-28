@@ -35,7 +35,7 @@ const _automotiveBusinessSchema = automotiveBusinessSchema({
 export const metadata = buildMetadata({
   title: 'Mobile Tyre Fitting Ardwick | 24/7 Emergency & Puncture Repair',
   description:
-    'Flat tyre or puncture in Ardwick (M12)? 24/7 mobile tyre fitting and puncture repair on Hyde Road, around Ardwick Green and the Mancunian Way. Call 07759 708 646.',
+    'Flat tyre or puncture in Ardwick (M12)? Call 07759 708 646. 24/7 mobile tyre fitting and puncture repair on Hyde Road, around Ardwick Green and the Mancunian Way.',
   path: '/mobile-tyre-fitting-ardwick',
 })
 

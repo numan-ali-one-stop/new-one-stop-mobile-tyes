@@ -35,7 +35,7 @@ const _automotiveBusinessSchema = automotiveBusinessSchema({
 export const metadata = buildMetadata({
   title: 'Mobile Tyre Fitting Withington | 24/7 Emergency & Puncture Repair',
   description:
-    'Flat tyre in Withington (M20)? 24/7 mobile tyre fitting and puncture repair on Wilmslow Road and around the Withington hospitals. Call 07759 708 646.',
+    'Flat tyre in Withington (M20)? Call 07759 708 646. 24/7 mobile tyre fitting and puncture repair on Wilmslow Road and around the Withington hospitals.',
   path: '/mobile-tyre-fitting-withington',
 })
 

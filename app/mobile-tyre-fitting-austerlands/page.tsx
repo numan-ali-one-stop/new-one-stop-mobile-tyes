@@ -37,7 +37,7 @@ const _automotiveBusinessSchema = automotiveBusinessSchema({
 export const metadata = buildMetadata({
   title: "Mobile Tyre Fitting Austerlands, Oldham | 24/7 Puncture Repair",
   description:
-    "Flat tyre in Austerlands (OL4)? 24/7 mobile tyre fitting & puncture repair at home, work or roadside — typically 20–30 mins from our Oldham base. Call 07759 708 646.",
+    "Flat tyre in Austerlands (OL4)? Call 07759 708 646. 24/7 mobile tyre fitting & puncture repair at home, work or roadside — typically 20–30 mins from our Oldham base.",
   path: '/mobile-tyre-fitting-austerlands',
 })
 

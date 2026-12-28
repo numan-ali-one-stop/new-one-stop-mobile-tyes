@@ -35,7 +35,7 @@ const _automotiveBusinessSchema = automotiveBusinessSchema({
 export const metadata = buildMetadata({
   title: 'Mobile Tyre Fitting Manchester | 24/7 Tyre Replacement',
   description:
-    'Flat tyre or puncture in Manchester? 24/7 mobile tyre fitting and puncture repair across the city centre and M1–M16 postcodes. Call 07759 708 646.',
+    'Flat tyre or puncture in Manchester? Call 07759 708 646. 24/7 mobile tyre fitting and puncture repair across the city centre and M1–M16 postcodes.',
   path: '/mobile-tyre-fitting-manchester',
 })
 

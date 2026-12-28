@@ -32,7 +32,7 @@ const _automotiveBusinessSchema = automotiveBusinessSchema({
 export const metadata = buildMetadata({
   title: 'Mobile Tyre Fitting M60 | 24/7 Emergency & Puncture Repair',
   description:
-    'Need mobile tyre fitting on the M60? Get 24/7 emergency tyre replacement, puncture repair and roadside tyre assistance across Greater Manchester.',
+    'Need mobile tyre fitting on the M60? Call 07759 708 646. Get 24/7 emergency tyre replacement, puncture repair and roadside tyre assistance across Greater Manchester.',
   path: '/mobile-tyre-fitting-m60',
 })
 

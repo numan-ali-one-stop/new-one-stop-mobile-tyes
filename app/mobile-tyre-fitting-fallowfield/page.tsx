@@ -35,7 +35,7 @@ const _automotiveBusinessSchema = automotiveBusinessSchema({
 export const metadata = buildMetadata({
   title: 'Mobile Tyre Fitting Fallowfield | 24/7 Puncture Repair',
   description:
-    'Flat tyre in Fallowfield (M14)? 24/7 mobile tyre fitting and puncture repair on Wilmslow Road, by Platt Fields and on student streets. Call 07759 708 646.',
+    'Flat tyre in Fallowfield (M14)? Call 07759 708 646. 24/7 mobile tyre fitting and puncture repair on Wilmslow Road, by Platt Fields and on student streets.',
   path: '/mobile-tyre-fitting-fallowfield',
 })
 

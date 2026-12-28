@@ -35,7 +35,7 @@ const _automotiveBusinessSchema = automotiveBusinessSchema({
 export const metadata = buildMetadata({
   title: 'Mobile Tyre Fitting Wythenshawe | 24/7 Puncture Repair',
   description:
-    'Flat tyre in Wythenshawe (M22/M23)? 24/7 mobile tyre fitting and puncture repair near Wythenshawe Hospital, Princess Parkway and the M56. Call 07759 708 646.',
+    'Flat tyre in Wythenshawe (M22/M23)? Call 07759 708 646. 24/7 mobile tyre fitting and puncture repair near Wythenshawe Hospital, Princess Parkway and the M56.',
   path: '/mobile-tyre-fitting-wythenshawe',
 })
 

@@ -36,7 +36,7 @@ const _automotiveBusinessSchema = automotiveBusinessSchema({
 export const metadata = buildMetadata({
   title: 'Mobile Tyre Fitting Bolton | 24/7 Tyre Replacement',
   description:
-    'Need mobile tyre fitting in Bolton? Get 24/7 emergency tyre replacement and puncture repair at home, work or roadside. Call for a quote.',
+    'Need mobile tyre fitting in Bolton? Call 07759 708 646. Get 24/7 emergency tyre replacement and puncture repair at home, work or roadside. Call for a quote.',
   path: '/mobile-tyre-fitting-bolton',
 })
 

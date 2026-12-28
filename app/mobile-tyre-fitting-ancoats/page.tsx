@@ -35,7 +35,7 @@ const _automotiveBusinessSchema = automotiveBusinessSchema({
 export const metadata = buildMetadata({
   title: 'Mobile Tyre Fitting Ancoats | 24/7 Emergency & Puncture Repair',
   description:
-    'Flat tyre in Ancoats (M4)? 24/7 mobile tyre fitting and puncture repair on Great Ancoats Street, in the Northern Quarter and city car parks. Call 07759 708 646.',
+    'Flat tyre in Ancoats (M4)? Call 07759 708 646. 24/7 mobile tyre fitting and puncture repair on Great Ancoats Street, in the Northern Quarter and city car parks.',
   path: '/mobile-tyre-fitting-ancoats',
 })
 

@@ -35,7 +35,7 @@ const _automotiveBusinessSchema = automotiveBusinessSchema({
 export const metadata = buildMetadata({
   title: 'Mobile Tyre Fitting Rusholme | 24/7 Emergency & Puncture Repair',
   description:
-    'Flat tyre or puncture in Rusholme (M14)? 24/7 mobile tyre fitting and puncture repair on Wilmslow Road, Oxford Road and the Curry Mile. Call 07759 708 646.',
+    'Flat tyre or puncture in Rusholme (M14)? Call 07759 708 646. 24/7 mobile tyre fitting and puncture repair on Wilmslow Road, Oxford Road and the Curry Mile.',
   path: '/mobile-tyre-fitting-rusholme',
 })
 

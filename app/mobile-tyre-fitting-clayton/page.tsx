@@ -35,7 +35,7 @@ const _automotiveBusinessSchema = automotiveBusinessSchema({
 export const metadata = buildMetadata({
   title: 'Mobile Tyre Fitting Clayton | 24/7 Emergency & Puncture Repair',
   description:
-    'Flat tyre or puncture in Clayton (M11)? 24/7 mobile tyre fitting and puncture repair on Ashton New Road, near Clayton Hall and Clayton Vale. Call 07759 708 646.',
+    'Flat tyre or puncture in Clayton (M11)? Call 07759 708 646. 24/7 mobile tyre fitting and puncture repair on Ashton New Road, near Clayton Hall and Clayton Vale.',
   path: '/mobile-tyre-fitting-clayton',
 })
 

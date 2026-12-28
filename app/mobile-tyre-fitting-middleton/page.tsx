@@ -27,7 +27,7 @@ const _serviceSchema = serviceSchema({
 export const metadata = buildMetadata({
   title: 'Mobile Tyre Fitting Middleton | 24/7 Emergency & Puncture Repair',
   description:
-    'Professional mobile tyre fitting across Middleton, with same day fitting and 24/7 emergency tyre support delivered directly to your location.',
+    'Call 07759 708 646 for professional mobile tyre fitting across Middleton, with same day fitting and 24/7 emergency tyre support delivered directly to your location.',
   path: '/mobile-tyre-fitting-middleton',
 })
 

@@ -7,7 +7,7 @@ import { buildMetadata } from '@/lib/seo'
 export const metadata = buildMetadata({
   title: 'Mobile Tyre Replacement Near You | Tyres Fitted 24/7',
   description:
-    'Mobile tyre replacement at your home, work or roadside. New tyres supplied and fitted 24/7, from budget to premium brands, with upfront prices. Call now.',
+    'Mobile tyre replacement at your home, work or roadside. Call 07759 708 646. New tyres supplied and fitted 24/7, from budget to premium brands, with upfront prices. Call now.',
   path: MOBILE_TYRE_REPLACEMENT_PATH,
 })
 

@@ -38,7 +38,7 @@ const _automotiveBusinessSchema = automotiveBusinessSchema({
 export const metadata = buildMetadata({
   title: 'Mobile Tyre Fitting Oldham | 24/7 Tyre Replacement',
   description:
-    "Oldham-based mobile tyre fitters at Alliance Mill, OL1. 24/7 tyre replacement & puncture repair at home, work or roadside — typically 20–30 mins. Call 07759 708 646.",
+    "Oldham-based mobile tyre fitters at Alliance Mill, OL1. Call 07759 708 646. 24/7 tyre replacement & puncture repair at home, work or roadside — typically 20–30 mins.",
   path: '/mobile-tyre-fitting-oldham',
 })
 

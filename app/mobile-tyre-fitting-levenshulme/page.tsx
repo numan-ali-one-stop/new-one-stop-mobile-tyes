@@ -35,7 +35,7 @@ const _automotiveBusinessSchema = automotiveBusinessSchema({
 export const metadata = buildMetadata({
   title: 'Mobile Tyre Fitting Levenshulme | 24/7 Puncture Repair',
   description:
-    'Flat tyre or puncture in Levenshulme (M19)? 24/7 mobile tyre fitting and puncture repair on Stockport Road and around Levenshulme station. Call 07759 708 646.',
+    'Flat tyre or puncture in Levenshulme (M19)? Call 07759 708 646. 24/7 mobile tyre fitting and puncture repair on Stockport Road and around Levenshulme station.',
   path: '/mobile-tyre-fitting-levenshulme',
 })
 

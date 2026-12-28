@@ -36,7 +36,7 @@ const _automotiveBusinessSchema = automotiveBusinessSchema({
 export const metadata = buildMetadata({
   title: 'Mobile Tyre Fitting Stockport | 24/7 Tyre Replacement',
   description:
-    'Need mobile tyre fitting in Stockport? Get 24/7 tyre replacement and puncture repair at home, work or roadside. Call our team for a quote.',
+    'Need mobile tyre fitting in Stockport? Call 07759 708 646. Get 24/7 tyre replacement and puncture repair at home, work or roadside. Call our team for a quote.',
   path: '/mobile-tyre-fitting-stockport',
 })
 

@@ -14,7 +14,7 @@ import ServiceLocationLinks from '@/components/ServiceLocationLinks'
 export const metadata = buildMetadata({
   title: 'Mobile Tyre Repair Near You | 24/7 Puncture Repair',
   description:
-    'Mobile puncture repair near you, 24/7. Nails, screws and slow punctures repaired at your home, work or the roadside where safe. Call 07759 708 646.',
+    'Mobile puncture repair near you, 24/7. Call 07759 708 646. Nails, screws and slow punctures repaired at your home, work or the roadside where safe.',
   path: '/mobile-tyre-repair',
 })
 

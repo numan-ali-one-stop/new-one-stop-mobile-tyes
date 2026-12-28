@@ -32,7 +32,7 @@ const _automotiveBusinessSchema = automotiveBusinessSchema({
 export const metadata = buildMetadata({
   title: 'Mobile Tyre Fitting M621 | 24/7 Tyre Replacement',
   description:
-    'Need mobile tyre fitting on the M621? Get 24/7 emergency tyre replacement, puncture repair and roadside tyre assistance along the M621, dispatched the same day.',
+    'Need mobile tyre fitting on the M621? Call 07759 708 646. Get 24/7 emergency tyre replacement, puncture repair and roadside tyre assistance along the M621, dispatched the same day.',
   path: '/mobile-tyre-fitting-m621',
 })
 
